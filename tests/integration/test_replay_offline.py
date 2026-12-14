@@ -142,3 +142,25 @@ def test_incomplete_archive_fails_loudly_rather_than_fetching(
     empty = ArchiveStore(tmp_path / "empty")
     with pytest.raises(Exception, match="no archived entry|missing snapshot"):
         _render_archived(empty, SEASON, 2, "2026-10-27", None)
+
+
+def test_rank_history_chart_replays_byte_identical(
+    tmp_path: Path, fake_snapshot_builder
+) -> None:
+    """A page published with the chart must pass `verify`: replay redraws it
+    from the archived history, not from whatever the archive holds now."""
+    store = ArchiveStore(tmp_path / "archive")
+    result = execute(
+        RunPlan(SEASON, (1, 2, 3), (), 3),
+        provider=FakeProvider(),
+        store=store,
+        anthropic_client=FakeAnthropic(),
+        generated_at="2026-10-27",
+        projections_path=tmp_path / "missing.csv",
+    )
+    published = {page.week: page.html for page in result.pages}
+    assert "The Journey" not in published[1], "one week is not a progression"
+    for week in (2, 3):
+        assert "The Journey" in published[week]
+        replayed = _render_archived(store, SEASON, week, "2026-10-27", None)
+        assert replayed.html == published[week]

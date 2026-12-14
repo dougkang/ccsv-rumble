@@ -447,6 +447,16 @@ class PublishableEvent:
 
 
 @dataclass(frozen=True)
+class WeekRanks:
+    """The ranks readers were SHOWN for one week, as (team_id, rank) pairs
+    sorted by team_id. A rank is already on the page, so this carries no
+    ranking-derived figure that FR-032 keeps back."""
+
+    week: int
+    ranks: tuple[tuple[TeamId, int], ...]
+
+
+@dataclass(frozen=True)
 class PublishableReport:
     """The only input to article generation and rendering."""
 
@@ -470,6 +480,11 @@ class PublishableReport:
     #: document calls hiding this "the kind of quiet degradation Principle II
     #: exists to prevent".
     coverage_note: str = ""
+    #: Every published week up to and including this one, oldest first, for the
+    #: rank-history chart. Archived with the report so replay redraws the chart
+    #: readers saw rather than one rebuilt from later corrections; entries
+    #: archived before the chart existed have none, and replay without a chart.
+    rank_history: tuple[WeekRanks, ...] = ()
 
 
 # --- Article -----------------------------------------------------------------

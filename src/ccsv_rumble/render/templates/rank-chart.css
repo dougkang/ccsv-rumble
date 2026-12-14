@@ -1,0 +1,77 @@
+/* Inlined only into pages that carry the rank-history chart, so pages
+   published before it existed replay byte-identical (SC-005). Same floors and
+   banned primitives as style.css.
+
+   One line per team. The current top six take the qualitative palette below,
+   in its listed order by rank (design-philosophy amendment 11); the rest are
+   muted gray. Names stay in ink, so colour is never the only key. No state
+   changes a name's weight, which would shift its width as the pointer moves. Hover,
+   keyboard focus and a tapped selection all trace a team the same way --
+   heavier, cased in paper so it reads across the lines it crosses -- and fade
+   every other line. The SVG never draws narrower than rank_chart.WIDTH
+   (36rem), so its text stays at the font-size floor; a phone scrolls it
+   inside .chart-scroll instead. */
+.rank-chart {
+  --series-1: #a6cee3;
+  --series-2: #1f78b4;
+  --series-3: #b2df8a;
+  --series-4: #33a02c;
+  --series-5: #fb9a99;
+  --series-6: #e31a1c;
+  --series-7: #fdbf6f;
+  --series-8: #ff7f00;
+  --series-9: #cab2d6;
+  display: block;
+  width: 100%;
+  min-width: 36rem;
+  height: auto;
+}
+.rank-chart .team.series-1 { color: var(--series-1); }
+.rank-chart .team.series-2 { color: var(--series-2); }
+.rank-chart .team.series-3 { color: var(--series-3); }
+.rank-chart .team.series-4 { color: var(--series-4); }
+.rank-chart .team.series-5 { color: var(--series-5); }
+.rank-chart .team.series-6 { color: var(--series-6); }
+.rank-chart .team.series-7 { color: var(--series-7); }
+.rank-chart .team.series-8 { color: var(--series-8); }
+.rank-chart .team.series-9 { color: var(--series-9); }
+
+.chart-scroll { overflow-x: auto; margin-top: .75rem; }
+.rank-chart text { fill: var(--muted); font-size: 0.75rem; font-family: var(--font); font-variant-numeric: tabular-nums; }
+.rank-chart .rule { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1 3; }
+
+.rank-chart .team { color: var(--ink); cursor: pointer; outline: none; }
+.rank-chart .trace,
+.rank-chart .halo,
+.rank-chart .hit { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.rank-chart .trace { stroke: var(--muted); stroke-opacity: .45; stroke-width: 1.25; }
+.rank-chart .halo { stroke: none; stroke-width: 7; }
+.rank-chart .hit { stroke: transparent; stroke-width: 14; pointer-events: stroke; }
+.rank-chart .mark { display: none; fill: currentColor; }
+.rank-chart .projected { fill: var(--paper); stroke: currentColor; stroke-width: 1.5; }
+
+.rank-chart .top .trace { stroke: currentColor; stroke-opacity: 1; stroke-width: 2.5; }
+.rank-chart .top .mark { display: inline; }
+.rank-chart .top .name { fill: var(--ink); font-weight: 700; }
+
+.rank-chart .team:hover .trace,
+.rank-chart .team:focus-visible .trace,
+.rank-chart .team.selected .trace { stroke: currentColor; stroke-opacity: 1; stroke-width: 3.5; }
+.rank-chart .team:hover .halo,
+.rank-chart .team:focus-visible .halo,
+.rank-chart .team.selected .halo { stroke: var(--paper); }
+.rank-chart .team:hover .mark,
+.rank-chart .team:focus-visible .mark,
+.rank-chart .team.selected .mark { display: inline; }
+.rank-chart .team:hover .name,
+.rank-chart .team:focus-visible .name,
+.rank-chart .team.selected .name { fill: var(--ink); text-decoration: underline; }
+
+/* While one team is traced, every other line steps back, the top six too. */
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .trace { stroke-opacity: .18; }
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .mark { display: none; }
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .name { fill: var(--muted); }
+
+.rank-table { margin-top: 1rem; }
+.rank-table summary { cursor: pointer; color: var(--muted); font-size: 0.9rem; }
+.rank-table td { text-align: right; font-variant-numeric: tabular-nums; }

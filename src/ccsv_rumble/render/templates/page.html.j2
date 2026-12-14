@@ -6,6 +6,9 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Week {{ report.week }} Power Rankings</title>
 <style>{{ stylesheet | safe }}</style>
+{% if rank_chart %}
+<style>{{ chart_stylesheet | safe }}</style>
+{% endif %}
 </head>
 <body>
 <!-- provenance: entry={{ entry_id }} algorithm={{ algorithm_version }}{% if draft_algorithm_version %} draft-algorithm={{ draft_algorithm_version }}{% endif %} -->
@@ -60,6 +63,62 @@
   </div>
 </section>
 
+{% if rank_chart %}
+<section aria-labelledby="history-heading">
+  <h2 id="history-heading" class="section-divider">The Journey</h2>
+  <div class="chart-scroll">
+  <svg class="rank-chart" id="rank-chart" viewBox="0 0 {{ rank_chart.width }} {{ rank_chart.height }}" role="group" aria-labelledby="history-heading">
+    {%- for rule in rank_chart.week_rules %}
+    <line class="rule" x1="{{ rule }}" x2="{{ rule }}" y1="{{ rank_chart.top }}" y2="{{ rank_chart.bottom }}"/>
+    {%- endfor %}
+    {%- for tick in rank_chart.rank_ticks %}
+    <text class="tick" x="{{ tick.x }}" y="{{ tick.y }}" text-anchor="end">{{ tick.text }}</text>
+    {%- endfor %}
+    {%- for tick in rank_chart.week_ticks %}
+    <text class="tick" x="{{ tick.x }}" y="{{ tick.y }}" text-anchor="middle">{{ tick.text }}</text>
+    {%- endfor %}
+    {%- for line in rank_chart.lines %}
+    <g class="{{ 'team top series-%d' % line.rank if line.highlighted else 'team' }}" aria-label="{{ line.description }}">
+      <path class="halo" d="{{ line.path }}"/>
+      <path class="trace" d="{{ line.path }}"/>
+      {%- for point in line.points %}
+      <circle class="{{ 'mark projected' if point.projected else 'mark' }}" cx="{{ point.x }}" cy="{{ point.y }}" r="3"/>
+      {%- endfor %}
+      <path class="hit" d="{{ line.path }}"/>
+      <text class="name" x="{{ line.label.x }}" y="{{ line.label.y }}">{{ line.label.text }}</text>
+    </g>
+    {%- endfor %}
+  </svg>
+  </div>
+  <details class="rank-table">
+    <summary>Rank by week</summary>
+    <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Team</th>
+          {%- for heading in rank_chart.week_headings %}
+          <th scope="col">{{ heading }}</th>
+          {%- endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {%- for line, cells in rank_chart.table %}
+        <tr>
+          <th scope="row">{{ line.team_name }}</th>
+          {%- for cell in cells %}
+          <td>{{ cell }}</td>
+          {%- endfor %}
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+  </details>
+  <script>{{ chart_script | safe }}</script>
+</section>
+
+{% endif %}
 {% if article %}
 <section aria-labelledby="writeup-heading">
   <h2 id="writeup-heading" class="headline">{{ article.headline }}</h2>
