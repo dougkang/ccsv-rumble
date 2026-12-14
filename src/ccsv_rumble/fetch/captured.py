@@ -31,6 +31,7 @@ from .. import config
 from ..models import (
     CategoryLine,
     Matchup,
+    PlayerForm,
     Snapshot,
     Team,
     TeamId,
@@ -39,6 +40,7 @@ from ..models import (
 )
 from ..rank.allplay import compare_category
 from ..rank.transactions import diff as diff_rosters
+from . import form as form_source
 from . import roster_days
 from . import rosters as roster_source
 from .provider import ProviderError, WeekNotCaptured
@@ -373,6 +375,7 @@ def build_capture_snapshot(
     season: str,
     supersedes: str | None,
     transactions: tuple[Transaction, ...] | None = None,
+    player_form: tuple[PlayerForm, ...] | None = None,
 ) -> Snapshot:
     """WeekCapture -> Snapshot, the same shape `normalize.build_snapshot` builds.
 
@@ -412,6 +415,12 @@ def build_capture_snapshot(
             transactions
             if transactions is not None
             else existing.transactions if existing is not None else ()
+        ),
+        # Same rule for form: no file for the week keeps what is archived.
+        player_form=(
+            player_form
+            if player_form is not None
+            else existing.player_form if existing is not None else ()
         ),
         stat_category_map={},
         supersedes=supersedes,
@@ -484,8 +493,10 @@ class CapturedProvider:
         tz: str = config.LEAGUE_TIMEZONE,
         allow_in_progress: bool = False,
         rosters_dir: Path | None = None,
+        form_dir: Path | None = None,
     ) -> None:
         self.matchups_path = matchups_path
+        self.form_dir = form_dir
         self.rosters_path = rosters_path
         self.rosters_dir = rosters_dir
         self.season_start = season_start
@@ -543,12 +554,20 @@ class CapturedProvider:
             if self.rosters_dir is not None
             else []
         )
+        try:
+            form = form_source.load_week(self.form_dir, capture.week_end)
+        except form_source.FormError as exc:
+            raise ProviderError(f"{exc}; recapture it with `tools/capture_form.py`") from exc
+        if form is None:
+            log.info("week %s form: no xlift form file for %s", week, capture.week_end)
         return {
             "capture": capture,
             "rosters": rosters,
             "text": capture.raw_text,
             "transactions": _week_transactions(week, days),
             "roster_days": {day.file_name: day.raw_text for day in days},
+            "player_form": form[0] if form else None,
+            "form_text": form[1] if form else None,
         }
 
     def fetch_rosters(self, season: str, week: int) -> dict[str, Any]:

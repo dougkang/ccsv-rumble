@@ -189,6 +189,15 @@ done before you start the week's run. `matchups` alone takes only the snapshot, 
 specific week. Capturing again on the same day replaces that day's rows for the week; other days'
 files are never touched.
 
+Player form, after the week ends, for the column's **slump** events:
+`uv run python tools/capture_form.py` (or `--week N`) writes `data/form/<week end>.json` from xlift's
+player leaderboard (`--xlift-url`, default the xlift dev server on `cookinggeorge.local:5173`). For
+each rostered player it records xlift's value over his last 5 games played and over his usual 82, as
+of the week's last day. The run reads the file beside `--rosters` (or `--form-dir`) and archives it;
+a star (top 3 on his team by usual value) whose last 5 games come in at 70% or less of usual becomes
+a slump event. The values themselves are never published. Commit the file with the week's other
+captures; a week without one simply has no slump events.
+
 To preview a week that has not ended yet, from its latest snapshot:
 `uv run ccsv-rumble dry-run --week 2 --force --out preview/`. That command uses a scratch archive and
 never publishes. `run --week 2 --force` does publish it, and writes the real archive. The final
