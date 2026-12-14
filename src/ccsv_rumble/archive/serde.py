@@ -22,6 +22,7 @@ from ..models import (
     EventType,
     Matchup,
     PerGameLine,
+    PlayerForm,
     PlayerProjection,
     PlayerSlot,
     PlayerWeek,
@@ -137,6 +138,7 @@ def snapshot_from_dict(d: dict[str, Any]) -> Snapshot:
             )
             for p in d.get("player_weeks", [])
         ),
+        player_form=tuple(PlayerForm(**f) for f in d.get("player_form", [])),
         stat_category_map=d.get("stat_category_map", {}),
         supersedes=d.get("supersedes"),
         raw_source=d.get("raw_source", ""),

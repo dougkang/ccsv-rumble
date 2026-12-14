@@ -74,6 +74,19 @@ STANDOUT_BASELINE_MULTIPLE: Final[float] = 1.5
 #: Games below this floor are excluded, to keep small samples out.
 STANDOUT_MIN_GAMES: Final[int] = 2
 
+# --- Slumps ---------------------------------------------------------------------
+#: A slump compares a star's value over his last few games with his usual value,
+#: both read from xlift's player leaderboard by `tools/capture_form.py`. The
+#: windows count games PLAYED, so time missed is never mistaken for a slump.
+SLUMP_RECENT_WINDOW: Final[int] = 5
+SLUMP_USUAL_WINDOW: Final[int] = 82
+#: A star is one of the top this-many players on his fantasy team by usual value.
+SLUMP_STAR_RANK: Final[int] = 3
+#: Slumping: recent value at or below this fraction of usual value.
+SLUMP_RATIO: Final[float] = 0.7
+#: Fewer recent games than this is too small a sample to call a slump.
+SLUMP_MIN_GAMES: Final[int] = 3
+
 # --- Roster transactions --------------------------------------------------------
 #: A roster move is significant when its player ranks within this many of the
 #: team concerned's projected players (spec 007 FR-008). Declared, not tuned,

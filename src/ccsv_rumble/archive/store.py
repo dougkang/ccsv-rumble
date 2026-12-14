@@ -52,6 +52,11 @@ class EntryPaths:
         return self.root / "raw-rosters"
 
     @property
+    def raw_form(self) -> Path:
+        """The xlift form file a week's slump events were derived from."""
+        return self.root / "raw-form.json"
+
+    @property
     def snapshot(self) -> Path:
         return self.root / "snapshot.json"
 

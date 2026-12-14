@@ -171,3 +171,33 @@ def test_a_week_with_no_daily_files_has_no_transaction_events(tmp_path: Path, of
                                       EventType.TRADE, EventType.IL, EventType.OUT)}
     assert not [e for e in internal["events"] if e["type"] in roster_kinds | {"injury_status"}]
     assert not (_entry(tmp_path) / "raw-rosters").exists()
+
+
+def test_form_file_is_archived_and_becomes_slump_events(tmp_path: Path, offline) -> None:
+    """The week's xlift form file is read beside --rosters, archived verbatim,
+    and a slumping star reaches the week's events."""
+    form_dir = tmp_path / "form"
+    form_dir.mkdir(parents=True)
+    payload = {
+        "week": 1,
+        "as_of": AFTER,
+        "players": [
+            {"team_id": "t.01", "name": "Player t.01-00", "status": "healthy",
+             "recent_value": 2.0, "recent_games": 5, "usual_value": 10.0, "usual_games": 82},
+            {"team_id": "t.02", "name": "Player t.02-00", "status": "healthy",
+             "recent_value": 9.0, "recent_games": 5, "usual_value": 10.0, "usual_games": 82},
+            # xlift still files him under t.03, but the week's roster does not.
+            {"team_id": "t.03", "name": "Since Traded", "status": "healthy",
+             "recent_value": 1.0, "recent_games": 5, "usual_value": 10.0, "usual_games": 82},
+        ],
+    }
+    (form_dir / f"{AFTER}.json").write_text(json.dumps(payload), encoding="utf-8")
+    assert _run(tmp_path, days=False) == cli.EXIT_OK
+
+    entry = _entry(tmp_path)
+    assert (entry / "raw-form.json").read_text(encoding="utf-8") == (
+        form_dir / f"{AFTER}.json"
+    ).read_text(encoding="utf-8")
+    internal = json.loads((entry / "internal.json").read_text())
+    slumped = [e["player_name"] for e in internal["events"] if e["type"] == "slump"]
+    assert slumped == ["Player t.01-00"]

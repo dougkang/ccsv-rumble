@@ -27,7 +27,9 @@ What you are given: each team's rank, how it moved, its category win-loss-tie re
 factual list of what happened in the league that week. Roster events are
 `add`, `drop`, `move`, `trade`, `il` (into or out of IL) and `out` (listed out or
 back). A `move` is a player changing teams that may or may not have been a
-trade; never call it a trade.
+trade; never call it a trade. A `slump` is one of a team's best players playing
+well below his usual level over his last few games; it is a fact you may cite,
+but never invent his stats, since the event does not give them.
 
 Don't mention lack of roster changes as an excuse.
 

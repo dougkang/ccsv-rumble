@@ -186,6 +186,7 @@ def _capture_build(
         roster_capture=raw["rosters"],
         existing=existing,
         transactions=raw.get("transactions"),
+        player_form=raw.get("player_form"),
         **kwargs,
     )
 
@@ -197,6 +198,9 @@ def _archive_capture(store: ArchiveStore, paths: EntryPaths, raw: Any) -> None:
     for name, text in sorted(raw.get("roster_days", {}).items()):
         paths.raw_rosters_dir.mkdir(exist_ok=True)
         store.write_raw_text(paths.raw_rosters_dir / name, text)
+    # The xlift form file the slump events came from, verbatim.
+    if raw.get("form_text") is not None:
+        store.write_raw_text(paths.raw_form, raw["form_text"])
 
 
 def capture_source(provider: CapturedProvider) -> LeagueSource:
@@ -428,12 +432,23 @@ def build_week_page(
     events = derive_events(current, results[:-1], projections)
     if current.transactions:
         # Spec 007 FR-016 / FR-008a: what survived the significance rule.
-        kept = sum(1 for e in events if e.type is not EventType.STANDOUT_PERFORMANCE)
+        kept = sum(
+            1
+            for e in events
+            if e.type not in (EventType.STANDOUT_PERFORMANCE, EventType.SLUMP)
+        )
         if projections is None or not projections.projections:
             log.info("week %s: no projections; only trades judged significant", week)
         log.info(
             "week %s transactions: detected %s, significant %s",
             week, len(current.transactions), kept,
+        )
+    if current.player_form:
+        log.info(
+            "week %s form: %s players, slumps %s",
+            week,
+            len(current.player_form),
+            sum(1 for e in events if e.type is EventType.SLUMP),
         )
 
     report_internal = internal_report.build(
