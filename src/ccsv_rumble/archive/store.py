@@ -47,6 +47,11 @@ class EntryPaths:
         return self.root / "raw-matchups.csv"
 
     @property
+    def raw_rosters_dir(self) -> Path:
+        """The daily roster files a week's transactions were diffed from."""
+        return self.root / "raw-rosters"
+
+    @property
     def snapshot(self) -> Path:
         return self.root / "snapshot.json"
 

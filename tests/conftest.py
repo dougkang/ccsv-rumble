@@ -180,6 +180,39 @@ def write_rosters_csv(
     return path
 
 
+def day_roster_rows(teams: int = TEAM_COUNT, size: int = 13) -> list[dict[str, str]]:
+    """One daily roster file's rows: every team, `size` players each."""
+    return [
+        {
+            "team_id": slot.team_id,
+            "player_id": slot.player_id,
+            "name": slot.name,
+            "positions": ",".join(slot.positions),
+            "nba_team": "",
+            "status": "",
+            "team_name": f"Team {slot.team_id[-2:]}",
+            "manager": "",
+        }
+        for index in range(1, teams + 1)
+        for slot in make_roster(f"t.{index:02d}", size)
+    ]
+
+
+def write_day_rosters(directory: Path, day: str, rows: list[dict[str, str]]) -> Path:
+    """Write `<directory>/<day>.csv` in the daily roster file format."""
+    import csv
+
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / f"{day}.csv"
+    columns = ["team_id", "player_id", "name", "positions", "nba_team", "status",
+               "team_name", "manager"]
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
+    return path
+
+
 #: The committed week-1 capture, in the matchups contract's 22-column format.
 #: Real totals with scrubbed names; they pass the category-win checksum.
 MATCHUPS_WEEK1 = FIXTURES / "matchups-week1.csv"

@@ -78,6 +78,17 @@ def _provider_from_env() -> YahooProvider:
     )
 
 
+def _rosters_dir(args: argparse.Namespace) -> Path:
+    """`--rosters-dir`, else the `rosters/` directory beside `--rosters`.
+
+    `data/rosters.csv` sits beside `data/rosters/`, so the default is the real
+    daily files -- and a test that points `--rosters` at a temporary file never
+    picks them up by accident.
+    """
+    explicit = getattr(args, "rosters_dir", None)
+    return Path(explicit) if explicit else Path(args.rosters).parent / "rosters"
+
+
 def _league_source(args: argparse.Namespace) -> LeagueSource:
     """The one league data source for this run (FR-002, FR-003).
 
@@ -91,7 +102,8 @@ def _league_source(args: argparse.Namespace) -> LeagueSource:
         Path(args.matchups),
         Path(args.rosters),
         season_start=DEFAULT_SEASON_START,
-        allow_in_progress=getattr(args, "allow_in_progress", False),
+        allow_in_progress=getattr(args, "force", False),
+        rosters_dir=_rosters_dir(args),
     )
     log.info(
         "league source: capture (%s), weeks %s",
@@ -164,20 +176,29 @@ def _scratch_archive(archive: Path) -> Path:
 
 
 def cmd_run(args: argparse.Namespace, *, dry_run: bool = False) -> int:
-    if getattr(args, "allow_in_progress", False):
+    if getattr(args, "force", False):
         if args.week is None:
-            log.error("--allow-in-progress needs --week N: it previews one named week")
+            log.error("--force needs --week N: it applies to one named week")
             return EXIT_ACQUIRE
         if args.source != "capture":
-            log.error("--allow-in-progress applies to --source capture only")
+            log.error("--force applies to --source capture only")
             return EXIT_ACQUIRE
-        args.archive = _scratch_archive(args.archive)
-        log.warning(
-            "PREVIEW: week %s may be in progress; using a scratch archive at %s, "
-            "the real archive is not written",
-            args.week,
-            args.archive,
-        )
+        if dry_run:
+            args.archive = _scratch_archive(args.archive)
+            log.warning(
+                "PREVIEW: week %s may be in progress; using a scratch archive at %s, "
+                "the real archive is not written",
+                args.week,
+                args.archive,
+            )
+        else:
+            log.warning(
+                "FORCED: week %s may be in progress and will be archived and published. "
+                "Its final capture will be a correction, which is never republished; "
+                "rerun with --week %s after the week ends to replace the page.",
+                args.week,
+                args.week,
+            )
     store = _store(args.archive)
     generated_at = datetime.now().astimezone().strftime("%Y-%m-%d")
 
@@ -415,7 +436,7 @@ def _render_archived(
     else:
         prior = _ds.as_prior(draft_entries) if draft_entries else None
         ranking = _br(results, previous_ranks=previous_ranks, roster_prior=prior)
-    events = derive_events(final, results[:-1])
+    events = derive_events(final, results[:-1], archived_projections)
     ir = _ir.build(
         season=season, week=week, entry_id=final.entry_id, ranking=ranking, events=events
     )
@@ -571,6 +592,13 @@ def build_parser() -> argparse.ArgumentParser:
         p.add_argument("--source", choices=("capture", "yahoo"), default="capture")
         # A directory of daily snapshots, YYYY-MM-DD.csv; a single file also works.
         p.add_argument("--matchups", default="data/matchups")
+        # Daily roster files, diffed into transaction events (spec 007).
+        p.add_argument("--rosters-dir", default=None)
+        p.add_argument(
+            "--force",
+            action="store_true",
+            help="rank --week N from its latest snapshot even if the week has not ended",
+        )
 
     run = sub.add_parser("run", help="fetch, rank, write, and publish")
     common(run)
@@ -590,13 +618,6 @@ def build_parser() -> argparse.ArgumentParser:
     dry.add_argument("--from-archive", action="store_true")
     dry.add_argument("--no-article", action="store_true")
     dry.add_argument("--out", default="build")
-    # Deliberately dry-run only: see `_scratch_archive` for why a published
-    # in-progress week would never be corrected.
-    dry.add_argument(
-        "--allow-in-progress",
-        action="store_true",
-        help="preview --week N from its latest snapshot even if the week has not ended",
-    )
     dry.set_defaults(branch=config.PUBLISH_BRANCH_DEFAULT)
 
     replay = sub.add_parser("replay", help="regenerate a past week from the archive")

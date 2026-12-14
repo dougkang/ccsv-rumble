@@ -28,8 +28,18 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 from .. import config
-from ..models import CategoryLine, Matchup, Snapshot, Team, TeamId, ValidationError
+from ..models import (
+    CategoryLine,
+    Matchup,
+    Snapshot,
+    Team,
+    TeamId,
+    Transaction,
+    ValidationError,
+)
 from ..rank.allplay import compare_category
+from ..rank.transactions import diff as diff_rosters
+from . import roster_days
 from . import rosters as roster_source
 from .provider import ProviderError, WeekNotCaptured
 
@@ -301,11 +311,10 @@ def load_week(
         )
     local = captured_at.astimezone(ZoneInfo(tz))
     if local.date() <= end and allow_in_progress:
-        # Preview only: `cli` permits this on dry-run alone, against a
-        # throwaway archive. Every other check above still applied.
+        # `--force`, for one named week. Every other check above still applied.
         log.warning(
             "week %s captured %s, before it ended (%s): ranking it IN PROGRESS "
-            "because --allow-in-progress was given",
+            "because --force was given",
             week, local.isoformat(timespec="minutes"), end,
         )
     elif local.date() <= end:
@@ -325,6 +334,35 @@ def load_week(
     )
 
 
+def _week_transactions(
+    week: int, days: list[roster_days.DayRoster]
+) -> tuple[Transaction, ...] | None:
+    """Diff each consecutive pair of the week's daily files (spec 007).
+
+    None, not empty, when there is nothing to diff: "no files" must not be
+    mistaken for "no moves" (see `build_capture_snapshot`).
+    """
+    if len(days) < 2:
+        log.info("week %s transactions: no daily roster pairs", week)
+        return None
+    found: list[Transaction] = []
+    for before, after in zip(days, days[1:], strict=False):
+        found += diff_rosters(
+            before.capture.rosters, after.capture.rosters, before.day, after.day
+        )
+    counts = {kind: 0 for kind in ("add", "drop", "move", "trade", "il", "out")}
+    for txn in found:
+        counts[txn.type.value] += 1
+    log.info(
+        "week %s transactions: pairs [%s], detected %s (%s)",
+        week,
+        ", ".join(f"{a.day}->{b.day}" for a, b in zip(days, days[1:], strict=False)),
+        len(found),
+        ", ".join(f"{k} {v}" for k, v in counts.items()),
+    )
+    return tuple(found)
+
+
 def build_capture_snapshot(
     capture: WeekCapture,
     *,
@@ -334,6 +372,7 @@ def build_capture_snapshot(
     acquired_at: datetime,
     season: str,
     supersedes: str | None,
+    transactions: tuple[Transaction, ...] | None = None,
 ) -> Snapshot:
     """WeekCapture -> Snapshot, the same shape `normalize.build_snapshot` builds.
 
@@ -366,6 +405,14 @@ def build_capture_snapshot(
             for home, away in sorted(pairs)
         ),
         rosters=dict(existing.rosters) if existing is not None else roster_capture.rosters,
+        # None means no daily roster files were available for the week. Keep
+        # what the archive already holds rather than recording that every move
+        # was undone, which `archive/diff` would archive as a correction.
+        transactions=(
+            transactions
+            if transactions is not None
+            else existing.transactions if existing is not None else ()
+        ),
         stat_category_map={},
         supersedes=supersedes,
         raw_source="matchups.csv",
@@ -436,9 +483,11 @@ class CapturedProvider:
         season_start: date,
         tz: str = config.LEAGUE_TIMEZONE,
         allow_in_progress: bool = False,
+        rosters_dir: Path | None = None,
     ) -> None:
         self.matchups_path = matchups_path
         self.rosters_path = rosters_path
+        self.rosters_dir = rosters_dir
         self.season_start = season_start
         self.tz = tz
         self.allow_in_progress = allow_in_progress
@@ -489,7 +538,18 @@ class CapturedProvider:
             allow_in_progress=self.allow_in_progress,
         )
         log.info("week %s from snapshot %s", week, source)
-        return {"capture": capture, "rosters": rosters, "text": capture.raw_text}
+        days = (
+            roster_days.load_week(self.rosters_dir, capture.week_start, capture.week_end)
+            if self.rosters_dir is not None
+            else []
+        )
+        return {
+            "capture": capture,
+            "rosters": rosters,
+            "text": capture.raw_text,
+            "transactions": _week_transactions(week, days),
+            "roster_days": {day.file_name: day.raw_text for day in days},
+        }
 
     def fetch_rosters(self, season: str, week: int) -> dict[str, Any]:
         return {}

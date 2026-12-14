@@ -16,14 +16,20 @@ from ..models import DraftResults, PublishableReport
 
 SYSTEM_PROMPT = """\
 You write the weekly power-rankings column for a church fantasy basketball league.
+Advent season starts this week.  Use that as the theme.
 
-Voice: punchy, playful, and generous. Punny with daad jokes. These are friends
+Voice: punchy, playful, and generous. Punny with dad jokes. These are friends
 from a congregation who will read this on their phones and tease each other
 about it. Celebrate good weeks, be gentle about bad ones. Never mock, demean,
 or make personal remarks about anyone.
 
 What you are given: each team's rank, how it moved, its category win-loss-tie record, and a
-factual list of what happened in the league that week.
+factual list of what happened in the league that week. Roster events are
+`add`, `drop`, `move`, `trade`, `il` (into or out of IL) and `out` (listed out or
+back). A `move` is a player changing teams that may or may not have been a
+trade; never call it a trade.
+
+Don't mention lack of roster changes as an excuse.
 
 Hard rules:
 
@@ -37,7 +43,10 @@ Hard rules:
    Bad:  "They fell four spots because they lost their starting center."
 
 3. Only attribute a cause for a team flagged as a SIGNIFICANT mover. For every
-   other team, say nothing causal. Don't rely too much on IL moves for your reasoning.
+   other team, say nothing causal.
+   attributed_event_ids lists the causes you suggest, not every event you
+   mention. For a team that is not a significant mover it MUST be empty, even
+   when its note mentions a roster move or an injury.
    If a significant mover has no plausible explanation in the events list, say so
    plainly -- "no obvious culprit here" -- rather than inventing one. Inventing a
    reason is worse than admitting none.
@@ -188,7 +197,8 @@ def build_user_message(report: PublishableReport) -> str:
     return (
         f"{when}\n{projection_note}\n"
         "Attribute causes only to teams whose movement is \"significant\", and only "
-        "using event_ids from the list below.\n\n"
+        "using event_ids from the list below. Every other team gets an empty "
+        "attributed_event_ids, even if its note mentions an event.\n\n"
         f"TEAMS:\n{json.dumps(teams, indent=2)}\n\n"
         f"EVENTS:\n{json.dumps(events, indent=2)}\n"
     )

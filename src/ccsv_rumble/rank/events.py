@@ -9,15 +9,19 @@ from __future__ import annotations
 
 import hashlib
 from collections.abc import Sequence
+from datetime import date
 
 from .. import config
 from ..models import (
     CategoryLine,
     EventType,
     NotableEvent,
+    ProjectionSnapshot,
     Snapshot,
     TeamId,
+    Transaction,
 )
+from .projected import player_values
 
 #: Categories a standout week is measured in. Ratio categories are excluded --
 #: a high percentage on three attempts is not a performance.
@@ -89,66 +93,115 @@ def standout_performances(
     return events
 
 
-def transaction_events(current: Snapshot) -> list[NotableEvent]:
-    """Trades, adds, drops, and availability changes already present in the data."""
+def _day(value: date | None) -> str:
+    return f"{value:%b} {value.day}" if value else ""
+
+
+def _summary(txn: Transaction, names: dict[TeamId, str]) -> str:
+    """Facts from the roster files only -- never a reason (spec 007 FR-015)."""
+    player = txn.player_name or txn.player_id or txn.transaction_id
+    when = f"between {_day(txn.from_day)} and {_day(txn.to_day)}" if txn.from_day else ""
+    team = names.get(txn.team_ids[0], txn.team_ids[0]) if txn.team_ids else ""
+    source = names.get(txn.from_team or "", txn.from_team or "")
+    target = names.get(txn.to_team or "", txn.to_team or "")
+    old, new = txn.old_status, txn.new_status
+    if txn.type is EventType.ADD:
+        text = f"{player} added by {target or team}"
+    elif txn.type is EventType.DROP:
+        text = f"{player} dropped by {source or team}"
+    elif txn.type is EventType.MOVE:
+        text = f"{player} moved from {source} to {target}"
+    elif txn.type is EventType.TRADE:
+        text = f"{player} traded from {source} to {target}" if source else f"{player} was traded"
+    elif txn.type is EventType.IL:
+        if new == "IL":
+            text = f"{player} ({team}) moved to IL"
+        elif old == "IL" and not new:
+            text = f"{player} ({team}) came off IL"
+        else:
+            text = f"{player} ({team}) IL to {new}"
+    elif txn.type is EventType.OUT:
+        text = f"{player} ({team}) listed out" if new == "O" else f"{player} ({team}) no longer listed out"
+    else:
+        text = f"{player} had an availability change"
+    return f"{text} {when}".strip()
+
+
+def _team_rank(player_id: str, team_ids: Sequence[str], values: dict[str, float]) -> int:
+    """1-based rank by projected value; unprojected last, ties by id."""
+    ordered = sorted(
+        team_ids,
+        key=lambda pid: (pid not in values, -values.get(pid, 0.0), pid),
+    )
+    return ordered.index(player_id) + 1 if player_id in ordered else len(ordered) + 1
+
+
+def significant(
+    txn: Transaction,
+    values: dict[str, float],
+    top: int = config.SIGNIFICANT_TEAM_RANK,
+) -> bool:
+    """Spec 007 FR-008/FR-009: trades always; otherwise a top-`top` player.
+
+    The player must have a projection: an unprojected player ranks last and
+    cannot be judged significant.
+    """
+    if txn.type is EventType.TRADE:
+        return True
+    if not values or txn.player_id not in values:
+        return False
+    return any(
+        _team_rank(txn.player_id, ids, values) <= top for ids in txn.team_context.values()
+    )
+
+
+def transaction_events(
+    current: Snapshot, values: dict[str, float] | None = None
+) -> list[NotableEvent]:
+    """Roster moves the week's snapshot carries, kept when significant.
+
+    `values` is the per-player projected value; None keeps every move, which is
+    what a provider that reports transactions directly (Yahoo) has always done.
+    """
+    names = {team.team_id: team.name for team in current.teams}
     events: list[NotableEvent] = []
     for txn in sorted(
         current.transactions, key=lambda t: (t.occurred_on, t.transaction_id)
     ):
-        subject = txn.player_name or txn.transaction_id
-        if txn.type is EventType.TRADE:
-            summary = f"{subject} was traded"
-        elif txn.type is EventType.ADD:
-            summary = f"{subject} was added"
-        elif txn.type is EventType.DROP:
-            summary = f"{subject} was dropped"
-        else:
-            summary = f"{subject} had an availability change"
+        if values is not None and txn.team_context and not significant(txn, values):
+            continue
+        detail: dict[str, str | int] = {}
+        if txn.from_day and txn.to_day:
+            detail = {"from_day": txn.from_day.isoformat(), "to_day": txn.to_day.isoformat()}
+        if txn.type in (EventType.IL, EventType.OUT):
+            detail |= {"old_status": txn.old_status, "new_status": txn.new_status}
         events.append(
             NotableEvent(
                 event_id=make_event_id(current.week, txn.type, txn.transaction_id),
                 type=txn.type,
                 team_ids=tuple(sorted(txn.team_ids)),
                 player_name=txn.player_name,
-                summary=summary,
+                summary=_summary(txn, names),
                 occurred_on=txn.occurred_on,
+                detail=detail,
             )
         )
     return events
 
 
-def injury_events(current: Snapshot) -> list[NotableEvent]:
-    """Availability changes visible on the roster (status fields like OUT/IL)."""
-    notable_statuses = {"O", "OUT", "IL", "INJ", "GTD", "DTD"}
-    events: list[NotableEvent] = []
-    for team_id in sorted(current.rosters):
-        for slot in sorted(current.rosters[team_id], key=lambda s: s.player_id):
-            status = (slot.status or "").strip().upper()
-            if status and status in notable_statuses:
-                events.append(
-                    NotableEvent(
-                        event_id=make_event_id(
-                            current.week, EventType.INJURY_STATUS, slot.player_id
-                        ),
-                        type=EventType.INJURY_STATUS,
-                        team_ids=(team_id,),
-                        player_name=slot.name,
-                        summary=f"{slot.name} listed as {status}",
-                        occurred_on=current.week_end,
-                        detail={"status": status},
-                    )
-                )
-    return events
-
-
 def derive_events(
-    current: Snapshot, prior_weeks: Sequence[Snapshot] = ()
+    current: Snapshot,
+    prior_weeks: Sequence[Snapshot] = (),
+    projections: ProjectionSnapshot | None = None,
 ) -> tuple[NotableEvent, ...]:
-    """All notable events for the week, in a deterministic order."""
-    events = (
-        injury_events(current)
-        + transaction_events(current)
-        + standout_performances(current, prior_weeks)
+    """All notable events for the week, in a deterministic order.
+
+    There is no "every injured player" event any more (spec 007 FR-014): a
+    player on IL for a month is one IL move, in the week it happened.
+    """
+    values = player_values(projections) if projections is not None else {}
+    events = transaction_events(current, values) + standout_performances(
+        current, prior_weeks
     )
     events.sort(key=lambda e: (e.type.value, e.event_id))
     return tuple(events)

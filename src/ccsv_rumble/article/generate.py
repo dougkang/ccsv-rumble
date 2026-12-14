@@ -12,6 +12,7 @@ leak them no matter how the prompt is worded.
 from __future__ import annotations
 
 import json
+import re
 from datetime import UTC, datetime
 from typing import Any
 
@@ -38,6 +39,9 @@ class ArticleUnavailable(RuntimeError):
     """Generation failed. Handled as a degraded publish, never as a crash."""
 
 
+_NOTE_HEADING_RE = re.compile(r"^\d+\.\s+[^—–]*\([^()]*\)\s*[—–]\s*")
+
+
 def _failed(week: int, reason: str, model: str = config.ARTICLE_MODEL) -> Article:
     now = datetime.now(UTC)
     return Article(
@@ -53,6 +57,16 @@ def _failed(week: int, reason: str, model: str = config.ARTICLE_MODEL) -> Articl
     )
 
 
+def _note_prose(raw: Any) -> str:
+    """The note body, without a heading the model wrote into it.
+
+    The page already heads every note with its rank, team and movement, so an
+    opening like `1. Triton Aggies (Jung) — up 4` shows the team twice.
+    """
+    prose = _NOTE_HEADING_RE.sub("", str(raw).strip(), count=1)
+    return prose[:1].upper() + prose[1:]
+
+
 def parse_content(payload: dict[str, Any]) -> ArticleContent:
     return ArticleContent(
         headline=str(payload["headline"]).strip(),
@@ -60,11 +74,15 @@ def parse_content(payload: dict[str, Any]) -> ArticleContent:
         outro=str(payload["outro"]).strip(),
         team_notes=tuple(
             TeamNote(
-                team_id=str(note["team_id"]),
-                prose=str(note["prose"]).strip(),
+                team_id=str(note["team_id"]).strip(),
+                prose=_note_prose(note["prose"]),
                 attributed_event_ids=tuple(note.get("attributed_event_ids") or ()),
             )
             for note in payload["team_notes"]
+            # The model has trailed off into an empty extra note (`"t.05 "`, no
+            # prose). It says nothing to publish, and a real team left blank
+            # still fails validation as "teams with no note".
+            if _note_prose(note["prose"])
         ),
     )
 

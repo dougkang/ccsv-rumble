@@ -74,6 +74,13 @@ STANDOUT_BASELINE_MULTIPLE: Final[float] = 1.5
 #: Games below this floor are excluded, to keep small samples out.
 STANDOUT_MIN_GAMES: Final[int] = 2
 
+# --- Roster transactions --------------------------------------------------------
+#: A roster move is significant when its player ranks within this many of the
+#: team concerned's projected players (spec 007 FR-008). Declared, not tuned,
+#: so the same files and projections always yield the same events (Principle I).
+#: Trades are significant regardless (FR-009).
+SIGNIFICANT_TEAM_RANK: Final[int] = 8
+
 # --- Schedule luck banding ----------------------------------------------------
 #: Lower bounds for (actual_win_pct - emw), descending. Published only as a label.
 LUCK_BAND_THRESHOLDS: Final[tuple[tuple[float, str], ...]] = (
