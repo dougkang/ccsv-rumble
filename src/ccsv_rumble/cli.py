@@ -22,6 +22,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from . import config
+from .archive import serde
 from .archive.store import ArchiveStore
 from .article.generate import ArticleUnavailable  # noqa: F401 -- re-exported
 from .fetch.projection_provider import ProjectionError
@@ -432,6 +433,9 @@ def _render_archived(
         is_projection=bool(archived_flags.get("is_projection", False)),
         is_current_week=bool(archived_flags.get("is_current_week", True)),
         is_provisional=bool(archived_flags.get("is_provisional", False)),
+        # The chart's earlier weeks as archived, not re-read from the weeks'
+        # own entries: a later correction must not redraw a published page.
+        prior_ranks=serde.rank_history_from_list(archived_flags.get("rank_history", [])),
     )
     page = render_page(
         report=pr,

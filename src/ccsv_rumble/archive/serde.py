@@ -32,6 +32,7 @@ from ..models import (
     Transaction,
     ValidationFailure,
     ValidationOutcome,
+    WeekRanks,
 )
 
 
@@ -171,6 +172,16 @@ def draft_results_from_dict(d: dict[str, Any]) -> DraftResults:
         season=d["season"],
         picks=tuple(_draft_pick(p) for p in d.get("picks", [])),
         is_complete=d.get("is_complete", False),
+    )
+
+
+def rank_history_from_list(items: list[dict[str, Any]]) -> tuple[WeekRanks, ...]:
+    return tuple(
+        WeekRanks(
+            week=int(d["week"]),
+            ranks=tuple((str(team_id), int(rank)) for team_id, rank in d["ranks"]),
+        )
+        for d in items
     )
 
 

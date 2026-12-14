@@ -46,6 +46,7 @@ from .models import (
     Snapshot,
     Team,
     TeamId,
+    WeekRanks,
 )
 from .notify import Notification
 from .rank import draft_score as draft_scoring
@@ -112,6 +113,20 @@ def published_ranks(store: ArchiveStore, season: str, week: int) -> dict[TeamId,
         if ranks is not None:
             return ranks
     return None
+
+
+def prior_rank_history(store: ArchiveStore, season: str, week: int) -> tuple[WeekRanks, ...]:
+    """The published ranks of every week before `week`, oldest first, for the
+    rank-history chart. A week never published is left out, not recomputed:
+    the chart shows what readers saw."""
+    history = []
+    for earlier in store.archived_weeks(season):
+        if earlier >= week:
+            break
+        ranks = published_ranks(store, season, earlier)
+        if ranks is not None:
+            history.append(WeekRanks(week=earlier, ranks=tuple(sorted(ranks.items()))))
+    return tuple(history)
 
 
 def carried_ranks(
@@ -428,6 +443,7 @@ def build_week_page(
         is_projection=is_projection,
         is_current_week=is_current_week,
         is_provisional=is_provisional,
+        prior_ranks=prior_rank_history(store, season, week),
     )
 
     paths = store.paths(season, week, current.entry_id)

@@ -21,6 +21,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 from .. import config
 from ..models import ArticleContent, Movement, PublishableReport, PublishedPage
+from . import rank_chart
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
 
@@ -40,6 +41,16 @@ def _environment() -> Environment:
 @lru_cache(maxsize=1)
 def stylesheet() -> str:
     return (TEMPLATE_DIR / "style.css").read_text(encoding="utf-8").strip()
+
+
+@lru_cache(maxsize=1)
+def chart_stylesheet() -> str:
+    return (TEMPLATE_DIR / "rank-chart.css").read_text(encoding="utf-8").strip()
+
+
+@lru_cache(maxsize=1)
+def chart_script() -> str:
+    return (TEMPLATE_DIR / "rank-chart.js").read_text(encoding="utf-8").strip()
 
 
 @lru_cache(maxsize=1)
@@ -103,10 +114,13 @@ def render_page(
         draft_algorithm_version=draft_algorithm_version,
         generated_at=generated_at,
         stylesheet=stylesheet(),
+        chart_stylesheet=chart_stylesheet(),
+        chart_script=chart_script(),
         move_label=_move_label,
         move_class=_move_class,
         team_name=lambda team_id: names.get(team_id, team_id),
         team_by_id=by_id.get,
+        rank_chart=rank_chart.build(report),
     )
     return PublishedPage(
         season=report.season,

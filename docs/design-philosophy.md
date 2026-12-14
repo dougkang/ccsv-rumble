@@ -201,3 +201,10 @@ divergence. Derivations are in `specs/003-newspaper-style-alignment/spec.md`.
     text link), a plain U+2190 arrow set in the body font links back to the index. It is a text
     character, not an icon font, so "Helvetica Neue only" holds; it carries `aria-label="All weeks"`
     so its accessible name is unchanged. The index page, being the destination, has no arrow.
+11. **The rank-history chart ("The Journey") uses a qualitative palette.** Eighteen lines in one
+    chart cannot be told apart in black and gray, so the current top six each take a colour from
+    this set, assigned by rank in the listed order: `#a6cee3`, `#1f78b4`, `#b2df8a`, `#33a02c`,
+    `#fb9a99`, `#e31a1c`, `#fdbf6f`, `#ff7f00`, `#cab2d6`. The colours are for marks only:
+    lines and their dots. Text stays in ink or muted gray, and every line ends in its team's name,
+    so identity never rests on colour alone. The palette lives in `rank-chart.css`, which is
+    inlined only on pages that carry the chart; `style.css` keeps its four tokens.

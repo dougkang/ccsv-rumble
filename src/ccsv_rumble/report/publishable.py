@@ -19,6 +19,7 @@ from ..models import (
     PublishableReport,
     PublishableTeam,
     Snapshot,
+    WeekRanks,
 )
 from ..rank.score import category_notes, record_string
 
@@ -58,7 +59,10 @@ def build(
     is_projection: bool,
     is_current_week: bool = True,
     is_provisional: bool = False,
+    prior_ranks: Sequence[WeekRanks] = (),
 ) -> PublishableReport:
+    """`prior_ranks` are the PUBLISHED ranks of earlier weeks; this week's are
+    appended from the ranking itself to complete the rank history."""
     current = history[-1]
     names = {team.team_id: team for team in current.teams}
 
@@ -101,6 +105,13 @@ def build(
         is_current_week=is_current_week,
         is_provisional=is_provisional,
         coverage_note=_coverage_note(internal),
+        rank_history=(
+            *(w for w in prior_ranks if w.week < internal.week),
+            WeekRanks(
+                week=internal.week,
+                ranks=tuple(sorted((t.team_id, t.rank) for t in teams)),
+            ),
+        ),
     )
 
 
