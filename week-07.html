@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Week 7 Power Rankings</title>
+<style>/* Inlined at build time. Visual style follows docs/design-philosophy.md, including
+   its project amendments. No third-party font, script, or stylesheet is fetched
+   at page load (constitution Principle IV). Contrast ratios are >= 4.5:1 (light
+   only); layout is readable from 320px with no horizontal scrolling. */
+:root {
+  color-scheme: light;
+  --ink: #111;           /* 18.9:1 on paper */
+  --paper: #fff;
+  --muted: #555;         /* 7.5:1 on paper */
+  --select: #f5c518;     /* reserved: "yours"/"selected" only; unused on this surface */
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+/* One narrow column, centered in the viewport, so prose stays at a readable measure. */
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Masthead: the page's nameplate. It carries the heaviest rule on the page and
+   floats at the top of the viewport while the page scrolls beneath it. */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  background: var(--paper);
+  border-bottom: 4px solid var(--ink);
+  padding: .5rem 0 .6rem;
+}
+h1 { font-size: 2.8rem; font-weight: 900; letter-spacing: -0.04em; line-height: 1; margin: 0; }
+.dateline { padding-top: .75rem; }
+.back { font-size: 1.8rem; font-weight: 700; line-height: 1; text-decoration: none; }
+
+/* Two roles share the h2 tag, so the class carries the difference. */
+h2.section-divider {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  text-align: center;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: .5rem;
+  margin: 2rem 0 1rem;
+}
+h2.headline {
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-align: left;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: .5rem;
+  margin: 1.5rem 0 .75rem;
+}
+
+/* Sections are set apart from one another by a hairline, dotted and muted, subtler than the h2 rules. */
+main > section + section,
+footer { border-top: 1px dotted var(--muted); }
+main > section + section { padding-top: .5rem; margin-top: 2rem; }
+strong { font-weight: 700; }
+
+.meta { color: var(--muted); margin: 0 0 1rem; font-size: .9rem; }
+.note { color: var(--muted); }
+
+.badge {
+  display: inline;
+  margin-left: .5rem;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+
+/* Wide content scrolls inside its own container; the body never does. The table
+   stays a real table so it can fill the column. */
+.table-scroll { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+caption { text-align: left; color: var(--muted); font-size: 0.9rem; padding-bottom: .5rem; }
+/* Rows are separated by padding, not lines. The table's one rule sits on the
+   header cells. */
+th, td { text-align: left; padding: .3rem .5rem; }
+thead th {
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--ink);
+}
+/* Rank and Move are the numeric columns: first and last. */
+thead th:first-child, thead th:last-child, tbody th, td.move { text-align: right; }
+tbody th, tbody td { font-size: 0.9rem; }
+tbody th { font-variant-numeric: tabular-nums; width: 3rem; }
+
+.move { font-variant-numeric: tabular-nums; }
+.move-up, .move-down { color: var(--ink); }
+.move-flat, .move-new { color: var(--muted); }
+
+/* Article team notes: the standings line, then the prose beneath it. The move
+   span deliberately carries no colour of its own -- it inherits .move-up /
+   .move-down / .move-flat / .move-new so a note reads the same as the table. */
+.team-note { margin: 1rem 0; max-width: 40rem; }
+.team-note-head { margin: 0 0 .15rem; }
+.team-note p { margin: 0; }
+.note-rank { font-variant-numeric: tabular-nums; color: var(--muted); }
+.note-move { font-variant-numeric: tabular-nums; font-size: 0.9rem; }
+
+.plain-list { list-style: none; padding-left: 0; }
+li { margin: .3rem 0; }
+
+p, li { font-size: 1rem; }
+
+a { color: var(--ink); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+footer { margin-top: 2.5rem; padding-top: 1rem; }
+footer p { margin: 0 0 .5rem; }
+
+@media (max-width: 420px) {
+  body { padding: 1rem 0.75rem 2rem; }
+  th, td { padding: 0.28rem 0.25rem; }
+}</style>
+<style>/* Inlined only into pages that carry the rank-history chart, so pages
+   published before it existed replay byte-identical (SC-005). Same floors and
+   banned primitives as style.css.
+
+   One line per team. The current top six take the qualitative palette below,
+   in its listed order by rank (design-philosophy amendment 11); the rest are
+   muted gray. Names stay in ink, so colour is never the only key. No state
+   changes a name's weight, which would shift its width as the pointer moves. Hover,
+   keyboard focus and a tapped selection all trace a team the same way --
+   heavier, cased in paper so it reads across the lines it crosses -- and fade
+   every other line. The SVG never draws narrower than rank_chart.WIDTH
+   (36rem), so its text stays at the font-size floor; a phone scrolls it
+   inside .chart-scroll instead. */
+.rank-chart {
+  --series-1: #a6cee3;
+  --series-2: #1f78b4;
+  --series-3: #b2df8a;
+  --series-4: #33a02c;
+  --series-5: #fb9a99;
+  --series-6: #e31a1c;
+  --series-7: #fdbf6f;
+  --series-8: #ff7f00;
+  --series-9: #cab2d6;
+  display: block;
+  width: 100%;
+  min-width: 36rem;
+  height: auto;
+}
+.rank-chart .team.series-1 { color: var(--series-1); }
+.rank-chart .team.series-2 { color: var(--series-2); }
+.rank-chart .team.series-3 { color: var(--series-3); }
+.rank-chart .team.series-4 { color: var(--series-4); }
+.rank-chart .team.series-5 { color: var(--series-5); }
+.rank-chart .team.series-6 { color: var(--series-6); }
+.rank-chart .team.series-7 { color: var(--series-7); }
+.rank-chart .team.series-8 { color: var(--series-8); }
+.rank-chart .team.series-9 { color: var(--series-9); }
+
+.chart-scroll { overflow-x: auto; margin-top: .75rem; }
+.rank-chart text { fill: var(--muted); font-size: 0.75rem; font-family: var(--font); font-variant-numeric: tabular-nums; }
+.rank-chart .rule { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1 3; }
+
+.rank-chart .team { color: var(--ink); cursor: pointer; outline: none; }
+.rank-chart .trace,
+.rank-chart .halo,
+.rank-chart .hit { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.rank-chart .trace { stroke: var(--muted); stroke-opacity: .45; stroke-width: 1.25; }
+.rank-chart .halo { stroke: none; stroke-width: 7; }
+.rank-chart .hit { stroke: transparent; stroke-width: 14; pointer-events: stroke; }
+.rank-chart .mark { display: none; fill: currentColor; }
+.rank-chart .projected { fill: var(--paper); stroke: currentColor; stroke-width: 1.5; }
+
+.rank-chart .top .trace { stroke: currentColor; stroke-opacity: 1; stroke-width: 2.5; }
+.rank-chart .top .mark { display: inline; }
+.rank-chart .top .name { fill: var(--ink); font-weight: 700; }
+
+.rank-chart .team:hover .trace,
+.rank-chart .team:focus-visible .trace,
+.rank-chart .team.selected .trace { stroke: currentColor; stroke-opacity: 1; stroke-width: 3.5; }
+.rank-chart .team:hover .halo,
+.rank-chart .team:focus-visible .halo,
+.rank-chart .team.selected .halo { stroke: var(--paper); }
+.rank-chart .team:hover .mark,
+.rank-chart .team:focus-visible .mark,
+.rank-chart .team.selected .mark { display: inline; }
+.rank-chart .team:hover .name,
+.rank-chart .team:focus-visible .name,
+.rank-chart .team.selected .name { fill: var(--ink); text-decoration: underline; }
+
+/* While one team is traced, every other line steps back, the top six too. */
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .trace { stroke-opacity: .18; }
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .mark { display: none; }
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .name { fill: var(--muted); }
+
+.rank-table { margin-top: 1rem; }
+.rank-table summary { cursor: pointer; color: var(--muted); font-size: 0.9rem; }
+.rank-table td { text-align: right; font-variant-numeric: tabular-nums; }</style>
+</head>
+<body>
+<!-- provenance: entry=entry-001 algorithm=v1 -->
+<header>
+  <a class="back" href="index.html" aria-label="All weeks">&larr;</a>
+  <h1>Power Rankings</h1>
+</header>
+<div class="dateline">
+  <p class="meta">
+    2026-27 &middot; Week 7  </p>
+</div>
+
+<main>
+<section aria-labelledby="standings-heading">
+  <h2 id="standings-heading" class="section-divider">Standings</h2>
+  <div class="table-scroll">
+  <table>
+    <caption>Week 7 power rankings, all 18 teams</caption>
+    <thead>
+      <tr>
+        <th scope="col">Rank</th>
+        <th scope="col">Team</th>
+        <th scope="col">Manager</th>
+        <th scope="col">Record</th>
+        <th scope="col">Move</th>
+      </tr>
+    </thead>
+    <tbody>      <tr>
+        <th scope="row">1</th>
+        <td>The Lou Whoppers</td>
+        <td>Paul</td>
+        <td>39-23-1</td>
+        <td class="move move-up">up 1</td>
+      </tr>      <tr>
+        <th scope="row">2</th>
+        <td>Lebron’s Coach</td>
+        <td>Noah</td>
+        <td>37-24-2</td>
+        <td class="move move-up">up 2</td>
+      </tr>      <tr>
+        <th scope="row">3</th>
+        <td>God&#39;s Favorite Danny</td>
+        <td>Danny</td>
+        <td>39-21-3</td>
+        <td class="move move-down">down 2</td>
+      </tr>      <tr>
+        <th scope="row">4</th>
+        <td>The Wongster</td>
+        <td>Ethan</td>
+        <td>35-27-1</td>
+        <td class="move move-up">up 1</td>
+      </tr>      <tr>
+        <th scope="row">5</th>
+        <td>3rd Rock from the Suns</td>
+        <td>Doug Kang</td>
+        <td>29-34-0</td>
+        <td class="move move-down">down 2</td>
+      </tr>      <tr>
+        <th scope="row">6</th>
+        <td>🥭 smoothie’s team</td>
+        <td>Yoonho</td>
+        <td>30-31-2</td>
+        <td class="move move-flat">even</td>
+      </tr>      <tr>
+        <th scope="row">7</th>
+        <td>WEE-TOO-TALL</td>
+        <td>Jonnel</td>
+        <td>22-38-3</td>
+        <td class="move move-up">up 5</td>
+      </tr>      <tr>
+        <th scope="row">8</th>
+        <td>Woo-Tang 4eva</td>
+        <td>Woo</td>
+        <td>35-27-1</td>
+        <td class="move move-down">down 1</td>
+      </tr>      <tr>
+        <th scope="row">9</th>
+        <td>Willy the baller</td>
+        <td>William</td>
+        <td>32-28-3</td>
+        <td class="move move-up">up 2</td>
+      </tr>      <tr>
+        <th scope="row">10</th>
+        <td>Triton Aggies</td>
+        <td>Jung</td>
+        <td>34-28-1</td>
+        <td class="move move-flat">even</td>
+      </tr>      <tr>
+        <th scope="row">11</th>
+        <td>Elsie’s World</td>
+        <td>Daniel</td>
+        <td>28-35-0</td>
+        <td class="move move-down">down 3</td>
+      </tr>      <tr>
+        <th scope="row">12</th>
+        <td>California Burritos</td>
+        <td>Brian</td>
+        <td>31-29-3</td>
+        <td class="move move-down">down 3</td>
+      </tr>      <tr>
+        <th scope="row">13</th>
+        <td>Cade and friends</td>
+        <td>Ling-jet</td>
+        <td>27-35-1</td>
+        <td class="move move-flat">even</td>
+      </tr>      <tr>
+        <th scope="row">14</th>
+        <td>The best wongster</td>
+        <td>Keenan</td>
+        <td>27-35-1</td>
+        <td class="move move-up">up 1</td>
+      </tr>      <tr>
+        <th scope="row">15</th>
+        <td>Peter Piper Picked a Pick&amp;Roll</td>
+        <td>Peter</td>
+        <td>33-30-0</td>
+        <td class="move move-down">down 1</td>
+      </tr>      <tr>
+        <th scope="row">16</th>
+        <td>#14th Scariest Team</td>
+        <td>Paul</td>
+        <td>27-34-2</td>
+        <td class="move move-up">up 2</td>
+      </tr>      <tr>
+        <th scope="row">17</th>
+        <td>pau-erful slacker</td>
+        <td>pa</td>
+        <td>27-36-0</td>
+        <td class="move move-flat">even</td>
+      </tr>      <tr>
+        <th scope="row">18</th>
+        <td>Isaac Destroyer of Worlds</td>
+        <td>Isaac</td>
+        <td>22-39-2</td>
+        <td class="move move-down">down 2</td>
+      </tr>    </tbody>
+  </table>
+  </div>
+</section>
+
+<section aria-labelledby="history-heading">
+  <h2 id="history-heading" class="section-divider">The Journey</h2>
+  <div class="chart-scroll">
+  <svg class="rank-chart" id="rank-chart" viewBox="0 0 576 386" role="group" aria-labelledby="history-heading">    <line class="rule" x1="28" x2="28" y1="6" y2="358"/>    <line class="rule" x1="77.1" x2="77.1" y1="6" y2="358"/>    <line class="rule" x1="126.3" x2="126.3" y1="6" y2="358"/>    <line class="rule" x1="175.4" x2="175.4" y1="6" y2="358"/>    <line class="rule" x1="224.6" x2="224.6" y1="6" y2="358"/>    <line class="rule" x1="273.7" x2="273.7" y1="6" y2="358"/>    <line class="rule" x1="322.9" x2="322.9" y1="6" y2="358"/>    <line class="rule" x1="372" x2="372" y1="6" y2="358"/>    <text class="tick" x="16" y="16" text-anchor="end">1</text>    <text class="tick" x="16" y="36" text-anchor="end">2</text>    <text class="tick" x="16" y="56" text-anchor="end">3</text>    <text class="tick" x="16" y="76" text-anchor="end">4</text>    <text class="tick" x="16" y="96" text-anchor="end">5</text>    <text class="tick" x="16" y="116" text-anchor="end">6</text>    <text class="tick" x="16" y="136" text-anchor="end">7</text>    <text class="tick" x="16" y="156" text-anchor="end">8</text>    <text class="tick" x="16" y="176" text-anchor="end">9</text>    <text class="tick" x="16" y="196" text-anchor="end">10</text>    <text class="tick" x="16" y="216" text-anchor="end">11</text>    <text class="tick" x="16" y="236" text-anchor="end">12</text>    <text class="tick" x="16" y="256" text-anchor="end">13</text>    <text class="tick" x="16" y="276" text-anchor="end">14</text>    <text class="tick" x="16" y="296" text-anchor="end">15</text>    <text class="tick" x="16" y="316" text-anchor="end">16</text>    <text class="tick" x="16" y="336" text-anchor="end">17</text>    <text class="tick" x="16" y="356" text-anchor="end">18</text>    <text class="tick" x="28" y="378" text-anchor="middle">Wk 0</text>    <text class="tick" x="77.1" y="378" text-anchor="middle">Wk 1</text>    <text class="tick" x="126.3" y="378" text-anchor="middle">Wk 2</text>    <text class="tick" x="175.4" y="378" text-anchor="middle">Wk 3</text>    <text class="tick" x="224.6" y="378" text-anchor="middle">Wk 4</text>    <text class="tick" x="273.7" y="378" text-anchor="middle">Wk 5</text>    <text class="tick" x="322.9" y="378" text-anchor="middle">Wk 6</text>    <text class="tick" x="372" y="378" text-anchor="middle">Wk 7</text>    <g class="team" aria-label="18. Isaac Destroyer of Worlds: Wk 0: 16, Wk 1: 17, Wk 2: 16, Wk 3: 16, Wk 4: 18, Wk 5: 18, Wk 6: 16, Wk 7: 18">
+      <path class="halo" d="M28 312L77.1 332L126.3 312L175.4 312L224.6 352L273.7 352L322.9 312L372 352"/>
+      <path class="trace" d="M28 312L77.1 332L126.3 312L175.4 312L224.6 352L273.7 352L322.9 312L372 352"/>      <circle class="mark projected" cx="28" cy="312" r="3"/>      <circle class="mark" cx="77.1" cy="332" r="3"/>      <circle class="mark" cx="126.3" cy="312" r="3"/>      <circle class="mark" cx="175.4" cy="312" r="3"/>      <circle class="mark" cx="224.6" cy="352" r="3"/>      <circle class="mark" cx="273.7" cy="352" r="3"/>      <circle class="mark" cx="322.9" cy="312" r="3"/>      <circle class="mark" cx="372" cy="352" r="3"/>      <path class="hit" d="M28 312L77.1 332L126.3 312L175.4 312L224.6 352L273.7 352L322.9 312L372 352"/>
+      <text class="name" x="382" y="356">Isaac Destroyer of Worlds</text>
+    </g>    <g class="team" aria-label="17. pau-erful slacker: Wk 0: 10, Wk 1: 10, Wk 2: 4, Wk 3: 10, Wk 4: 12, Wk 5: 9, Wk 6: 17, Wk 7: 17">
+      <path class="halo" d="M28 192L77.1 192L126.3 72L175.4 192L224.6 232L273.7 172L322.9 332L372 332"/>
+      <path class="trace" d="M28 192L77.1 192L126.3 72L175.4 192L224.6 232L273.7 172L322.9 332L372 332"/>      <circle class="mark projected" cx="28" cy="192" r="3"/>      <circle class="mark" cx="77.1" cy="192" r="3"/>      <circle class="mark" cx="126.3" cy="72" r="3"/>      <circle class="mark" cx="175.4" cy="192" r="3"/>      <circle class="mark" cx="224.6" cy="232" r="3"/>      <circle class="mark" cx="273.7" cy="172" r="3"/>      <circle class="mark" cx="322.9" cy="332" r="3"/>      <circle class="mark" cx="372" cy="332" r="3"/>      <path class="hit" d="M28 192L77.1 192L126.3 72L175.4 192L224.6 232L273.7 172L322.9 332L372 332"/>
+      <text class="name" x="382" y="336">pau-erful slacker</text>
+    </g>    <g class="team" aria-label="16. #14th Scariest Team: Wk 0: 13, Wk 1: 16, Wk 2: 13, Wk 3: 13, Wk 4: 15, Wk 5: 16, Wk 6: 18, Wk 7: 16">
+      <path class="halo" d="M28 252L77.1 312L126.3 252L175.4 252L224.6 292L273.7 312L322.9 352L372 312"/>
+      <path class="trace" d="M28 252L77.1 312L126.3 252L175.4 252L224.6 292L273.7 312L322.9 352L372 312"/>      <circle class="mark projected" cx="28" cy="252" r="3"/>      <circle class="mark" cx="77.1" cy="312" r="3"/>      <circle class="mark" cx="126.3" cy="252" r="3"/>      <circle class="mark" cx="175.4" cy="252" r="3"/>      <circle class="mark" cx="224.6" cy="292" r="3"/>      <circle class="mark" cx="273.7" cy="312" r="3"/>      <circle class="mark" cx="322.9" cy="352" r="3"/>      <circle class="mark" cx="372" cy="312" r="3"/>      <path class="hit" d="M28 252L77.1 312L126.3 252L175.4 252L224.6 292L273.7 312L322.9 352L372 312"/>
+      <text class="name" x="382" y="316">#14th Scariest Team</text>
+    </g>    <g class="team" aria-label="15. Peter Piper Picked a Pick&amp;Roll: Wk 0: 9, Wk 1: 14, Wk 2: 15, Wk 3: 14, Wk 4: 14, Wk 5: 14, Wk 6: 14, Wk 7: 15">
+      <path class="halo" d="M28 172L77.1 272L126.3 292L175.4 272L224.6 272L273.7 272L322.9 272L372 292"/>
+      <path class="trace" d="M28 172L77.1 272L126.3 292L175.4 272L224.6 272L273.7 272L322.9 272L372 292"/>      <circle class="mark projected" cx="28" cy="172" r="3"/>      <circle class="mark" cx="77.1" cy="272" r="3"/>      <circle class="mark" cx="126.3" cy="292" r="3"/>      <circle class="mark" cx="175.4" cy="272" r="3"/>      <circle class="mark" cx="224.6" cy="272" r="3"/>      <circle class="mark" cx="273.7" cy="272" r="3"/>      <circle class="mark" cx="322.9" cy="272" r="3"/>      <circle class="mark" cx="372" cy="292" r="3"/>      <path class="hit" d="M28 172L77.1 272L126.3 292L175.4 272L224.6 272L273.7 272L322.9 272L372 292"/>
+      <text class="name" x="382" y="296">Peter Piper Picked a Pick&amp;Roll</text>
+    </g>    <g class="team" aria-label="14. The best wongster: Wk 0: 8, Wk 1: 7, Wk 2: 14, Wk 3: 15, Wk 4: 13, Wk 5: 12, Wk 6: 15, Wk 7: 14">
+      <path class="halo" d="M28 152L77.1 132L126.3 272L175.4 292L224.6 252L273.7 232L322.9 292L372 272"/>
+      <path class="trace" d="M28 152L77.1 132L126.3 272L175.4 292L224.6 252L273.7 232L322.9 292L372 272"/>      <circle class="mark projected" cx="28" cy="152" r="3"/>      <circle class="mark" cx="77.1" cy="132" r="3"/>      <circle class="mark" cx="126.3" cy="272" r="3"/>      <circle class="mark" cx="175.4" cy="292" r="3"/>      <circle class="mark" cx="224.6" cy="252" r="3"/>      <circle class="mark" cx="273.7" cy="232" r="3"/>      <circle class="mark" cx="322.9" cy="292" r="3"/>      <circle class="mark" cx="372" cy="272" r="3"/>      <path class="hit" d="M28 152L77.1 132L126.3 272L175.4 292L224.6 252L273.7 232L322.9 292L372 272"/>
+      <text class="name" x="382" y="276">The best wongster</text>
+    </g>    <g class="team" aria-label="13. Cade and friends: Wk 0: 15, Wk 1: 11, Wk 2: 17, Wk 3: 18, Wk 4: 17, Wk 5: 15, Wk 6: 13, Wk 7: 13">
+      <path class="halo" d="M28 292L77.1 212L126.3 332L175.4 352L224.6 332L273.7 292L322.9 252L372 252"/>
+      <path class="trace" d="M28 292L77.1 212L126.3 332L175.4 352L224.6 332L273.7 292L322.9 252L372 252"/>      <circle class="mark projected" cx="28" cy="292" r="3"/>      <circle class="mark" cx="77.1" cy="212" r="3"/>      <circle class="mark" cx="126.3" cy="332" r="3"/>      <circle class="mark" cx="175.4" cy="352" r="3"/>      <circle class="mark" cx="224.6" cy="332" r="3"/>      <circle class="mark" cx="273.7" cy="292" r="3"/>      <circle class="mark" cx="322.9" cy="252" r="3"/>      <circle class="mark" cx="372" cy="252" r="3"/>      <path class="hit" d="M28 292L77.1 212L126.3 332L175.4 352L224.6 332L273.7 292L322.9 252L372 252"/>
+      <text class="name" x="382" y="256">Cade and friends</text>
+    </g>    <g class="team" aria-label="12. California Burritos: Wk 0: 12, Wk 1: 4, Wk 2: 2, Wk 3: 7, Wk 4: 5, Wk 5: 11, Wk 6: 9, Wk 7: 12">
+      <path class="halo" d="M28 232L77.1 72L126.3 32L175.4 132L224.6 92L273.7 212L322.9 172L372 232"/>
+      <path class="trace" d="M28 232L77.1 72L126.3 32L175.4 132L224.6 92L273.7 212L322.9 172L372 232"/>      <circle class="mark projected" cx="28" cy="232" r="3"/>      <circle class="mark" cx="77.1" cy="72" r="3"/>      <circle class="mark" cx="126.3" cy="32" r="3"/>      <circle class="mark" cx="175.4" cy="132" r="3"/>      <circle class="mark" cx="224.6" cy="92" r="3"/>      <circle class="mark" cx="273.7" cy="212" r="3"/>      <circle class="mark" cx="322.9" cy="172" r="3"/>      <circle class="mark" cx="372" cy="232" r="3"/>      <path class="hit" d="M28 232L77.1 72L126.3 32L175.4 132L224.6 92L273.7 212L322.9 172L372 232"/>
+      <text class="name" x="382" y="236">California Burritos</text>
+    </g>    <g class="team" aria-label="11. Elsie’s World: Wk 0: 2, Wk 1: 2, Wk 2: 3, Wk 3: 3, Wk 4: 8, Wk 5: 10, Wk 6: 8, Wk 7: 11">
+      <path class="halo" d="M28 32L77.1 32L126.3 52L175.4 52L224.6 152L273.7 192L322.9 152L372 212"/>
+      <path class="trace" d="M28 32L77.1 32L126.3 52L175.4 52L224.6 152L273.7 192L322.9 152L372 212"/>      <circle class="mark projected" cx="28" cy="32" r="3"/>      <circle class="mark" cx="77.1" cy="32" r="3"/>      <circle class="mark" cx="126.3" cy="52" r="3"/>      <circle class="mark" cx="175.4" cy="52" r="3"/>      <circle class="mark" cx="224.6" cy="152" r="3"/>      <circle class="mark" cx="273.7" cy="192" r="3"/>      <circle class="mark" cx="322.9" cy="152" r="3"/>      <circle class="mark" cx="372" cy="212" r="3"/>      <path class="hit" d="M28 32L77.1 32L126.3 52L175.4 52L224.6 152L273.7 192L322.9 152L372 212"/>
+      <text class="name" x="382" y="216">Elsie’s World</text>
+    </g>    <g class="team" aria-label="10. Triton Aggies: Wk 0: 5, Wk 1: 5, Wk 2: 1, Wk 3: 1, Wk 4: 3, Wk 5: 5, Wk 6: 10, Wk 7: 10">
+      <path class="halo" d="M28 92L77.1 92L126.3 12L175.4 12L224.6 52L273.7 92L322.9 192L372 192"/>
+      <path class="trace" d="M28 92L77.1 92L126.3 12L175.4 12L224.6 52L273.7 92L322.9 192L372 192"/>      <circle class="mark projected" cx="28" cy="92" r="3"/>      <circle class="mark" cx="77.1" cy="92" r="3"/>      <circle class="mark" cx="126.3" cy="12" r="3"/>      <circle class="mark" cx="175.4" cy="12" r="3"/>      <circle class="mark" cx="224.6" cy="52" r="3"/>      <circle class="mark" cx="273.7" cy="92" r="3"/>      <circle class="mark" cx="322.9" cy="192" r="3"/>      <circle class="mark" cx="372" cy="192" r="3"/>      <path class="hit" d="M28 92L77.1 92L126.3 12L175.4 12L224.6 52L273.7 92L322.9 192L372 192"/>
+      <text class="name" x="382" y="196">Triton Aggies</text>
+    </g>    <g class="team" aria-label="9. Willy the baller: Wk 0: 17, Wk 1: 15, Wk 2: 18, Wk 3: 17, Wk 4: 16, Wk 5: 17, Wk 6: 11, Wk 7: 9">
+      <path class="halo" d="M28 332L77.1 292L126.3 352L175.4 332L224.6 312L273.7 332L322.9 212L372 172"/>
+      <path class="trace" d="M28 332L77.1 292L126.3 352L175.4 332L224.6 312L273.7 332L322.9 212L372 172"/>      <circle class="mark projected" cx="28" cy="332" r="3"/>      <circle class="mark" cx="77.1" cy="292" r="3"/>      <circle class="mark" cx="126.3" cy="352" r="3"/>      <circle class="mark" cx="175.4" cy="332" r="3"/>      <circle class="mark" cx="224.6" cy="312" r="3"/>      <circle class="mark" cx="273.7" cy="332" r="3"/>      <circle class="mark" cx="322.9" cy="212" r="3"/>      <circle class="mark" cx="372" cy="172" r="3"/>      <path class="hit" d="M28 332L77.1 292L126.3 352L175.4 332L224.6 312L273.7 332L322.9 212L372 172"/>
+      <text class="name" x="382" y="176">Willy the baller</text>
+    </g>    <g class="team" aria-label="8. Woo-Tang 4eva: Wk 0: 1, Wk 1: 1, Wk 2: 10, Wk 3: 6, Wk 4: 9, Wk 5: 8, Wk 6: 7, Wk 7: 8">
+      <path class="halo" d="M28 12L77.1 12L126.3 192L175.4 112L224.6 172L273.7 152L322.9 132L372 152"/>
+      <path class="trace" d="M28 12L77.1 12L126.3 192L175.4 112L224.6 172L273.7 152L322.9 132L372 152"/>      <circle class="mark projected" cx="28" cy="12" r="3"/>      <circle class="mark" cx="77.1" cy="12" r="3"/>      <circle class="mark" cx="126.3" cy="192" r="3"/>      <circle class="mark" cx="175.4" cy="112" r="3"/>      <circle class="mark" cx="224.6" cy="172" r="3"/>      <circle class="mark" cx="273.7" cy="152" r="3"/>      <circle class="mark" cx="322.9" cy="132" r="3"/>      <circle class="mark" cx="372" cy="152" r="3"/>      <path class="hit" d="M28 12L77.1 12L126.3 192L175.4 112L224.6 172L273.7 152L322.9 132L372 152"/>
+      <text class="name" x="382" y="156">Woo-Tang 4eva</text>
+    </g>    <g class="team" aria-label="7. WEE-TOO-TALL: Wk 0: 4, Wk 1: 3, Wk 2: 12, Wk 3: 12, Wk 4: 11, Wk 5: 13, Wk 6: 12, Wk 7: 7">
+      <path class="halo" d="M28 72L77.1 52L126.3 232L175.4 232L224.6 212L273.7 252L322.9 232L372 132"/>
+      <path class="trace" d="M28 72L77.1 52L126.3 232L175.4 232L224.6 212L273.7 252L322.9 232L372 132"/>      <circle class="mark projected" cx="28" cy="72" r="3"/>      <circle class="mark" cx="77.1" cy="52" r="3"/>      <circle class="mark" cx="126.3" cy="232" r="3"/>      <circle class="mark" cx="175.4" cy="232" r="3"/>      <circle class="mark" cx="224.6" cy="212" r="3"/>      <circle class="mark" cx="273.7" cy="252" r="3"/>      <circle class="mark" cx="322.9" cy="232" r="3"/>      <circle class="mark" cx="372" cy="132" r="3"/>      <path class="hit" d="M28 72L77.1 52L126.3 232L175.4 232L224.6 212L273.7 252L322.9 232L372 132"/>
+      <text class="name" x="382" y="136">WEE-TOO-TALL</text>
+    </g>    <g class="team top series-6" aria-label="6. 🥭 smoothie’s team: Wk 0: 6, Wk 1: 13, Wk 2: 11, Wk 3: 11, Wk 4: 10, Wk 5: 6, Wk 6: 6, Wk 7: 6">
+      <path class="halo" d="M28 112L77.1 252L126.3 212L175.4 212L224.6 192L273.7 112L322.9 112L372 112"/>
+      <path class="trace" d="M28 112L77.1 252L126.3 212L175.4 212L224.6 192L273.7 112L322.9 112L372 112"/>      <circle class="mark projected" cx="28" cy="112" r="3"/>      <circle class="mark" cx="77.1" cy="252" r="3"/>      <circle class="mark" cx="126.3" cy="212" r="3"/>      <circle class="mark" cx="175.4" cy="212" r="3"/>      <circle class="mark" cx="224.6" cy="192" r="3"/>      <circle class="mark" cx="273.7" cy="112" r="3"/>      <circle class="mark" cx="322.9" cy="112" r="3"/>      <circle class="mark" cx="372" cy="112" r="3"/>      <path class="hit" d="M28 112L77.1 252L126.3 212L175.4 212L224.6 192L273.7 112L322.9 112L372 112"/>
+      <text class="name" x="382" y="116">🥭 smoothie’s team</text>
+    </g>    <g class="team top series-5" aria-label="5. 3rd Rock from the Suns: Wk 0: 7, Wk 1: 8, Wk 2: 8, Wk 3: 5, Wk 4: 2, Wk 5: 3, Wk 6: 3, Wk 7: 5">
+      <path class="halo" d="M28 132L77.1 152L126.3 152L175.4 92L224.6 32L273.7 52L322.9 52L372 92"/>
+      <path class="trace" d="M28 132L77.1 152L126.3 152L175.4 92L224.6 32L273.7 52L322.9 52L372 92"/>      <circle class="mark projected" cx="28" cy="132" r="3"/>      <circle class="mark" cx="77.1" cy="152" r="3"/>      <circle class="mark" cx="126.3" cy="152" r="3"/>      <circle class="mark" cx="175.4" cy="92" r="3"/>      <circle class="mark" cx="224.6" cy="32" r="3"/>      <circle class="mark" cx="273.7" cy="52" r="3"/>      <circle class="mark" cx="322.9" cy="52" r="3"/>      <circle class="mark" cx="372" cy="92" r="3"/>      <path class="hit" d="M28 132L77.1 152L126.3 152L175.4 92L224.6 32L273.7 52L322.9 52L372 92"/>
+      <text class="name" x="382" y="96">3rd Rock from the Suns</text>
+    </g>    <g class="team top series-4" aria-label="4. The Wongster: Wk 0: 3, Wk 1: 18, Wk 2: 7, Wk 3: 8, Wk 4: 6, Wk 5: 2, Wk 6: 5, Wk 7: 4">
+      <path class="halo" d="M28 52L77.1 352L126.3 132L175.4 152L224.6 112L273.7 32L322.9 92L372 72"/>
+      <path class="trace" d="M28 52L77.1 352L126.3 132L175.4 152L224.6 112L273.7 32L322.9 92L372 72"/>      <circle class="mark projected" cx="28" cy="52" r="3"/>      <circle class="mark" cx="77.1" cy="352" r="3"/>      <circle class="mark" cx="126.3" cy="132" r="3"/>      <circle class="mark" cx="175.4" cy="152" r="3"/>      <circle class="mark" cx="224.6" cy="112" r="3"/>      <circle class="mark" cx="273.7" cy="32" r="3"/>      <circle class="mark" cx="322.9" cy="92" r="3"/>      <circle class="mark" cx="372" cy="72" r="3"/>      <path class="hit" d="M28 52L77.1 352L126.3 132L175.4 152L224.6 112L273.7 32L322.9 92L372 72"/>
+      <text class="name" x="382" y="76">The Wongster</text>
+    </g>    <g class="team top series-3" aria-label="3. God&#39;s Favorite Danny: Wk 0: 18, Wk 1: 12, Wk 2: 6, Wk 3: 2, Wk 4: 1, Wk 5: 1, Wk 6: 1, Wk 7: 3">
+      <path class="halo" d="M28 352L77.1 232L126.3 112L175.4 32L224.6 12L273.7 12L322.9 12L372 52"/>
+      <path class="trace" d="M28 352L77.1 232L126.3 112L175.4 32L224.6 12L273.7 12L322.9 12L372 52"/>      <circle class="mark projected" cx="28" cy="352" r="3"/>      <circle class="mark" cx="77.1" cy="232" r="3"/>      <circle class="mark" cx="126.3" cy="112" r="3"/>      <circle class="mark" cx="175.4" cy="32" r="3"/>      <circle class="mark" cx="224.6" cy="12" r="3"/>      <circle class="mark" cx="273.7" cy="12" r="3"/>      <circle class="mark" cx="322.9" cy="12" r="3"/>      <circle class="mark" cx="372" cy="52" r="3"/>      <path class="hit" d="M28 352L77.1 232L126.3 112L175.4 32L224.6 12L273.7 12L322.9 12L372 52"/>
+      <text class="name" x="382" y="56">God&#39;s Favorite Danny</text>
+    </g>    <g class="team top series-2" aria-label="2. Lebron’s Coach: Wk 0: 14, Wk 1: 9, Wk 2: 5, Wk 3: 4, Wk 4: 4, Wk 5: 7, Wk 6: 4, Wk 7: 2">
+      <path class="halo" d="M28 272L77.1 172L126.3 92L175.4 72L224.6 72L273.7 132L322.9 72L372 32"/>
+      <path class="trace" d="M28 272L77.1 172L126.3 92L175.4 72L224.6 72L273.7 132L322.9 72L372 32"/>      <circle class="mark projected" cx="28" cy="272" r="3"/>      <circle class="mark" cx="77.1" cy="172" r="3"/>      <circle class="mark" cx="126.3" cy="92" r="3"/>      <circle class="mark" cx="175.4" cy="72" r="3"/>      <circle class="mark" cx="224.6" cy="72" r="3"/>      <circle class="mark" cx="273.7" cy="132" r="3"/>      <circle class="mark" cx="322.9" cy="72" r="3"/>      <circle class="mark" cx="372" cy="32" r="3"/>      <path class="hit" d="M28 272L77.1 172L126.3 92L175.4 72L224.6 72L273.7 132L322.9 72L372 32"/>
+      <text class="name" x="382" y="36">Lebron’s Coach</text>
+    </g>    <g class="team top series-1" aria-label="1. The Lou Whoppers: Wk 0: 11, Wk 1: 6, Wk 2: 9, Wk 3: 9, Wk 4: 7, Wk 5: 4, Wk 6: 2, Wk 7: 1">
+      <path class="halo" d="M28 212L77.1 112L126.3 172L175.4 172L224.6 132L273.7 72L322.9 32L372 12"/>
+      <path class="trace" d="M28 212L77.1 112L126.3 172L175.4 172L224.6 132L273.7 72L322.9 32L372 12"/>      <circle class="mark projected" cx="28" cy="212" r="3"/>      <circle class="mark" cx="77.1" cy="112" r="3"/>      <circle class="mark" cx="126.3" cy="172" r="3"/>      <circle class="mark" cx="175.4" cy="172" r="3"/>      <circle class="mark" cx="224.6" cy="132" r="3"/>      <circle class="mark" cx="273.7" cy="72" r="3"/>      <circle class="mark" cx="322.9" cy="32" r="3"/>      <circle class="mark" cx="372" cy="12" r="3"/>      <path class="hit" d="M28 212L77.1 112L126.3 172L175.4 172L224.6 132L273.7 72L322.9 32L372 12"/>
+      <text class="name" x="382" y="16">The Lou Whoppers</text>
+    </g>  </svg>
+  </div>
+  <details class="rank-table">
+    <summary>Rank by week</summary>
+    <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Team</th>          <th scope="col">Wk 0</th>          <th scope="col">Wk 1</th>          <th scope="col">Wk 2</th>          <th scope="col">Wk 3</th>          <th scope="col">Wk 4</th>          <th scope="col">Wk 5</th>          <th scope="col">Wk 6</th>          <th scope="col">Wk 7</th>        </tr>
+      </thead>
+      <tbody>        <tr>
+          <th scope="row">The Lou Whoppers</th>          <td>11</td>          <td>6</td>          <td>9</td>          <td>9</td>          <td>7</td>          <td>4</td>          <td>2</td>          <td>1</td>        </tr>        <tr>
+          <th scope="row">Lebron’s Coach</th>          <td>14</td>          <td>9</td>          <td>5</td>          <td>4</td>          <td>4</td>          <td>7</td>          <td>4</td>          <td>2</td>        </tr>        <tr>
+          <th scope="row">God&#39;s Favorite Danny</th>          <td>18</td>          <td>12</td>          <td>6</td>          <td>2</td>          <td>1</td>          <td>1</td>          <td>1</td>          <td>3</td>        </tr>        <tr>
+          <th scope="row">The Wongster</th>          <td>3</td>          <td>18</td>          <td>7</td>          <td>8</td>          <td>6</td>          <td>2</td>          <td>5</td>          <td>4</td>        </tr>        <tr>
+          <th scope="row">3rd Rock from the Suns</th>          <td>7</td>          <td>8</td>          <td>8</td>          <td>5</td>          <td>2</td>          <td>3</td>          <td>3</td>          <td>5</td>        </tr>        <tr>
+          <th scope="row">🥭 smoothie’s team</th>          <td>6</td>          <td>13</td>          <td>11</td>          <td>11</td>          <td>10</td>          <td>6</td>          <td>6</td>          <td>6</td>        </tr>        <tr>
+          <th scope="row">WEE-TOO-TALL</th>          <td>4</td>          <td>3</td>          <td>12</td>          <td>12</td>          <td>11</td>          <td>13</td>          <td>12</td>          <td>7</td>        </tr>        <tr>
+          <th scope="row">Woo-Tang 4eva</th>          <td>1</td>          <td>1</td>          <td>10</td>          <td>6</td>          <td>9</td>          <td>8</td>          <td>7</td>          <td>8</td>        </tr>        <tr>
+          <th scope="row">Willy the baller</th>          <td>17</td>          <td>15</td>          <td>18</td>          <td>17</td>          <td>16</td>          <td>17</td>          <td>11</td>          <td>9</td>        </tr>        <tr>
+          <th scope="row">Triton Aggies</th>          <td>5</td>          <td>5</td>          <td>1</td>          <td>1</td>          <td>3</td>          <td>5</td>          <td>10</td>          <td>10</td>        </tr>        <tr>
+          <th scope="row">Elsie’s World</th>          <td>2</td>          <td>2</td>          <td>3</td>          <td>3</td>          <td>8</td>          <td>10</td>          <td>8</td>          <td>11</td>        </tr>        <tr>
+          <th scope="row">California Burritos</th>          <td>12</td>          <td>4</td>          <td>2</td>          <td>7</td>          <td>5</td>          <td>11</td>          <td>9</td>          <td>12</td>        </tr>        <tr>
+          <th scope="row">Cade and friends</th>          <td>15</td>          <td>11</td>          <td>17</td>          <td>18</td>          <td>17</td>          <td>15</td>          <td>13</td>          <td>13</td>        </tr>        <tr>
+          <th scope="row">The best wongster</th>          <td>8</td>          <td>7</td>          <td>14</td>          <td>15</td>          <td>13</td>          <td>12</td>          <td>15</td>          <td>14</td>        </tr>        <tr>
+          <th scope="row">Peter Piper Picked a Pick&amp;Roll</th>          <td>9</td>          <td>14</td>          <td>15</td>          <td>14</td>          <td>14</td>          <td>14</td>          <td>14</td>          <td>15</td>        </tr>        <tr>
+          <th scope="row">#14th Scariest Team</th>          <td>13</td>          <td>16</td>          <td>13</td>          <td>13</td>          <td>15</td>          <td>16</td>          <td>18</td>          <td>16</td>        </tr>        <tr>
+          <th scope="row">pau-erful slacker</th>          <td>10</td>          <td>10</td>          <td>4</td>          <td>10</td>          <td>12</td>          <td>9</td>          <td>17</td>          <td>17</td>        </tr>        <tr>
+          <th scope="row">Isaac Destroyer of Worlds</th>          <td>16</td>          <td>17</td>          <td>16</td>          <td>16</td>          <td>18</td>          <td>18</td>          <td>16</td>          <td>18</td>        </tr>      </tbody>
+    </table>
+    </div>
+  </details>
+  <script>// Purely additive (constitution Principle IV): without this script the chart
+// still shows every line, the top six, and hover tracing. It adds keyboard
+// and tap selection, which keeps one team traced until it is tapped again.
+(function () {
+  var chart = document.getElementById("rank-chart");
+  if (!chart) return;
+  var selected = null;
+  var home = null;
+
+  function select(team) {
+    if (selected) {
+      selected.classList.remove("selected");
+      selected.setAttribute("aria-pressed", "false");
+      // Back to its place, so the top six draw over it again.
+      chart.insertBefore(selected, home);
+    }
+    selected = team === selected ? null : team;
+    if (selected) {
+      home = selected.nextSibling;
+      selected.classList.add("selected");
+      selected.setAttribute("aria-pressed", "true");
+      chart.appendChild(selected);
+    }
+  }
+
+  Array.prototype.forEach.call(chart.querySelectorAll(".team"), function (team) {
+    team.setAttribute("tabindex", "0");
+    team.setAttribute("role", "button");
+    team.setAttribute("aria-pressed", "false");
+    team.addEventListener("click", function () { select(team); });
+    team.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        select(team);
+      }
+    });
+  });
+})();</script>
+</section>
+
+<section aria-labelledby="writeup-heading">
+  <h2 id="writeup-heading" class="headline">Advent Week: Hope, Peace, Joy, and a Very Crowded Injured List</h2>
+  <p>Advent is the season of waiting, and friends, this league has been waiting all week — waiting on IL stints to end, waiting on trades to clear, waiting on that one guy who is absolutely going to start hitting threes any day now. Light the first candle, check the standings, and let&#39;s see who got their gifts early.</p>  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">1.</span> <strong>The Lou Whoppers</strong> <span class="note-move move-up">up 1</span></p>
+    <p>The Lou Whoppers climb to No. 1 at 39-23-1, which is a nice present to open in week one of Advent. Best-in-league boards and free throws — they rebound like they&#39;re first in line at the potluck. Markkanen came off IL, Fox went on, and Hartenstein got listed out, so the waiting room stays busy at the top.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">2.</span> <strong>Lebron’s Coach</strong> <span class="note-move move-up">up 2</span></p>
+    <p>Lebron&#39;s Coach moves up to second at 37-24-2 after the busiest trade-week in the congregation — Grayson Allen out, Landry Shamet and Wendell Carter Jr. in, Buddy Hield and Aaron Wiggins out. Noah played three wise men at once. Steals and threes remain the gift that keeps on giving; assists and blocks remain regifted.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">3.</span> <strong>God&#39;s Favorite Danny</strong> <span class="note-move move-down">down 2</span></p>
+    <p>God&#39;s Favorite Danny slips a notch or two to third, but 39-21-3 is still the best record on the board, so hold the lamentations. Lillard to IL, Reaves back off it, and Terrence Shannon Jr. arrived and then departed — a short stay in the manger. Assists and steals still hum.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">4.</span> <strong>The Wongster</strong> <span class="note-move move-up">up 1</span></p>
+    <p>The Wongster nudges up to fourth at 35-27-1, scoring and shooting free throws with the serenity of a choir that actually rehearsed. The schedule has not been kind lately; patience is, conveniently, the theme of the season.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">5.</span> <strong>3rd Rock from the Suns</strong> <span class="note-move move-down">down 2</span></p>
+    <p>3rd Rock from the Suns settles in at fifth. Giannis is no longer listed out and Jerami Grant joined the roster, which is a decent Advent-calendar haul for one week. Assists and blocks are strong; the free-throw line is still doing some soul-searching.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">6.</span> <strong>🥭 smoothie’s team</strong> <span class="note-move move-flat">even</span></p>
+    <p>🥭 smoothie&#39;s team holds steady at sixth, 30-31-2, blending rebounds and assists just the way Yoonho likes it. Queta got listed out while P.J. Washington came back — one in, one out, smoothie unspilled.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">7.</span> <strong>WEE-TOO-TALL</strong> <span class="note-move move-up">up 5</span></p>
+    <p>Biggest riser of the week: WEE-TOO-TALL vaults five spots to seventh. The stable filled up fast — LeBron came off IL, Anthony Davis came off IL, and Nic Claxton is no longer listed out. Having your big men back for Advent likely reflects well on everything that followed, and the blocks and scoring are already preaching. The 22-38-3 record is harsher than the actual basketball has been.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">8.</span> <strong>Woo-Tang 4eva</strong> <span class="note-move move-down">down 1</span></p>
+    <p>Woo-Tang 4eva slide one spot to eighth, which is barely a slide at all — more of a gentle shuffle down the pew. Curry is off IL but has been quieter than usual, Aaron Gordon left and returned, and Grayson Allen arrived. At 35-27-1, Woo is still very much in the hunt.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">9.</span> <strong>Willy the baller</strong> <span class="note-move move-up">up 2</span></p>
+    <p>Willy the baller climbs a couple to ninth at 32-28-3. Reed Sheppard came aboard, Bobby Portis moved on, and Franz Wagner headed to IL. Scoring and steals keep William in the mix; the free-throw line is a work in progress, and aren&#39;t we all.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">10.</span> <strong>Triton Aggies</strong> <span class="note-move move-flat">even</span></p>
+    <p>Triton Aggies hold at 10th with a tidy 34-28-1. Luka got listed out, which is the kind of news that makes a manager light all four candles at once. Peyton Watson came and went.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">11.</span> <strong>Elsie’s World</strong> <span class="note-move move-down">down 3</span></p>
+    <p>Elsie&#39;s World dips three to 11th. Payton Pritchard getting listed out probably didn&#39;t help, and Ayo Dosunmu&#39;s been well below his usual level over his last stretch, which may have thinned things out further. The good news: Evan Mobley is off IL and SGA is no longer listed out. Reinforcements are, as the season says, on the way.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">12.</span> <strong>California Burritos</strong> <span class="note-move move-down">down 3</span></p>
+    <p>California Burritos slide three to 12th at 31-29-3. Jalen Johnson getting listed out likely reflects some of the chill here — that&#39;s a big ingredient to lose from the recipe. Nurkić coming off IL and Ryan Rollins joining helps restock the pantry, and the field-goal efficiency and assists are still elite. Brian&#39;s wrap will hold.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">13.</span> <strong>Cade and friends</strong> <span class="note-move move-flat">even</span></p>
+    <p>Cade and friends stay at 13th through a week of genuine upheaval: Cade listed out and then to IL, Dejounte Murray off IL, Jerami Grant dropped, and a three-player swap bringing in Buddy Hield and Aaron Wiggins. Mostly friends at the moment, but Ling-jet&#39;s ball security and three-point shooting travel well.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">14.</span> <strong>The best wongster</strong> <span class="note-move move-up">up 1</span></p>
+    <p>The best wongster ticks up to 14th. Keenan sent OG Anunoby out and brought Darryn Peterson in, Tobias Harris is off IL, Norman Powell went on, and RJ Barrett is no longer listed out. That&#39;s a lot of doors opening and closing — efficient shooting and careful ball-handling remain the calling cards.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">15.</span> <strong>Peter Piper Picked a Pick&amp;Roll</strong> <span class="note-move move-down">down 1</span></p>
+    <p>Peter Piper Picked a Pick&amp;Roll eases down one to 15th, with OG Anunoby newly in the fold and Keegan Murray listed out. Blocks and ball security are legitimately good here; at 33-30-0, the pieces are closer than the rank suggests.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">16.</span> <strong>#14th Scariest Team</strong> <span class="note-move move-up">up 2</span></p>
+    <p>#14th Scariest Team climbs a pair to 16th, which means the name is getting more accurate by the week — careful now, Paul. Myles Turner got listed out, but the efficiency and the low turnovers keep humming along.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">17.</span> <strong>pau-erful slacker</strong> <span class="note-move move-flat">even</span></p>
+    <p>Pau-erful slacker holds at 17th. Paul George came back and then got listed out again, and he&#39;s been below his usual level of late — a tough rhythm to settle into. The free-throw shooting is genuinely among the league&#39;s best, so there&#39;s a candle still lit.</p>
+  </div>
+  <div class="team-note">
+    <p class="team-note-head"><span class="note-rank">18.</span> <strong>Isaac Destroyer of Worlds</strong> <span class="note-move move-down">down 2</span></p>
+    <p>Isaac Destroyer of Worlds rounds out the list at 18th after an IL week that read like a long Advent reading: LaMelo on, Zach LaVine on and then off, Jaylen Brown on, Ja Morant off. Kyle Kuzma and Terrence Shannon Jr. joined the cause, and Jaden McDaniels has been quiet lately. Isaac still leads the way in free throws and taking care of the ball — the foundation is there, the health just isn&#39;t yet.</p>
+  </div>
+  <p>That&#39;s Advent in a nutshell: a lot of hoping, a lot of waiting, and one team that got its big men back and immediately started singing. Keep your lineups set, keep your IL spots tidy, and remember — the season isn&#39;t about who&#39;s leading in week seven. It&#39;s about who&#39;s ready when the waiting ends. See you next week, and go in peace (after you set your lineup).</p>
+</section>
+</main>
+
+<footer>
+  <p><a class="back" href="index.html" aria-label="All weeks">&larr;</a></p>
+  <p class="meta">Updated 2026-12-13</p>
+</footer>
+</body>
+</html>
