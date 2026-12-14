@@ -1,0 +1,1203 @@
+{
+  "algorithm_version": "v1",
+  "constants": {
+    "caw_weight": 0.35,
+    "emw_weight": 0.65,
+    "matchup_win_threshold": 5.0,
+    "recency_half_life_weeks": 4.0,
+    "shrinkage_k": 3.0,
+    "significant_rank_change": 3.0,
+    "standout_baseline_multiple": 1.5,
+    "standout_min_games": 2.0
+  },
+  "entry_id": "entry-001",
+  "events": [
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-add-4679159bc0ba",
+      "occurred_on": "2026-11-22",
+      "player_name": "Tre Jones",
+      "summary": "Tre Jones added by Triton Aggies between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "add"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-drop-0ed33ae5a7d7",
+      "occurred_on": "2026-11-22",
+      "player_name": "Peyton Watson",
+      "summary": "Peyton Watson dropped by The Wongster between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "drop"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-drop-31c02f0eddb3",
+      "occurred_on": "2026-11-22",
+      "player_name": "DeMar DeRozan",
+      "summary": "DeMar DeRozan dropped by God's Favorite Danny between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "drop"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-drop-4c5fd1abf54d",
+      "occurred_on": "2026-11-22",
+      "player_name": "Draymond Green",
+      "summary": "Draymond Green dropped by The Wongster between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "drop"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-drop-989c62f5dc6f",
+      "occurred_on": "2026-11-22",
+      "player_name": "Obi Toppin",
+      "summary": "Obi Toppin dropped by Isaac Destroyer of Worlds between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "drop"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-drop-ee7c4b77e4e6",
+      "occurred_on": "2026-11-22",
+      "player_name": "Reed Sheppard",
+      "summary": "Reed Sheppard dropped by Triton Aggies between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "drop"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "IL",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-1b5448360528",
+      "occurred_on": "2026-11-22",
+      "player_name": "Kon Knueppel",
+      "summary": "Kon Knueppel (Elsie’s World) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "IL",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-2188688c326e",
+      "occurred_on": "2026-11-22",
+      "player_name": "Stephen Curry",
+      "summary": "Stephen Curry (Woo-Tang 4eva) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "IL",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-28c525680933",
+      "occurred_on": "2026-11-22",
+      "player_name": "Evan Mobley",
+      "summary": "Evan Mobley (Elsie’s World) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "IL",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-29130ea030e3",
+      "occurred_on": "2026-11-22",
+      "player_name": "Michael Porter Jr.",
+      "summary": "Michael Porter Jr. (Lebron’s Coach) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "IL",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-2d41e2a9bb5a",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jaren Jackson Jr.",
+      "summary": "Jaren Jackson Jr. (Elsie’s World) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "IL",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-3f9e05ba68eb",
+      "occurred_on": "2026-11-22",
+      "player_name": "Trey Murphy III",
+      "summary": "Trey Murphy III (Lebron’s Coach) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "IL",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-42f70f87bc1c",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jaylen Brown",
+      "summary": "Jaylen Brown (Isaac Destroyer of Worlds) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "IL",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-43d072a3f2ba",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jalen Suggs",
+      "summary": "Jalen Suggs (🥭 smoothie’s team) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "IL",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-60748045bfa4",
+      "occurred_on": "2026-11-22",
+      "player_name": "CJ McCollum",
+      "summary": "CJ McCollum (Triton Aggies) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "IL",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-7ef74b8ea7bf",
+      "occurred_on": "2026-11-22",
+      "player_name": "Norman Powell",
+      "summary": "Norman Powell (The best wongster) IL to O between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "IL",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-il-e004bf578e99",
+      "occurred_on": "2026-11-22",
+      "player_name": "Scottie Barnes",
+      "summary": "Scottie Barnes (The Wongster) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "il"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-move-a00eb76edf03",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jerami Grant",
+      "summary": "Jerami Grant moved from Lebron’s Coach to Cade and friends between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.16"
+      ],
+      "type": "move"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-move-d4e99dc28e92",
+      "occurred_on": "2026-11-22",
+      "player_name": "Shaedon Sharpe",
+      "summary": "Shaedon Sharpe moved from God's Favorite Danny to Lebron’s Coach between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.14"
+      ],
+      "type": "move"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-1673c7eeac06",
+      "occurred_on": "2026-11-22",
+      "player_name": "Zach LaVine",
+      "summary": "Zach LaVine (Isaac Destroyer of Worlds) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-25755885f6a4",
+      "occurred_on": "2026-11-22",
+      "player_name": "OG Anunoby",
+      "summary": "OG Anunoby (The best wongster) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-269625de5535",
+      "occurred_on": "2026-11-22",
+      "player_name": "Giannis Antetokounmpo",
+      "summary": "Giannis Antetokounmpo (3rd Rock from the Suns) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-3bd7a2590ecd",
+      "occurred_on": "2026-11-22",
+      "player_name": "Dylan Harper",
+      "summary": "Dylan Harper (WEE-TOO-TALL) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.13"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-4c47221cd468",
+      "occurred_on": "2026-11-22",
+      "player_name": "P.J. Washington",
+      "summary": "P.J. Washington (🥭 smoothie’s team) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-6ce47e77b3d9",
+      "occurred_on": "2026-11-22",
+      "player_name": "Andrew Nembhard",
+      "summary": "Andrew Nembhard (3rd Rock from the Suns) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-75c46d7278dc",
+      "occurred_on": "2026-11-22",
+      "player_name": "Joel Embiid",
+      "summary": "Joel Embiid (Woo-Tang 4eva) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-795fe2123d90",
+      "occurred_on": "2026-11-22",
+      "player_name": "Fred VanVleet",
+      "summary": "Fred VanVleet (3rd Rock from the Suns) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-79b4f12e81e0",
+      "occurred_on": "2026-11-22",
+      "player_name": "S. Gilgeous-Alexander",
+      "summary": "S. Gilgeous-Alexander (Elsie’s World) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-8e318d2f9aa4",
+      "occurred_on": "2026-11-22",
+      "player_name": "RJ Barrett",
+      "summary": "RJ Barrett (The best wongster) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-96a9956644d1",
+      "occurred_on": "2026-11-22",
+      "player_name": "Grayson Allen",
+      "summary": "Grayson Allen (Lebron’s Coach) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-9bd9b51b2b25",
+      "occurred_on": "2026-11-22",
+      "player_name": "Nic Claxton",
+      "summary": "Nic Claxton (WEE-TOO-TALL) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.13"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "Q",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-9dc5c496bb2f",
+      "occurred_on": "2026-11-22",
+      "player_name": "De'Aaron Fox",
+      "summary": "De'Aaron Fox (The Lou Whoppers) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.10"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-ac000ef1d08e",
+      "occurred_on": "2026-11-22",
+      "player_name": "Brandon Ingram",
+      "summary": "Brandon Ingram (pau-erful slacker) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-d1cbcd968d68",
+      "occurred_on": "2026-11-22",
+      "player_name": "Cameron Boozer",
+      "summary": "Cameron Boozer (pau-erful slacker) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-ebdf86601fe9",
+      "occurred_on": "2026-11-22",
+      "player_name": "Ryan Rollins",
+      "summary": "Ryan Rollins (Isaac Destroyer of Worlds) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "",
+        "old_status": "O",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-f436dbb85c73",
+      "occurred_on": "2026-11-22",
+      "player_name": "Ty Jerome",
+      "summary": "Ty Jerome (Woo-Tang 4eva) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "new_status": "O",
+        "old_status": "",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-out-f7aa1e216d75",
+      "occurred_on": "2026-11-22",
+      "player_name": "Paul George",
+      "summary": "Paul George (pau-erful slacker) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "out"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-trade-03478bb481f4",
+      "occurred_on": "2026-11-22",
+      "player_name": "Josh Giddey",
+      "summary": "Josh Giddey traded from Cade and friends to The Wongster between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07",
+        "t.16"
+      ],
+      "type": "trade"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-trade-12726b2844e7",
+      "occurred_on": "2026-11-22",
+      "player_name": "Desmond Bane",
+      "summary": "Desmond Bane traded from Lebron’s Coach to WEE-TOO-TALL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.13"
+      ],
+      "type": "trade"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-trade-649133fd8e34",
+      "occurred_on": "2026-11-22",
+      "player_name": "Moussa Diabaté",
+      "summary": "Moussa Diabaté traded from WEE-TOO-TALL to Lebron’s Coach between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.13"
+      ],
+      "type": "trade"
+    },
+    {
+      "detail": {
+        "from_day": "2026-11-15",
+        "to_day": "2026-11-22"
+      },
+      "event_id": "evt-05-trade-84bc41fbc9ae",
+      "occurred_on": "2026-11-22",
+      "player_name": "Kyrie Irving",
+      "summary": "Kyrie Irving traded from The Wongster to Cade and friends between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07",
+        "t.16"
+      ],
+      "type": "trade"
+    }
+  ],
+  "ranking": {
+    "algorithm_version": "v1",
+    "draft_algorithm_version": "",
+    "entries": [
+      {
+        "actual_win_pct": 1.0,
+        "category_profile": {
+          "ast": 0.9117647058823529,
+          "blk": 0.35294117647058826,
+          "fg_pct": 0.47058823529411764,
+          "ft_pct": 0.7647058823529411,
+          "pts": 0.9411764705882353,
+          "reb": 0.5882352941176471,
+          "stl": 0.9117647058823529,
+          "to": 0.17647058823529413,
+          "tpm": 1.0
+        },
+        "caw": 0.6660162074318262,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.8818317384146339,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.6312513655772453,
+        "previous_rank": 1,
+        "rank": 1,
+        "rank_change": 0,
+        "roster_prior": 0.3395098039215686,
+        "schedule_luck": 0.11816826158536609,
+        "team_id": "t.14",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.4,
+        "category_profile": {
+          "ast": 0.9117647058823529,
+          "blk": 0.11764705882352941,
+          "fg_pct": 0.8235294117647058,
+          "ft_pct": 0.35294117647058826,
+          "pts": 0.8823529411764706,
+          "reb": 0.7647058823529411,
+          "stl": 0.7647058823529411,
+          "to": 0.0,
+          "tpm": 0.4411764705882353
+        },
+        "caw": 0.5472295605280914,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.6221955821292842,
+        "emw_proj": null,
+        "luck_band": "VERY_UNLUCKY",
+        "movement": "significant",
+        "performance_weight": 0.625,
+        "power_score": 0.589385186311424,
+        "previous_rank": 6,
+        "rank": 2,
+        "rank_change": 4,
+        "roster_prior": 0.5784313725490196,
+        "schedule_luck": -0.22219558212928414,
+        "team_id": "t.07",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.4,
+        "category_profile": {
+          "ast": 0.4117647058823529,
+          "blk": 0.9705882352941176,
+          "fg_pct": 0.5882352941176471,
+          "ft_pct": 0.0,
+          "pts": 0.0,
+          "reb": 0.17647058823529413,
+          "stl": 0.4411764705882353,
+          "to": 0.7352941176470589,
+          "tpm": 0.23529411764705882
+        },
+        "caw": 0.5724893557840076,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.6093654666836765,
+        "emw_proj": null,
+        "luck_band": "VERY_UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.5861691203591718,
+        "previous_rank": 2,
+        "rank": 3,
+        "rank_change": -1,
+        "roster_prior": 0.5690196078431373,
+        "schedule_luck": -0.2093654666836765,
+        "team_id": "t.01",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.8,
+        "category_profile": {
+          "ast": 0.8235294117647058,
+          "blk": 0.6470588235294118,
+          "fg_pct": 0.8823529411764706,
+          "ft_pct": 0.9411764705882353,
+          "pts": 0.29411764705882354,
+          "reb": 0.9411764705882353,
+          "stl": 0.6470588235294118,
+          "to": 0.2647058823529412,
+          "tpm": 0.058823529411764705
+        },
+        "caw": 0.6084380856824428,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.8016134999999346,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "significant",
+        "performance_weight": 0.625,
+        "power_score": 0.5697071979709489,
+        "previous_rank": 7,
+        "rank": 4,
+        "rank_change": 3,
+        "roster_prior": 0.2958823529411765,
+        "schedule_luck": -0.0016134999999345423,
+        "team_id": "t.10",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.6,
+        "category_profile": {
+          "ast": 0.5588235294117647,
+          "blk": 0.0,
+          "fg_pct": 0.11764705882352941,
+          "ft_pct": 0.8235294117647058,
+          "pts": 0.23529411764705882,
+          "reb": 0.08823529411764706,
+          "stl": 0.4411764705882353,
+          "to": 0.5882352941176471,
+          "tpm": 0.11764705882352941
+        },
+        "caw": 0.494161875362972,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.46353770059886545,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.5636159834568804,
+        "previous_rank": 3,
+        "rank": 5,
+        "rank_change": -2,
+        "roster_prior": 0.7125490196078432,
+        "schedule_luck": 0.13646229940113452,
+        "team_id": "t.03",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.4,
+        "category_profile": {
+          "ast": 1.0,
+          "blk": 0.47058823529411764,
+          "fg_pct": 0.7647058823529411,
+          "ft_pct": 0.29411764705882354,
+          "pts": 0.7352941176470589,
+          "reb": 1.0,
+          "stl": 0.5588235294117647,
+          "to": 0.08823529411764706,
+          "tpm": 0.5294117647058824
+        },
+        "caw": 0.48096405805160874,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.4650042704530901,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "significant",
+        "performance_weight": 0.625,
+        "power_score": 0.563052696099769,
+        "previous_rank": 10,
+        "rank": 6,
+        "rank_change": 4,
+        "roster_prior": 0.7171568627450979,
+        "schedule_luck": -0.0650042704530901,
+        "team_id": "t.11",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.8,
+        "category_profile": {
+          "ast": 0.47058823529411764,
+          "blk": 0.8529411764705882,
+          "fg_pct": 0.6470588235294118,
+          "ft_pct": 0.5294117647058824,
+          "pts": 0.6470588235294118,
+          "reb": 0.4411764705882353,
+          "stl": 0.11764705882352941,
+          "to": 0.08823529411764706,
+          "tpm": 0.6176470588235294
+        },
+        "caw": 0.5456126321504399,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.6467480000668463,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "significant",
+        "performance_weight": 0.625,
+        "power_score": 0.5587485500747709,
+        "previous_rank": 4,
+        "rank": 7,
+        "rank_change": -3,
+        "roster_prior": 0.471078431372549,
+        "schedule_luck": 0.15325199993315375,
+        "team_id": "t.08",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.6,
+        "category_profile": {
+          "ast": 0.5588235294117647,
+          "blk": 0.6470588235294118,
+          "fg_pct": 0.35294117647058826,
+          "ft_pct": 0.8823529411764706,
+          "pts": 1.0,
+          "reb": 0.4411764705882353,
+          "stl": 0.20588235294117646,
+          "to": 0.7352941176470589,
+          "tpm": 0.7941176470588235
+        },
+        "caw": 0.535403173751216,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.6110494360193887,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.5256891599938964,
+        "previous_rank": 9,
+        "rank": 8,
+        "rank_change": 1,
+        "roster_prior": 0.42754901960784314,
+        "schedule_luck": -0.011049436019388681,
+        "team_id": "t.18",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.4,
+        "category_profile": {
+          "ast": 0.2647058823529412,
+          "blk": 0.47058823529411764,
+          "fg_pct": 0.23529411764705882,
+          "ft_pct": 1.0,
+          "pts": 0.5882352941176471,
+          "reb": 0.2647058823529412,
+          "stl": 1.0,
+          "to": 0.47058823529411764,
+          "tpm": 0.8823529411764706
+        },
+        "caw": 0.46540886579658475,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.40338290825307144,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "significant",
+        "performance_weight": 0.625,
+        "power_score": 0.5097633782237544,
+        "previous_rank": 12,
+        "rank": 9,
+        "rank_change": 3,
+        "roster_prior": 0.6508823529411765,
+        "schedule_luck": -0.003382908253071415,
+        "team_id": "t.17",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.4,
+        "category_profile": {
+          "ast": 0.2647058823529412,
+          "blk": 0.47058823529411764,
+          "fg_pct": 0.5294117647058824,
+          "ft_pct": 0.7058823529411765,
+          "pts": 0.8235294117647058,
+          "reb": 0.35294117647058826,
+          "stl": 0.5588235294117647,
+          "to": 0.5294117647058824,
+          "tpm": 0.9411764705882353
+        },
+        "caw": 0.5121054119450388,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.5195820414166631,
+        "emw_proj": null,
+        "luck_band": "UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.5065591455414378,
+        "previous_rank": 8,
+        "rank": 10,
+        "rank_change": -2,
+        "roster_prior": 0.4892156862745098,
+        "schedule_luck": -0.11958204141666307,
+        "team_id": "t.02",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.6,
+        "category_profile": {
+          "ast": 0.35294117647058826,
+          "blk": 0.7647058823529411,
+          "fg_pct": 0.17647058823529413,
+          "ft_pct": 0.47058823529411764,
+          "pts": 0.11764705882352941,
+          "reb": 0.6470588235294118,
+          "stl": 0.20588235294117646,
+          "to": 0.35294117647058826,
+          "tpm": 0.0
+        },
+        "caw": 0.45250418098595774,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.39080456157255783,
+        "emw_proj": null,
+        "luck_band": "VERY_LUCKY",
+        "movement": "significant",
+        "performance_weight": 0.625,
+        "power_score": 0.5026025839060004,
+        "previous_rank": 5,
+        "rank": 11,
+        "rank_change": -6,
+        "roster_prior": 0.6529411764705882,
+        "schedule_luck": 0.20919543842744215,
+        "team_id": "t.09",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.7,
+        "category_profile": {
+          "ast": 0.7647058823529411,
+          "blk": 0.8529411764705882,
+          "fg_pct": 0.4117647058823529,
+          "ft_pct": 0.23529411764705882,
+          "pts": 0.47058823529411764,
+          "reb": 0.8235294117647058,
+          "stl": 0.7058823529411765,
+          "to": 0.8235294117647058,
+          "tpm": 0.29411764705882354
+        },
+        "caw": 0.48073857867483033,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.4936316598928768,
+        "emw_proj": null,
+        "luck_band": "VERY_LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.49930236709307085,
+        "previous_rank": 13,
+        "rank": 12,
+        "rank_change": 1,
+        "roster_prior": 0.5162745098039215,
+        "schedule_luck": 0.20636834010712318,
+        "team_id": "t.12",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.1,
+        "category_profile": {
+          "ast": 0.0,
+          "blk": 0.058823529411764705,
+          "fg_pct": 1.0,
+          "ft_pct": 0.17647058823529413,
+          "pts": 0.17647058823529413,
+          "reb": 0.0,
+          "stl": 0.3235294117647059,
+          "to": 1.0,
+          "tpm": 0.35294117647058826
+        },
+        "caw": 0.4551696744015016,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.40201075860582475,
+        "emw_proj": null,
+        "luck_band": "VERY_UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.4671499428412977,
+        "previous_rank": 11,
+        "rank": 13,
+        "rank_change": -2,
+        "roster_prior": 0.5447058823529413,
+        "schedule_luck": -0.3020107586058247,
+        "team_id": "t.13",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.6,
+        "category_profile": {
+          "ast": 0.6470588235294118,
+          "blk": 0.6470588235294118,
+          "fg_pct": 0.0,
+          "ft_pct": 0.11764705882352941,
+          "pts": 0.5294117647058824,
+          "reb": 0.8823529411764706,
+          "stl": 0.9117647058823529,
+          "to": 0.4117647058823529,
+          "tpm": 0.4411764705882353
+        },
+        "caw": 0.4637677845072391,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.41312573427013444,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.4283256500552595,
+        "previous_rank": 14,
+        "rank": 14,
+        "rank_change": 0,
+        "roster_prior": 0.42411764705882354,
+        "schedule_luck": 0.18687426572986554,
+        "team_id": "t.15",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.2,
+        "category_profile": {
+          "ast": 0.11764705882352941,
+          "blk": 0.9705882352941176,
+          "fg_pct": 0.058823529411764705,
+          "ft_pct": 0.4117647058823529,
+          "pts": 0.058823529411764705,
+          "reb": 0.7058823529411765,
+          "stl": 0.3235294117647059,
+          "to": 0.9411764705882353,
+          "tpm": 0.7941176470588235
+        },
+        "caw": 0.46519363656292945,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.40487917285061725,
+        "emw_proj": null,
+        "luck_band": "VERY_UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.4238168013804688,
+        "previous_rank": 17,
+        "rank": 15,
+        "rank_change": 2,
+        "roster_prior": 0.4201960784313726,
+        "schedule_luck": -0.20487917285061724,
+        "team_id": "t.16",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.2,
+        "category_profile": {
+          "ast": 0.17647058823529413,
+          "blk": 0.23529411764705882,
+          "fg_pct": 0.9411764705882353,
+          "ft_pct": 0.6470588235294118,
+          "pts": 0.4117647058823529,
+          "reb": 0.08823529411764706,
+          "stl": 0.0,
+          "to": 0.8823529411764706,
+          "tpm": 0.17647058823529413
+        },
+        "caw": 0.40669992258043913,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.23620554148503606,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.4155858739986493,
+        "previous_rank": 15,
+        "rank": 16,
+        "rank_change": -1,
+        "roster_prior": 0.6150980392156863,
+        "schedule_luck": -0.03620554148503605,
+        "team_id": "t.04",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.6,
+        "category_profile": {
+          "ast": 0.7058823529411765,
+          "blk": 0.23529411764705882,
+          "fg_pct": 0.7058823529411765,
+          "ft_pct": 0.058823529411764705,
+          "pts": 0.7352941176470589,
+          "reb": 0.5294117647058824,
+          "stl": 0.058823529411764705,
+          "to": 0.2647058823529412,
+          "tpm": 0.6176470588235294
+        },
+        "caw": 0.4733915620998663,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.43392943226104197,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.37663970665362934,
+        "previous_rank": 16,
+        "rank": 17,
+        "rank_change": -1,
+        "roster_prior": 0.2581372549019608,
+        "schedule_luck": 0.166070567738958,
+        "team_id": "t.06",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.2,
+        "category_profile": {
+          "ast": 0.058823529411764705,
+          "blk": 0.23529411764705882,
+          "fg_pct": 0.29411764705882354,
+          "ft_pct": 0.5882352941176471,
+          "pts": 0.35294117647058826,
+          "reb": 0.2647058823529412,
+          "stl": 0.8235294117647058,
+          "to": 0.6470588235294118,
+          "tpm": 0.7058823529411765
+        },
+        "caw": 0.374705433703008,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.20110249502645636,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.625,
+        "power_score": 0.282635290462325,
+        "previous_rank": 18,
+        "rank": 18,
+        "rank_change": 0,
+        "roster_prior": 0.3172549019607843,
+        "schedule_luck": -0.001102495026456346,
+        "team_id": "t.05",
+        "unprojected_count": 0
+      }
+    ],
+    "week": 5
+  },
+  "season": "2026-27",
+  "week": 5
+}

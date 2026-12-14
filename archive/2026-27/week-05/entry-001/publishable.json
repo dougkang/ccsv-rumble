@@ -1,0 +1,728 @@
+{
+  "coverage_note": "",
+  "events": [
+    {
+      "event_id": "evt-05-add-4679159bc0ba",
+      "occurred_on": "2026-11-22",
+      "player_name": "Tre Jones",
+      "summary": "Tre Jones added by Triton Aggies between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "add"
+    },
+    {
+      "event_id": "evt-05-drop-0ed33ae5a7d7",
+      "occurred_on": "2026-11-22",
+      "player_name": "Peyton Watson",
+      "summary": "Peyton Watson dropped by The Wongster between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "drop"
+    },
+    {
+      "event_id": "evt-05-drop-31c02f0eddb3",
+      "occurred_on": "2026-11-22",
+      "player_name": "DeMar DeRozan",
+      "summary": "DeMar DeRozan dropped by God's Favorite Danny between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "drop"
+    },
+    {
+      "event_id": "evt-05-drop-4c5fd1abf54d",
+      "occurred_on": "2026-11-22",
+      "player_name": "Draymond Green",
+      "summary": "Draymond Green dropped by The Wongster between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "drop"
+    },
+    {
+      "event_id": "evt-05-drop-989c62f5dc6f",
+      "occurred_on": "2026-11-22",
+      "player_name": "Obi Toppin",
+      "summary": "Obi Toppin dropped by Isaac Destroyer of Worlds between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "drop"
+    },
+    {
+      "event_id": "evt-05-drop-ee7c4b77e4e6",
+      "occurred_on": "2026-11-22",
+      "player_name": "Reed Sheppard",
+      "summary": "Reed Sheppard dropped by Triton Aggies between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "drop"
+    },
+    {
+      "event_id": "evt-05-il-1b5448360528",
+      "occurred_on": "2026-11-22",
+      "player_name": "Kon Knueppel",
+      "summary": "Kon Knueppel (Elsie’s World) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-2188688c326e",
+      "occurred_on": "2026-11-22",
+      "player_name": "Stephen Curry",
+      "summary": "Stephen Curry (Woo-Tang 4eva) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-28c525680933",
+      "occurred_on": "2026-11-22",
+      "player_name": "Evan Mobley",
+      "summary": "Evan Mobley (Elsie’s World) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-29130ea030e3",
+      "occurred_on": "2026-11-22",
+      "player_name": "Michael Porter Jr.",
+      "summary": "Michael Porter Jr. (Lebron’s Coach) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-2d41e2a9bb5a",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jaren Jackson Jr.",
+      "summary": "Jaren Jackson Jr. (Elsie’s World) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-3f9e05ba68eb",
+      "occurred_on": "2026-11-22",
+      "player_name": "Trey Murphy III",
+      "summary": "Trey Murphy III (Lebron’s Coach) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-42f70f87bc1c",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jaylen Brown",
+      "summary": "Jaylen Brown (Isaac Destroyer of Worlds) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-43d072a3f2ba",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jalen Suggs",
+      "summary": "Jalen Suggs (🥭 smoothie’s team) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-60748045bfa4",
+      "occurred_on": "2026-11-22",
+      "player_name": "CJ McCollum",
+      "summary": "CJ McCollum (Triton Aggies) moved to IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-7ef74b8ea7bf",
+      "occurred_on": "2026-11-22",
+      "player_name": "Norman Powell",
+      "summary": "Norman Powell (The best wongster) IL to O between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-il-e004bf578e99",
+      "occurred_on": "2026-11-22",
+      "player_name": "Scottie Barnes",
+      "summary": "Scottie Barnes (The Wongster) came off IL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "il"
+    },
+    {
+      "event_id": "evt-05-move-a00eb76edf03",
+      "occurred_on": "2026-11-22",
+      "player_name": "Jerami Grant",
+      "summary": "Jerami Grant moved from Lebron’s Coach to Cade and friends between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.16"
+      ],
+      "type": "move"
+    },
+    {
+      "event_id": "evt-05-move-d4e99dc28e92",
+      "occurred_on": "2026-11-22",
+      "player_name": "Shaedon Sharpe",
+      "summary": "Shaedon Sharpe moved from God's Favorite Danny to Lebron’s Coach between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.14"
+      ],
+      "type": "move"
+    },
+    {
+      "event_id": "evt-05-out-1673c7eeac06",
+      "occurred_on": "2026-11-22",
+      "player_name": "Zach LaVine",
+      "summary": "Zach LaVine (Isaac Destroyer of Worlds) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-25755885f6a4",
+      "occurred_on": "2026-11-22",
+      "player_name": "OG Anunoby",
+      "summary": "OG Anunoby (The best wongster) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-269625de5535",
+      "occurred_on": "2026-11-22",
+      "player_name": "Giannis Antetokounmpo",
+      "summary": "Giannis Antetokounmpo (3rd Rock from the Suns) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-3bd7a2590ecd",
+      "occurred_on": "2026-11-22",
+      "player_name": "Dylan Harper",
+      "summary": "Dylan Harper (WEE-TOO-TALL) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.13"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-4c47221cd468",
+      "occurred_on": "2026-11-22",
+      "player_name": "P.J. Washington",
+      "summary": "P.J. Washington (🥭 smoothie’s team) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-6ce47e77b3d9",
+      "occurred_on": "2026-11-22",
+      "player_name": "Andrew Nembhard",
+      "summary": "Andrew Nembhard (3rd Rock from the Suns) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-75c46d7278dc",
+      "occurred_on": "2026-11-22",
+      "player_name": "Joel Embiid",
+      "summary": "Joel Embiid (Woo-Tang 4eva) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-795fe2123d90",
+      "occurred_on": "2026-11-22",
+      "player_name": "Fred VanVleet",
+      "summary": "Fred VanVleet (3rd Rock from the Suns) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-79b4f12e81e0",
+      "occurred_on": "2026-11-22",
+      "player_name": "S. Gilgeous-Alexander",
+      "summary": "S. Gilgeous-Alexander (Elsie’s World) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-8e318d2f9aa4",
+      "occurred_on": "2026-11-22",
+      "player_name": "RJ Barrett",
+      "summary": "RJ Barrett (The best wongster) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-96a9956644d1",
+      "occurred_on": "2026-11-22",
+      "player_name": "Grayson Allen",
+      "summary": "Grayson Allen (Lebron’s Coach) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-9bd9b51b2b25",
+      "occurred_on": "2026-11-22",
+      "player_name": "Nic Claxton",
+      "summary": "Nic Claxton (WEE-TOO-TALL) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.13"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-9dc5c496bb2f",
+      "occurred_on": "2026-11-22",
+      "player_name": "De'Aaron Fox",
+      "summary": "De'Aaron Fox (The Lou Whoppers) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.10"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-ac000ef1d08e",
+      "occurred_on": "2026-11-22",
+      "player_name": "Brandon Ingram",
+      "summary": "Brandon Ingram (pau-erful slacker) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-d1cbcd968d68",
+      "occurred_on": "2026-11-22",
+      "player_name": "Cameron Boozer",
+      "summary": "Cameron Boozer (pau-erful slacker) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-ebdf86601fe9",
+      "occurred_on": "2026-11-22",
+      "player_name": "Ryan Rollins",
+      "summary": "Ryan Rollins (Isaac Destroyer of Worlds) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-f436dbb85c73",
+      "occurred_on": "2026-11-22",
+      "player_name": "Ty Jerome",
+      "summary": "Ty Jerome (Woo-Tang 4eva) no longer listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-out-f7aa1e216d75",
+      "occurred_on": "2026-11-22",
+      "player_name": "Paul George",
+      "summary": "Paul George (pau-erful slacker) listed out between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "out"
+    },
+    {
+      "event_id": "evt-05-trade-03478bb481f4",
+      "occurred_on": "2026-11-22",
+      "player_name": "Josh Giddey",
+      "summary": "Josh Giddey traded from Cade and friends to The Wongster between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07",
+        "t.16"
+      ],
+      "type": "trade"
+    },
+    {
+      "event_id": "evt-05-trade-12726b2844e7",
+      "occurred_on": "2026-11-22",
+      "player_name": "Desmond Bane",
+      "summary": "Desmond Bane traded from Lebron’s Coach to WEE-TOO-TALL between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.13"
+      ],
+      "type": "trade"
+    },
+    {
+      "event_id": "evt-05-trade-649133fd8e34",
+      "occurred_on": "2026-11-22",
+      "player_name": "Moussa Diabaté",
+      "summary": "Moussa Diabaté traded from WEE-TOO-TALL to Lebron’s Coach between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.08",
+        "t.13"
+      ],
+      "type": "trade"
+    },
+    {
+      "event_id": "evt-05-trade-84bc41fbc9ae",
+      "occurred_on": "2026-11-22",
+      "player_name": "Kyrie Irving",
+      "summary": "Kyrie Irving traded from The Wongster to Cade and friends between Nov 15 and Nov 22",
+      "team_ids": [
+        "t.07",
+        "t.16"
+      ],
+      "type": "trade"
+    }
+  ],
+  "is_current_week": true,
+  "is_projection": false,
+  "is_provisional": false,
+  "season": "2026-27",
+  "teams": [
+    {
+      "category_notes": [
+        "among the league's best at three-pointers",
+        "among the league's best at scoring",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Danny",
+      "movement": "within_noise",
+      "previous_rank": 1,
+      "rank": 1,
+      "rank_change": 0,
+      "record": "5-0",
+      "team_id": "t.14",
+      "team_name": "God's Favorite Danny"
+    },
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "among the league's best at scoring",
+        "giving away ball security most weeks",
+        "giving away blocks most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Ethan",
+      "movement": "significant",
+      "previous_rank": 6,
+      "rank": 2,
+      "rank_change": 4,
+      "record": "2-3",
+      "team_id": "t.07",
+      "team_name": "The Wongster"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "among the league's best at ball security",
+        "giving away scoring most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Doug Kang",
+      "movement": "within_noise",
+      "previous_rank": 2,
+      "rank": 3,
+      "rank_change": -1,
+      "record": "2-3",
+      "team_id": "t.01",
+      "team_name": "3rd Rock from the Suns"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at rebounding",
+        "giving away three-pointers most weeks",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Paul",
+      "movement": "significant",
+      "previous_rank": 7,
+      "rank": 4,
+      "rank_change": 3,
+      "record": "4-1",
+      "team_id": "t.10",
+      "team_name": "The Lou Whoppers"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "giving away blocks most weeks",
+        "giving away rebounding most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Jung",
+      "movement": "within_noise",
+      "previous_rank": 3,
+      "rank": 5,
+      "rank_change": -2,
+      "record": "3-2",
+      "team_id": "t.03",
+      "team_name": "Triton Aggies"
+    },
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "among the league's best at rebounding",
+        "giving away ball security most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Yoonho",
+      "movement": "significant",
+      "previous_rank": 10,
+      "rank": 6,
+      "rank_change": 4,
+      "record": "2-3",
+      "team_id": "t.11",
+      "team_name": "🥭 smoothie’s team"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "giving away ball security most weeks",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Noah",
+      "movement": "significant",
+      "previous_rank": 4,
+      "rank": 7,
+      "rank_change": -3,
+      "record": "4-1",
+      "team_id": "t.08",
+      "team_name": "Lebron’s Coach"
+    },
+    {
+      "category_notes": [
+        "among the league's best at scoring",
+        "among the league's best at free-throw shooting",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Woo",
+      "movement": "within_noise",
+      "previous_rank": 9,
+      "rank": 8,
+      "rank_change": 1,
+      "record": "3-2",
+      "team_id": "t.18",
+      "team_name": "Woo-Tang 4eva"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at steals",
+        "giving away field-goal efficiency most weeks",
+        "giving away rebounding most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "pa",
+      "movement": "significant",
+      "previous_rank": 12,
+      "rank": 9,
+      "rank_change": 3,
+      "record": "2-3",
+      "team_id": "t.17",
+      "team_name": "pau-erful slacker"
+    },
+    {
+      "category_notes": [
+        "among the league's best at three-pointers",
+        "among the league's best at scoring",
+        "giving away assists most weeks"
+      ],
+      "luck_band": "UNLUCKY",
+      "manager_display_name": "Daniel",
+      "movement": "within_noise",
+      "previous_rank": 8,
+      "rank": 10,
+      "rank_change": -2,
+      "record": "2-3",
+      "team_id": "t.02",
+      "team_name": "Elsie’s World"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "giving away three-pointers most weeks",
+        "giving away scoring most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Brian",
+      "movement": "significant",
+      "previous_rank": 5,
+      "rank": 11,
+      "rank_change": -6,
+      "record": "3-2",
+      "team_id": "t.09",
+      "team_name": "California Burritos"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "among the league's best at rebounding",
+        "giving away free-throw shooting most weeks",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Keenan",
+      "movement": "within_noise",
+      "previous_rank": 13,
+      "rank": 12,
+      "rank_change": 1,
+      "record": "3-1-1",
+      "team_id": "t.12",
+      "team_name": "The best wongster"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at ball security",
+        "giving away rebounding most weeks",
+        "giving away assists most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Jonnel",
+      "movement": "within_noise",
+      "previous_rank": 11,
+      "rank": 13,
+      "rank_change": -2,
+      "record": "0-4-1",
+      "team_id": "t.13",
+      "team_name": "WEE-TOO-TALL"
+    },
+    {
+      "category_notes": [
+        "among the league's best at steals",
+        "among the league's best at rebounding",
+        "giving away field-goal efficiency most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Peter",
+      "movement": "within_noise",
+      "previous_rank": 14,
+      "rank": 14,
+      "rank_change": 0,
+      "record": "3-2",
+      "team_id": "t.15",
+      "team_name": "Peter Piper Picked a Pick&Roll"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "among the league's best at ball security",
+        "giving away scoring most weeks",
+        "giving away field-goal efficiency most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Ling-jet",
+      "movement": "within_noise",
+      "previous_rank": 17,
+      "rank": 15,
+      "rank_change": 2,
+      "record": "1-4",
+      "team_id": "t.16",
+      "team_name": "Cade and friends"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at ball security",
+        "giving away steals most weeks",
+        "giving away rebounding most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Paul",
+      "movement": "within_noise",
+      "previous_rank": 15,
+      "rank": 16,
+      "rank_change": -1,
+      "record": "1-4",
+      "team_id": "t.04",
+      "team_name": "#14th Scariest Team"
+    },
+    {
+      "category_notes": [
+        "among the league's best at scoring",
+        "among the league's best at assists",
+        "giving away steals most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "William",
+      "movement": "within_noise",
+      "previous_rank": 16,
+      "rank": 17,
+      "rank_change": -1,
+      "record": "3-2",
+      "team_id": "t.06",
+      "team_name": "Willy the baller"
+    },
+    {
+      "category_notes": [
+        "among the league's best at steals",
+        "among the league's best at three-pointers",
+        "giving away assists most weeks",
+        "giving away blocks most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Isaac",
+      "movement": "within_noise",
+      "previous_rank": 18,
+      "rank": 18,
+      "rank_change": 0,
+      "record": "1-4",
+      "team_id": "t.05",
+      "team_name": "Isaac Destroyer of Worlds"
+    }
+  ],
+  "week": 5
+}

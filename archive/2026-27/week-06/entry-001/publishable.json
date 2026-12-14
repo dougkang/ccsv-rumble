@@ -1,0 +1,312 @@
+{
+  "coverage_note": "",
+  "events": [],
+  "is_current_week": true,
+  "is_projection": false,
+  "is_provisional": false,
+  "season": "2026-27",
+  "teams": [
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "among the league's best at three-pointers",
+        "giving away blocks most weeks",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Danny",
+      "movement": "within_noise",
+      "previous_rank": 1,
+      "rank": 1,
+      "rank_change": 0,
+      "record": "5-1",
+      "team_id": "t.14",
+      "team_name": "God's Favorite Danny"
+    },
+    {
+      "category_notes": [
+        "among the league's best at rebounding",
+        "among the league's best at field-goal efficiency",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Paul",
+      "movement": "within_noise",
+      "previous_rank": 4,
+      "rank": 2,
+      "rank_change": 2,
+      "record": "5-1",
+      "team_id": "t.10",
+      "team_name": "The Lou Whoppers"
+    },
+    {
+      "category_notes": [
+        "among the league's best at rebounding",
+        "among the league's best at steals",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "UNLUCKY",
+      "manager_display_name": "Doug Kang",
+      "movement": "within_noise",
+      "previous_rank": 3,
+      "rank": 3,
+      "rank_change": 0,
+      "record": "3-3",
+      "team_id": "t.01",
+      "team_name": "3rd Rock from the Suns"
+    },
+    {
+      "category_notes": [
+        "among the league's best at scoring",
+        "among the league's best at three-pointers",
+        "giving away ball security most weeks",
+        "giving away blocks most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Noah",
+      "movement": "significant",
+      "previous_rank": 7,
+      "rank": 4,
+      "rank_change": 3,
+      "record": "5-1",
+      "team_id": "t.08",
+      "team_name": "Lebron’s Coach"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at steals",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "UNLUCKY",
+      "manager_display_name": "Ethan",
+      "movement": "significant",
+      "previous_rank": 2,
+      "rank": 5,
+      "rank_change": -3,
+      "record": "3-3",
+      "team_id": "t.07",
+      "team_name": "The Wongster"
+    },
+    {
+      "category_notes": [
+        "among the league's best at steals",
+        "among the league's best at rebounding",
+        "giving away ball security most weeks",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Yoonho",
+      "movement": "within_noise",
+      "previous_rank": 6,
+      "rank": 6,
+      "rank_change": 0,
+      "record": "3-3",
+      "team_id": "t.11",
+      "team_name": "🥭 smoothie’s team"
+    },
+    {
+      "category_notes": [
+        "among the league's best at steals",
+        "among the league's best at free-throw shooting",
+        "giving away field-goal efficiency most weeks",
+        "giving away rebounding most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Woo",
+      "movement": "within_noise",
+      "previous_rank": 8,
+      "rank": 7,
+      "rank_change": 1,
+      "record": "3-3",
+      "team_id": "t.18",
+      "team_name": "Woo-Tang 4eva"
+    },
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "among the league's best at three-pointers",
+        "giving away rebounding most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "UNLUCKY",
+      "manager_display_name": "Daniel",
+      "movement": "within_noise",
+      "previous_rank": 10,
+      "rank": 8,
+      "rank_change": 2,
+      "record": "2-4",
+      "team_id": "t.02",
+      "team_name": "Elsie’s World"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at blocks",
+        "giving away steals most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Brian",
+      "movement": "within_noise",
+      "previous_rank": 11,
+      "rank": 9,
+      "rank_change": 2,
+      "record": "4-2",
+      "team_id": "t.09",
+      "team_name": "California Burritos"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "among the league's best at free-throw shooting",
+        "giving away field-goal efficiency most weeks",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Jung",
+      "movement": "significant",
+      "previous_rank": 5,
+      "rank": 10,
+      "rank_change": -5,
+      "record": "3-3",
+      "team_id": "t.03",
+      "team_name": "Triton Aggies"
+    },
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "among the league's best at scoring",
+        "giving away steals most weeks",
+        "giving away blocks most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "William",
+      "movement": "significant",
+      "previous_rank": 17,
+      "rank": 11,
+      "rank_change": 6,
+      "record": "3-3",
+      "team_id": "t.06",
+      "team_name": "Willy the baller"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at ball security",
+        "giving away rebounding most weeks",
+        "giving away scoring most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Jonnel",
+      "movement": "within_noise",
+      "previous_rank": 13,
+      "rank": 12,
+      "rank_change": 1,
+      "record": "0-5-1",
+      "team_id": "t.13",
+      "team_name": "WEE-TOO-TALL"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "among the league's best at ball security",
+        "giving away free-throw shooting most weeks",
+        "giving away assists most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Ling-jet",
+      "movement": "within_noise",
+      "previous_rank": 15,
+      "rank": 13,
+      "rank_change": 2,
+      "record": "2-4",
+      "team_id": "t.16",
+      "team_name": "Cade and friends"
+    },
+    {
+      "category_notes": [
+        "among the league's best at ball security",
+        "giving away free-throw shooting most weeks",
+        "giving away assists most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Peter",
+      "movement": "within_noise",
+      "previous_rank": 14,
+      "rank": 14,
+      "rank_change": 0,
+      "record": "3-3",
+      "team_id": "t.15",
+      "team_name": "Peter Piper Picked a Pick&Roll"
+    },
+    {
+      "category_notes": [
+        "among the league's best at ball security",
+        "among the league's best at rebounding",
+        "giving away three-pointers most weeks",
+        "giving away scoring most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Keenan",
+      "movement": "significant",
+      "previous_rank": 12,
+      "rank": 15,
+      "rank_change": -3,
+      "record": "3-2-1",
+      "team_id": "t.12",
+      "team_name": "The best wongster"
+    },
+    {
+      "category_notes": [
+        "among the league's best at three-pointers",
+        "among the league's best at free-throw shooting",
+        "giving away blocks most weeks",
+        "giving away rebounding most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Isaac",
+      "movement": "within_noise",
+      "previous_rank": 18,
+      "rank": 16,
+      "rank_change": 2,
+      "record": "2-4",
+      "team_id": "t.05",
+      "team_name": "Isaac Destroyer of Worlds"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "giving away rebounding most weeks",
+        "giving away field-goal efficiency most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "pa",
+      "movement": "significant",
+      "previous_rank": 9,
+      "rank": 17,
+      "rank_change": -8,
+      "record": "2-4",
+      "team_id": "t.17",
+      "team_name": "pau-erful slacker"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at blocks",
+        "giving away assists most weeks",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Paul",
+      "movement": "within_noise",
+      "previous_rank": 16,
+      "rank": 18,
+      "rank_change": -2,
+      "record": "2-4",
+      "team_id": "t.04",
+      "team_name": "#14th Scariest Team"
+    }
+  ],
+  "week": 6
+}

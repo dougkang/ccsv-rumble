@@ -1,0 +1,608 @@
+{
+  "coverage_note": "",
+  "events": [
+    {
+      "event_id": "evt-03-injury_status-0bf05fdb8e82",
+      "occurred_on": "2026-11-08",
+      "player_name": "Brandon Ingram",
+      "summary": "Brandon Ingram listed as O",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-1297a262c219",
+      "occurred_on": "2026-11-08",
+      "player_name": "Jimmy Butler III",
+      "summary": "Jimmy Butler III listed as IL",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-13108215d2ff",
+      "occurred_on": "2026-11-08",
+      "player_name": "Jalen Suggs",
+      "summary": "Jalen Suggs listed as IL",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-13a471e70c14",
+      "occurred_on": "2026-11-08",
+      "player_name": "Kawhi Leonard",
+      "summary": "Kawhi Leonard listed as IL",
+      "team_ids": [
+        "t.16"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-1c5aca449541",
+      "occurred_on": "2026-11-08",
+      "player_name": "Tyrese Haliburton",
+      "summary": "Tyrese Haliburton listed as IL",
+      "team_ids": [
+        "t.06"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-2bd8ccd460a9",
+      "occurred_on": "2026-11-08",
+      "player_name": "Lauri Markkanen",
+      "summary": "Lauri Markkanen listed as O",
+      "team_ids": [
+        "t.10"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-39c7b647f3a4",
+      "occurred_on": "2026-11-08",
+      "player_name": "Scottie Barnes",
+      "summary": "Scottie Barnes listed as IL",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-4d2089b1bb99",
+      "occurred_on": "2026-11-08",
+      "player_name": "Cason Wallace",
+      "summary": "Cason Wallace listed as O",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-4e2f5ee1eb9d",
+      "occurred_on": "2026-11-08",
+      "player_name": "Justin Champagnie",
+      "summary": "Justin Champagnie listed as IL",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-578c01dda90d",
+      "occurred_on": "2026-11-08",
+      "player_name": "Scotty Pippen Jr.",
+      "summary": "Scotty Pippen Jr. listed as O",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-58b17e35dbcb",
+      "occurred_on": "2026-11-08",
+      "player_name": "Jalen Duren",
+      "summary": "Jalen Duren listed as IL",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-5e702980d704",
+      "occurred_on": "2026-11-08",
+      "player_name": "Tobias Harris",
+      "summary": "Tobias Harris listed as IL",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-7070f43d863d",
+      "occurred_on": "2026-11-08",
+      "player_name": "Maxime Raynaud",
+      "summary": "Maxime Raynaud listed as IL",
+      "team_ids": [
+        "t.09"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-74f5b0cf55fa",
+      "occurred_on": "2026-11-08",
+      "player_name": "Desmond Bane",
+      "summary": "Desmond Bane listed as IL",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-7e29c206fd27",
+      "occurred_on": "2026-11-08",
+      "player_name": "Jusuf Nurkić",
+      "summary": "Jusuf Nurkić listed as IL",
+      "team_ids": [
+        "t.09"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-836671c1871a",
+      "occurred_on": "2026-11-08",
+      "player_name": "Norman Powell",
+      "summary": "Norman Powell listed as IL",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-8614d36d0297",
+      "occurred_on": "2026-11-08",
+      "player_name": "Luka Dončić",
+      "summary": "Luka Dončić listed as O",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-a5203bddd436",
+      "occurred_on": "2026-11-08",
+      "player_name": "Shaedon Sharpe",
+      "summary": "Shaedon Sharpe listed as IL",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-a77545f07d38",
+      "occurred_on": "2026-11-08",
+      "player_name": "Domantas Sabonis",
+      "summary": "Domantas Sabonis listed as O",
+      "team_ids": [
+        "t.10"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-aa9e735b082d",
+      "occurred_on": "2026-11-08",
+      "player_name": "Paolo Banchero",
+      "summary": "Paolo Banchero listed as IL",
+      "team_ids": [
+        "t.09"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-baab07037711",
+      "occurred_on": "2026-11-08",
+      "player_name": "Chet Holmgren",
+      "summary": "Chet Holmgren listed as O",
+      "team_ids": [
+        "t.15"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-c48c6c5a8d8e",
+      "occurred_on": "2026-11-08",
+      "player_name": "Yves Missi",
+      "summary": "Yves Missi listed as IL",
+      "team_ids": [
+        "t.16"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-dcc52f3aec34",
+      "occurred_on": "2026-11-08",
+      "player_name": "Jalen Williams",
+      "summary": "Jalen Williams listed as IL",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-dd6a4e3182a0",
+      "occurred_on": "2026-11-08",
+      "player_name": "Brandon Miller",
+      "summary": "Brandon Miller listed as O",
+      "team_ids": [
+        "t.03"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-df1771317ee6",
+      "occurred_on": "2026-11-08",
+      "player_name": "Isaiah Jackson",
+      "summary": "Isaiah Jackson listed as O",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-ee14cd5d2f16",
+      "occurred_on": "2026-11-08",
+      "player_name": "Jaren Jackson Jr.",
+      "summary": "Jaren Jackson Jr. listed as O",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-f6b8e618d398",
+      "occurred_on": "2026-11-08",
+      "player_name": "Nic Claxton",
+      "summary": "Nic Claxton listed as IL",
+      "team_ids": [
+        "t.13"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-fb4b8cfd0f18",
+      "occurred_on": "2026-11-08",
+      "player_name": "Kon Knueppel",
+      "summary": "Kon Knueppel listed as O",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-fcaef27e8414",
+      "occurred_on": "2026-11-08",
+      "player_name": "Anthony Edwards",
+      "summary": "Anthony Edwards listed as IL",
+      "team_ids": [
+        "t.15"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "event_id": "evt-03-injury_status-fda84e3dde68",
+      "occurred_on": "2026-11-08",
+      "player_name": "Ja Morant",
+      "summary": "Ja Morant listed as IL",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "injury_status"
+    }
+  ],
+  "is_current_week": true,
+  "is_projection": false,
+  "is_provisional": false,
+  "season": "2026-27",
+  "teams": [
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at three-pointers",
+        "giving away field-goal efficiency most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Jung",
+      "movement": "within_noise",
+      "previous_rank": 1,
+      "rank": 1,
+      "rank_change": 0,
+      "record": "3-0",
+      "team_id": "t.03",
+      "team_name": "Triton Aggies"
+    },
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "among the league's best at blocks",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Danny",
+      "movement": "significant",
+      "previous_rank": 6,
+      "rank": 2,
+      "rank_change": 4,
+      "record": "3-0",
+      "team_id": "t.14",
+      "team_name": "God's Favorite Danny"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at assists",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Daniel",
+      "movement": "within_noise",
+      "previous_rank": 3,
+      "rank": 3,
+      "rank_change": 0,
+      "record": "2-1",
+      "team_id": "t.02",
+      "team_name": "Elsie’s World"
+    },
+    {
+      "category_notes": [
+        "among the league's best at scoring",
+        "among the league's best at three-pointers",
+        "giving away blocks most weeks",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Noah",
+      "movement": "within_noise",
+      "previous_rank": 5,
+      "rank": 4,
+      "rank_change": 1,
+      "record": "3-0",
+      "team_id": "t.08",
+      "team_name": "Lebron’s Coach"
+    },
+    {
+      "category_notes": [
+        "among the league's best at rebounding",
+        "among the league's best at steals",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Doug Kang",
+      "movement": "significant",
+      "previous_rank": 8,
+      "rank": 5,
+      "rank_change": 3,
+      "record": "1-2",
+      "team_id": "t.01",
+      "team_name": "3rd Rock from the Suns"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at scoring"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "Woo",
+      "movement": "significant",
+      "previous_rank": 10,
+      "rank": 6,
+      "rank_change": 4,
+      "record": "2-1",
+      "team_id": "t.18",
+      "team_name": "Woo-Tang 4eva"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at ball security",
+        "giving away three-pointers most weeks",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Brian",
+      "movement": "significant",
+      "previous_rank": 2,
+      "rank": 7,
+      "rank_change": -5,
+      "record": "2-1",
+      "team_id": "t.09",
+      "team_name": "California Burritos"
+    },
+    {
+      "category_notes": [
+        "among the league's best at steals",
+        "among the league's best at assists",
+        "giving away ball security most weeks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Ethan",
+      "movement": "within_noise",
+      "previous_rank": 7,
+      "rank": 8,
+      "rank_change": -1,
+      "record": "1-2",
+      "team_id": "t.07",
+      "team_name": "The Wongster"
+    },
+    {
+      "category_notes": [
+        "among the league's best at rebounding",
+        "among the league's best at blocks",
+        "giving away free-throw shooting most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Paul",
+      "movement": "within_noise",
+      "previous_rank": 9,
+      "rank": 9,
+      "rank_change": 0,
+      "record": "3-0",
+      "team_id": "t.10",
+      "team_name": "The Lou Whoppers"
+    },
+    {
+      "category_notes": [
+        "among the league's best at free-throw shooting",
+        "among the league's best at ball security",
+        "giving away rebounding most weeks",
+        "giving away blocks most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "pa",
+      "movement": "significant",
+      "previous_rank": 4,
+      "rank": 10,
+      "rank_change": -6,
+      "record": "0-3",
+      "team_id": "t.17",
+      "team_name": "pau-erful slacker"
+    },
+    {
+      "category_notes": [
+        "among the league's best at ball security",
+        "among the league's best at rebounding",
+        "giving away steals most weeks",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Yoonho",
+      "movement": "within_noise",
+      "previous_rank": 11,
+      "rank": 11,
+      "rank_change": 0,
+      "record": "1-2",
+      "team_id": "t.11",
+      "team_name": "🥭 smoothie’s team"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at free-throw shooting",
+        "giving away three-pointers most weeks",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Jonnel",
+      "movement": "within_noise",
+      "previous_rank": 12,
+      "rank": 12,
+      "rank_change": 0,
+      "record": "0-3",
+      "team_id": "t.13",
+      "team_name": "WEE-TOO-TALL"
+    },
+    {
+      "category_notes": [
+        "among the league's best at field-goal efficiency",
+        "among the league's best at blocks",
+        "giving away three-pointers most weeks",
+        "giving away steals most weeks"
+      ],
+      "luck_band": "VERY_UNLUCKY",
+      "manager_display_name": "Paul",
+      "movement": "within_noise",
+      "previous_rank": 13,
+      "rank": 13,
+      "rank_change": 0,
+      "record": "0-3",
+      "team_id": "t.04",
+      "team_name": "#14th Scariest Team"
+    },
+    {
+      "category_notes": [
+        "among the league's best at blocks",
+        "among the league's best at field-goal efficiency",
+        "giving away free-throw shooting most weeks",
+        "giving away assists most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Peter",
+      "movement": "within_noise",
+      "previous_rank": 15,
+      "rank": 14,
+      "rank_change": 1,
+      "record": "2-1",
+      "team_id": "t.15",
+      "team_name": "Peter Piper Picked a Pick&Roll"
+    },
+    {
+      "category_notes": [
+        "among the league's best at ball security",
+        "giving away blocks most weeks",
+        "giving away three-pointers most weeks"
+      ],
+      "luck_band": "VERY_LUCKY",
+      "manager_display_name": "Keenan",
+      "movement": "within_noise",
+      "previous_rank": 14,
+      "rank": 15,
+      "rank_change": -1,
+      "record": "2-1",
+      "team_id": "t.12",
+      "team_name": "The best wongster"
+    },
+    {
+      "category_notes": [
+        "among the league's best at three-pointers",
+        "giving away blocks most weeks",
+        "giving away rebounding most weeks"
+      ],
+      "luck_band": "UNLUCKY",
+      "manager_display_name": "Isaac",
+      "movement": "within_noise",
+      "previous_rank": 16,
+      "rank": 16,
+      "rank_change": 0,
+      "record": "0-3",
+      "team_id": "t.05",
+      "team_name": "Isaac Destroyer of Worlds"
+    },
+    {
+      "category_notes": [
+        "among the league's best at assists",
+        "giving away free-throw shooting most weeks",
+        "giving away ball security most weeks"
+      ],
+      "luck_band": "NEUTRAL",
+      "manager_display_name": "William",
+      "movement": "within_noise",
+      "previous_rank": 18,
+      "rank": 17,
+      "rank_change": 1,
+      "record": "1-2",
+      "team_id": "t.06",
+      "team_name": "Willy the baller"
+    },
+    {
+      "category_notes": [
+        "among the league's best at ball security",
+        "among the league's best at steals",
+        "giving away scoring most weeks",
+        "giving away field-goal efficiency most weeks"
+      ],
+      "luck_band": "LUCKY",
+      "manager_display_name": "Ling-jet",
+      "movement": "within_noise",
+      "previous_rank": 17,
+      "rank": 18,
+      "rank_change": -1,
+      "record": "1-2",
+      "team_id": "t.16",
+      "team_name": "Cade and friends"
+    }
+  ],
+  "week": 3
+}

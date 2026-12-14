@@ -1,0 +1,115 @@
+{
+  "content": {
+    "headline": "Week 4: Rise and Shine, Pass and Dish",
+    "intro": "Week 4 is in the books, and the top of the board got a little shuffle-y. A few teams stepped up, a few teams had the kind of week where the training room had more traffic than the box score, and most everybody else just quietly went about their business. Grab your coffee, scroll with your thumb, and remember: we're all one good Tuesday away from a glow-up.",
+    "outro": "All told, a fairly quiet week once you get past the injury report, which read like a church directory. Set your lineups, check your bench, and be nice to each other in the group chat — we're all just here for the love of the game and the snacks afterward. See you next week.",
+    "team_notes": [
+      {
+        "attributed_event_ids": [],
+        "prose": "God's Favorite Danny is 4-0 and sitting on the throne, nudging up a spot from second. The assists and steals keep coming in bunches — blocks, less so, but you can't have everything. Danny's been favored this week in more ways than one.",
+        "team_id": "t.14"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Biggest riser of the week: 3rd Rock from the Suns jumps three spots to No. 2 despite a 2-2 record that feels harsh. Honestly, no obvious culprit for the climb — Doug Kang's crew just kept the shooting crisp and the buckets flowing while the schedule did them no favors. Sometimes the rock just rolls your way.",
+        "team_id": "t.01"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Triton Aggies slip from first to third, which is less of a fall and more of a gentle step down from the podium. Jung's 3-1 week and league-best ball security say this ship is still sailing just fine.",
+        "team_id": "t.03"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Lebron's Coach holds steady at fourth and stays unbeaten at 4-0. Noah's team keeps raining threes; nobody's asking the coach to call a timeout yet.",
+        "team_id": "t.08"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "California Burritos moves up two to fifth, 3-1 and stuffed with rebounds and efficient buckets. Brian's roster is wrapped tight — everything staying inside the tortilla.",
+        "team_id": "t.09"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "The Wongster climbs to sixth on a 2-2 week that deserved better. Ethan keeps scoring in volume, and two Wongs still don't make a right — but they do make a lot of threes.",
+        "team_id": "t.07"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "The Lou Whoppers flip up to seventh at 3-1, serving blocks and assists with a side of consistency. Paul's got the order right this week.",
+        "team_id": "t.10"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-04-injury_status-54953fde46bd",
+          "evt-04-injury_status-ee76898077e3",
+          "evt-04-injury_status-a8ff9d241428"
+        ],
+        "prose": "Tough slide for Elsie's World, down five spots to eighth at 2-2. It probably didn't help that Jaren Jackson Jr., Evan Mobley and Kon Knueppel all showed up on the out list in the same week — that's a lot of minutes to replace. Daniel's ball security and efficiency are still real; this likely reflects a short-handed stretch more than anything structural. The world keeps spinning.",
+        "team_id": "t.02"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-04-injury_status-3cfdd57735aa",
+          "evt-04-injury_status-8dffb5ecc360",
+          "evt-04-injury_status-02ea5bd467d1"
+        ],
+        "prose": "Woo-Tang 4eva drops three to ninth at 2-2. Having Joel Embiid, Stephen Curry and Ty Jerome all listed as out in one week may have had something to do with it — that's a rough trio to be missing. Woo's team isn't nuthin' ta mess wit once everybody's upright again.",
+        "team_id": "t.18"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "🥭 smoothie's team ticks up to tenth. The steals and blocks are blending nicely even if the record hasn't caught up yet — Yoonho's week was quieter than the final standing suggests.",
+        "team_id": "t.11"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "WEE-TOO-TALL nudges up to eleventh, still chasing that first W with a tie to show for the effort. Jonnel takes care of the ball and hits his free throws; the wins will come around.",
+        "team_id": "t.13"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Pau-erful slacker eases back two spots to twelfth. Nothing alarming here — pa's efficiency and ball security remain tidy.",
+        "team_id": "t.17"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "The best wongster moves up two to thirteenth at 2-1-1, grabbing boards and putting up points. Keenan's quietly stacking a decent month.",
+        "team_id": "t.12"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Peter Piper Picked a Pick&Roll stays put at fourteenth with an even 2-2. Peter keeps peppering in threes — a steady week, no pickle.",
+        "team_id": "t.15"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "#14th Scariest Team dips two to fifteenth. Paul's free-throw shooting and ball handling are genuinely good; this one's more lull than lament.",
+        "team_id": "t.04"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Willy the baller inches up to sixteenth at 2-2, still scoring and swiping. William's trending the right direction.",
+        "team_id": "t.06"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Cade and friends moves up a spot to seventeenth. Ling-jet's crew blocks shots and cashes free throws — the friends are showing up, the wins are next.",
+        "team_id": "t.16"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Isaac Destroyer of Worlds sits at eighteenth after a winless week the schedule didn't help with. Four weeks is a short season, Isaac — plenty of worlds left to destroy.",
+        "team_id": "t.05"
+      }
+    ]
+  },
+  "generated_at": "2026-11-16T06:49:31.193279+00:00",
+  "model": "claude-opus-5",
+  "validation": {
+    "checked_at": "2026-11-16T06:49:31.193864+00:00",
+    "failures": [],
+    "passed": true
+  },
+  "week": 4
+}

@@ -1,0 +1,119 @@
+{
+  "content": {
+    "headline": "Week 3: Risers, Fallers, and a Whole Lot of Faith",
+    "intro": "Week 3 is in the books, friends, and the trainer's table was the busiest spot in the league. Lineups got shuffled, a few teams found another gear, and a couple of managers are learning that patience is a fruit of the Spirit — and also a fantasy strategy. Let's tip it off.",
+    "outro": "All told, a quieter week on the transaction wire and a louder one in the training room. Set those lineups, check your injury tabs, and remember: in fantasy as in life, the last shall be first — probably around Week 10. See you next Sunday.",
+    "team_notes": [
+      {
+        "attributed_event_ids": [],
+        "prose": "Still perched at No. 1, still 3-0, still raining threes and swishing freebies. Jung's crew is giving away a little field-goal efficiency most weeks, but when you shoot it like that from deep, nobody's complaining. Hold the throne.",
+        "team_id": "t.03"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-03-injury_status-1297a262c219",
+          "evt-03-injury_status-a5203bddd436"
+        ],
+        "prose": "Big jump from sixth to second, and Danny's bunch did it 3-0 while navigating a crowded injury report — Jimmy Butler III and Shaedon Sharpe both parked on the IL. Climbing while shorthanded probably says something good about the depth here. Elite assists, elite blocks; the turnovers are the one thing to tidy up. God's Favorite Danny, indeed.",
+        "team_id": "t.14"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Third again, 2-1, no drama. Elsie's World keeps dishing and keeps draining free throws — steady as a Sunday service.",
+        "team_id": "t.02"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Up a tick to fourth and unbeaten at 3-0. Noah's squad scores in bunches and bombs away from three. Quiet, efficient, dangerous.",
+        "team_id": "t.08"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Three spots up to fifth despite a 1-2 week — Doug Kang has every right to feel a little hard done by the schedule. As for the climb itself, no obvious culprit here; sometimes the boards and steals just keep piling up and the ranking notices.",
+        "team_id": "t.01"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Woo-Tang 4eva ain't nuthin' ta mess wit — tenth to sixth at 2-1, with top-shelf scoring and free-throw shooting. There's no single event in this week's ledger to pin it on, so we'll just call it a well-played week by Woo and move along.",
+        "team_id": "t.18"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-03-injury_status-aa9e735b082d",
+          "evt-03-injury_status-7e29c206fd27",
+          "evt-03-injury_status-7070f43d863d"
+        ],
+        "prose": "A slide from second to seventh for the Burritos, who had more than their share of wrapped-up pieces: Paolo Banchero and Jusuf Nurkić both landed on the IL, with Maxime Raynaud joining them. That's a lot of filling to lose from one burrito, and it likely didn't help. Brian's efficiency and ball security are still elite — this one feels temporary.",
+        "team_id": "t.09"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Eighth, 1-2, and genuinely unlucky on the schedule. Ethan's steals-and-dimes combo is the real deal; the wins should start Wong-ing their way back.",
+        "team_id": "t.07"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Still ninth, but 3-0 — Paul's Whoppers are quietly stacking boards and blocks. Have it your way, sir.",
+        "team_id": "t.10"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-03-injury_status-dcc52f3aec34",
+          "evt-03-injury_status-0bf05fdb8e82",
+          "evt-03-injury_status-4d2089b1bb99",
+          "evt-03-injury_status-df1771317ee6"
+        ],
+        "prose": "The toughest week on the board: tenth after sitting fourth, and 0-3. The availability sheet was unkind — Jalen Williams to the IL, with Brandon Ingram, Cason Wallace and Isaiah Jackson all listed out. Missing that much of your rotation probably didn't help anyone's cause. Pau-erful slacker still protects the ball and shoots free throws beautifully; health is the whole story to watch.",
+        "team_id": "t.17"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Holding at eleventh. Yoonho's smoothie blends rebounds and clean possessions — a little more juice from deep and this one really goes down smooth.",
+        "team_id": "t.11"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Twelfth and unchanged. WEE-TOO-TALL shoots it as well as anyone in the league from the field and the line; the 0-3 is more about the matchups than the effort.",
+        "team_id": "t.13"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Thirteenth, steady. Paul's team swats shots and shoots a tidy percentage — the scariest part is how close these weeks have been.",
+        "team_id": "t.04"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Up one to fourteenth with a 2-1 week. Peter picked a peck of blocks, and the efficiency is nice too.",
+        "team_id": "t.15"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Fifteenth after a nudge down, but 2-1 on the week. Keenan takes care of the basketball — that habit travels well.",
+        "team_id": "t.12"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Sixteenth and holding. Isaac keeps launching from three; a few more bounces and the record starts looking a lot friendlier.",
+        "team_id": "t.05"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Up a spot to seventeenth. William's assist numbers are a bright spot — keep sharing the rock, the rest will follow.",
+        "team_id": "t.06"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Eighteenth, a slight shuffle, nothing alarming. Ling-jet's crew is among the best at protecting the ball and picking pockets; the points will come.",
+        "team_id": "t.16"
+      }
+    ]
+  },
+  "generated_at": "2026-11-09T05:20:23.103749+00:00",
+  "model": "claude-opus-5",
+  "validation": {
+    "checked_at": "2026-11-09T05:20:23.104318+00:00",
+    "failures": [],
+    "passed": true
+  },
+  "week": 3
+}
