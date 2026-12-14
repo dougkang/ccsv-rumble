@@ -192,8 +192,10 @@ archive and never publishes; `run` does not accept the flag.
 
 Each capture records when it ran and the week's dates as the scoreboard shows them. The run refuses
 a week captured before it ended, and fails if those dates disagree with its own calendar — league
-weeks are a short Tue–Sun week 1, then Mon–Sun. Yahoo's All-Star week is longer, and will fail
-that check by name when it arrives. If the scoreboard's dates cannot be read, pass them yourself:
+weeks are a short Tue–Sun week 1, then Mon–Sun. Yahoo stretches some weeks over two Mon–Sun spans
+(week 7 of 2026-27, Nov 30 – Dec 13, and the All-Star week); list each in `LONG_WEEKS` in
+`src/ccsv_rumble/config.py`, and both the run and the capture tool number later weeks to match. A
+stretched week missing from that table fails the check by name. If the scoreboard's dates cannot be read, pass them yourself:
 `--week-start 2026-10-20 --week-end 2026-10-25`.
 
 Projections, before the week they are for. `--week N` names the league week, and defaults to the

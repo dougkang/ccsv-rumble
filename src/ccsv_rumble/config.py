@@ -101,6 +101,12 @@ USER_AGENT: Final[str] = "ccsv-rumble/0.1 (league power rankings; contact via re
 #: displayed dates use this zone -- never the host's local time.
 LEAGUE_TIMEZONE: Final[str] = "America/Los_Angeles"
 
+#: League weeks that Yahoo stretches over more than one Monday-Sunday span, as
+#: week -> number of spans. Every later week shifts back by the extra spans.
+#: Week 7 of 2026-27 ran Nov 30 - Dec 13 (the NBA Cup knockout rounds). Yahoo's
+#: All-Star week will need an entry here too once the league schedule shows it.
+LONG_WEEKS: Final[dict[int, int]] = {7: 2}
+
 # --- Publishing ---------------------------------------------------------------
 PUBLISH_BRANCH_DEFAULT: Final[str] = "pages"
 #: Per page, not per site.

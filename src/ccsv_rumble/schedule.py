@@ -11,6 +11,7 @@ recency-weighted history that week 6's ranking is built from.
 
 from __future__ import annotations
 
+from collections.abc import Mapping
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -50,7 +51,16 @@ def _week_one_end(season_start: date) -> date:
     return season_start + timedelta(days=(6 - season_start.weekday()) % 7)
 
 
-def week_for_date(season_start: date, when: date) -> int:
+def _spans(week: int, long_weeks: Mapping[int, int]) -> int:
+    """Monday-Sunday spans `week` covers; 1 unless the league stretched it."""
+    return max(1, long_weeks.get(week, 1))
+
+
+def week_for_date(
+    season_start: date,
+    when: date,
+    long_weeks: Mapping[int, int] | None = None,
+) -> int:
     """League matchup week containing `when`, 1-indexed.
 
     Week 1 runs from opening day through the first Sunday; every later week runs
@@ -58,28 +68,42 @@ def week_for_date(season_start: date, when: date) -> int:
     each boundary a day late -- a Monday run then treats the week that ended the
     night before as still in progress (research R10).
 
-    Known break: Yahoo merges the All-Star break into one long week, which no
-    formula of this shape reproduces. Capture-sourced weeks record the league's
-    own dates and are checked against `week_range`, so that break surfaces as a
-    named failure rather than a silently shifted calendar.
+    Yahoo sometimes stretches one matchup over several Monday-Sunday spans (the
+    NBA Cup knockout rounds, the All-Star break). Those weeks are listed in
+    `config.LONG_WEEKS`; every week after one shifts back by its extra spans.
+    Capture-sourced weeks record the league's own dates and are checked against
+    `week_range`, so a stretched week missing from that table surfaces as a named
+    failure rather than a silently shifted calendar.
     """
     if when < season_start:
         return 0
     first_end = _week_one_end(season_start)
     if when <= first_end:
         return 1
-    return 2 + (when - first_end - timedelta(days=1)).days // 7
+    long_weeks = config.LONG_WEEKS if long_weeks is None else long_weeks
+    span = (when - first_end - timedelta(days=1)).days // 7  # 0-indexed span after week 1
+    week = 2
+    while span >= _spans(week, long_weeks):
+        span -= _spans(week, long_weeks)
+        week += 1
+    return week
 
 
-def week_range(season_start: date, week: int) -> tuple[date, date]:
+def week_range(
+    season_start: date,
+    week: int,
+    long_weeks: Mapping[int, int] | None = None,
+) -> tuple[date, date]:
     """First and last scoring day of `week` (>= 1); the inverse of `week_for_date`."""
     if week < 1:
         raise ValueError(f"week {week} has no scoring days")
     first_end = _week_one_end(season_start)
     if week == 1:
         return season_start, first_end
-    start = first_end + timedelta(days=1 + 7 * (week - 2))
-    return start, start + timedelta(days=6)
+    long_weeks = config.LONG_WEEKS if long_weeks is None else long_weeks
+    spans_before = sum(_spans(w, long_weeks) for w in range(2, week))
+    start = first_end + timedelta(days=1 + 7 * spans_before)
+    return start, start + timedelta(days=7 * _spans(week, long_weeks) - 1)
 
 
 def build_plan(

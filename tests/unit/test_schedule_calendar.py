@@ -62,3 +62,44 @@ def test_monday_after_week_one_targets_week_one(tmp_path: Path) -> None:
         clock=datetime(2026, 10, 26, 16, 0, tzinfo=UTC),
     )
     assert plan.current_week == 1
+
+
+# --- Weeks Yahoo stretches over two Monday-Sunday spans ------------------------
+
+LONG = {7: 2}
+
+
+def test_long_week_covers_both_spans() -> None:
+    assert week_range(SEASON_START, 7, LONG) == (date(2026, 11, 30), date(2026, 12, 13))
+    for offset in range(14):
+        assert week_for_date(SEASON_START, date(2026, 11, 30) + timedelta(days=offset), LONG) == 7
+
+
+def test_weeks_after_a_long_week_shift_back() -> None:
+    assert week_range(SEASON_START, 6, LONG) == (date(2026, 11, 23), date(2026, 11, 29))
+    assert week_range(SEASON_START, 8, LONG) == (date(2026, 12, 14), date(2026, 12, 20))
+    assert week_for_date(SEASON_START, date(2026, 12, 14), LONG) == 8
+    for week in range(1, 25):
+        start, end = week_range(SEASON_START, week, LONG)
+        assert week_for_date(SEASON_START, start, LONG) == week
+        assert week_for_date(SEASON_START, end, LONG) == week
+        assert end.weekday() == 6
+
+
+def test_no_long_weeks_keeps_the_plain_calendar() -> None:
+    assert week_range(SEASON_START, 8, {}) == (date(2026, 12, 7), date(2026, 12, 13))
+
+
+def test_league_calendar_has_the_nba_cup_week() -> None:
+    """The live 2026-27 table: week 7 ran Nov 30 - Dec 13."""
+    assert week_range(SEASON_START, 7) == (date(2026, 11, 30), date(2026, 12, 13))
+
+
+def test_monday_after_the_long_week_plans_it(tmp_path: Path) -> None:
+    plan = build_plan(
+        ArchiveStore(tmp_path / "archive"),
+        SEASON,
+        SEASON_START,
+        clock=datetime(2026, 12, 14, 18, tzinfo=UTC),
+    )
+    assert plan.current_week == 7
