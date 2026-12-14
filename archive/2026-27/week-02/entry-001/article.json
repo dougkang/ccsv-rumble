@@ -1,0 +1,133 @@
+{
+  "content": {
+    "headline": "Week 2: The Last Shall Be First, and the First Shall Be Tenth",
+    "intro": "Week 2 shook the standings like an usher shaking a collection plate. Four teams climbed four spots or more, two fell nine, and the injury report read longer than the announcements. Nobody panic — it's early, the season is long, and grace abounds. Here's where everyone sits this morning.",
+    "outro": "That's Week 2 — a lot of movement, a lot of ice packs, and a reminder that the standings this early are written in pencil, not stone. Be kind in the group chat, set your lineups, and we'll do it all again next Sunday.",
+    "team_notes": [
+      {
+        "attributed_event_ids": [],
+        "prose": "Up 4 to the top of the mountain, 2-0 and stealing everything that isn't bolted down. Honestly, no obvious culprit for the climb; their week was quiet off the floor, which is its own kind of blessing. The assists keep wandering off, but when you shoot free throws like that, you can live with it. Aggie-nize over the details later, Jung.",
+        "team_id": "t.03"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "2-0 and wrapped up tight at No. 2. Great from the line, great from the field; a little loose with steals and threes. Everything's in the tortilla, nothing's falling out.",
+        "team_id": "t.09"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "A one-spot slide that's really no slide at all. The 1-1 record undersells it, and the efficiency remains a joy to watch. We're all just living in Elsie's World.",
+        "team_id": "t.02"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-e2099f3a888b",
+          "evt-02-injury_status-f3c0da2269ae",
+          "evt-02-injury_status-865db0bbba7d"
+        ],
+        "prose": "Up 6 despite an 0-2 record, which is the week's great paradox. If anything, the climb came the hard way: Jalen Williams, Brandon Ingram and Cason Wallace all showed up on the out list, and pa kept dishing anyway. The schedule has been unkind. The team has not been bad. Pau-se and appreciate it.",
+        "team_id": "t.17"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Up 4, 2-0, and raining threes. There's no obvious culprit in the news for the jump; sometimes the ark just floats, Noah. Take care of the ball and this stays fun.",
+        "team_id": "t.08"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-1c9742e391de",
+          "evt-02-injury_status-d80b8cc61a1f"
+        ],
+        "prose": "Up 6 and unbeaten, and it likely reflects a roster that kept humming while Jimmy Butler III and Shaedon Sharpe sat on the shelf. Assists and steals in bunches. The free throws may need a prayer meeting, but we're not complaining at 2-0.",
+        "team_id": "t.14"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-4d36f2fba6e5",
+          "evt-02-injury_status-d44a634d943e"
+        ],
+        "prose": "The week's biggest riser, up 11 spots to seventh. And here's the fun part: there's no obvious culprit for it in the news, unless you count Coby White and Draymond Green being unavailable, which should have hurt, not helped. Blocks and steals everywhere. Two Wongsters don't make a right, but this one's doing just fine.",
+        "team_id": "t.07"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Held steady at eighth with an 0-2 record that feels deeply unfair. The boards and the blocks are real. The wins will come.",
+        "team_id": "t.01"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Slipped three spots while going 2-0, which is a sentence that will annoy Paul all week. No obvious culprit here; the news was quiet on their end. Have it your way, the record still says undefeated.",
+        "team_id": "t.10"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-d125183f3a26",
+          "evt-02-injury_status-1b17038a54ca"
+        ],
+        "prose": "From first to tenth, the hardest fall of the week. It probably didn't help that Stephen Curry and Alex Caruso both landed on the out list. Still elite at scoring and at the line. Woo-Tang is still 4eva; this is just a tough chapter.",
+        "team_id": "t.18"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Nudged up a couple of spots. The rebounding is legit and the 0-2 doesn't reflect the effort. Keep blending.",
+        "team_id": "t.11"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-d1fb98409540"
+        ],
+        "prose": "Down nine from third, and it probably didn't help that Nic Claxton was listed out. The boards and ball security are still strengths, and the schedule has been downright rude. This one may have been more bad timing than bad team.",
+        "team_id": "t.13"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Up three despite an 0-2 week, and there's no obvious explanation in the news for the bump. Efficient shooting and plenty of blocks. Now the 13th scariest, which means the name needs an edit.",
+        "team_id": "t.04"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-6fc1f52280d1",
+          "evt-02-injury_status-80d4733df61a",
+          "evt-02-injury_status-6674e1edb285"
+        ],
+        "prose": "Down seven while going 2-0, which stings. It probably didn't help that the entire front line — Ivica Zubac, Jakob Poeltl and Tobias Harris — was unavailable. Undefeated and undermanned is a strange combo. Reinforcements change this quickly.",
+        "team_id": "t.12"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Essentially unchanged at 15th with a 1-1 split. Steady week, no fuss. Pick a peck of points next time, Peter.",
+        "team_id": "t.15"
+      },
+      {
+        "attributed_event_ids": [],
+        "prose": "Up a spot. Steals and assists are genuinely strong, and the record will catch up to the production eventually.",
+        "team_id": "t.05"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-e960a96053f0",
+          "evt-02-injury_status-3cb78b65e87c",
+          "evt-02-injury_status-55ff0f6da9c5"
+        ],
+        "prose": "Down six after a 1-1 week, and it likely reflects a very crowded infirmary: Kawhi Leonard, Keegan Murray and Yves Missi all went unavailable. That's a lot of friends to be missing. The ball security and free throws are still sturdy foundations.",
+        "team_id": "t.16"
+      },
+      {
+        "attributed_event_ids": [
+          "evt-02-injury_status-8497cf769e5d",
+          "evt-02-injury_status-df720da75aab"
+        ],
+        "prose": "Down three at 1-1, and losing Tyrese Haliburton and Mitchell Robinson to the injury list probably didn't help. The assists and blocks say there's a good team hiding under the bandages. Willy he bounce back? We think so.",
+        "team_id": "t.06"
+      }
+    ]
+  },
+  "generated_at": "2026-11-02T06:14:34.614635+00:00",
+  "model": "claude-opus-5",
+  "validation": {
+    "checked_at": "2026-11-02T06:14:34.615326+00:00",
+    "failures": [],
+    "passed": true
+  },
+  "week": 2
+}

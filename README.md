@@ -17,8 +17,8 @@ to the `pages` branch.
 | `main` | Generator code, specs, docs, and the archive |
 | `pages` | Generated website (orphan branch; GitHub Pages source) |
 
-Publishing targets a branch of this same repository, so GitHub Actions' built-in
-`GITHUB_TOKEN` is sufficient — there is no stored personal access token to rotate.
+Publishing targets a branch of this same repository. There is no scheduled workflow: runs are started
+by hand, and the archive they write has to be committed by hand too.
 
 ## Quick start
 
@@ -164,9 +164,8 @@ deployment there is no notification, because no recap was ever going to be writt
 
 ### The weekly chore: capture, commit, push
 
-**This is attended on purpose, and it happens *before* the scheduled run.** The constitution requires
-everything between the trigger and the publish to happen without a human, so capture is not part of
-the run — it produces committed files that the run reads. See
+**This is attended on purpose, and it happens *before* the run.** Capture is not part of the run — it
+produces committed files that the run reads. See
 [`specs/004-browser-session-provider/spec.md`](specs/004-browser-session-provider/spec.md).
 
 Every day:
@@ -179,19 +178,25 @@ git add data/ && git commit -m "data: 2026-10-26" && git push
 Each run writes `data/matchups/<today>.csv`, a snapshot of the week in progress, and
 `data/rosters/<today>.csv`, that day's rosters. Every day's files are kept, for the player impact
 tool's day-over-day deltas, which pair a day's rosters with that day's matchups by file name.
-`data/rosters.csv` is still updated each time with the latest rosters, and it is what the run reads. On the first run after a week ends, normally
+`data/rosters.csv` is still updated each time with the latest rosters, and it is what the run reads.
+The run also compares consecutive daily roster files to find the week's adds, drops, team changes,
+and IL and out moves, and gives the significant ones to the column (spec 007). It reads them from
+`data/rosters/`, beside `--rosters`, or from `--rosters-dir`. Commit them along with the matchups:
+a run on another machine without them reports no roster moves. On the first run after a week ends, normally
 Monday, `dailies` also takes that week's **final** capture into the same file. That final capture
 is the one the ranking run uses; mid-week snapshots are never ranked. So the Monday `dailies` must be
-pushed before the Tuesday run. `matchups` alone takes only the snapshot, and `--week N` captures one
+done before you start the week's run. `matchups` alone takes only the snapshot, and `--week N` captures one
 specific week. Capturing again on the same day replaces that day's rows for the week; other days'
 files are never touched.
 
 To preview a week that has not ended yet, from its latest snapshot:
-`uv run ccsv-rumble dry-run --week 2 --allow-in-progress --out preview/`. That command uses a scratch
-archive and never publishes; `run` does not accept the flag.
+`uv run ccsv-rumble dry-run --week 2 --force --out preview/`. That command uses a scratch archive and
+never publishes. `run --week 2 --force` does publish it, and writes the real archive. The final
+capture then counts as a correction, which is never republished, so the partial page stays up until
+you run `run --week 2` again after the week ends.
 
 Each capture records when it ran and the week's dates as the scoreboard shows them. The run refuses
-a week captured before it ended, and fails if those dates disagree with its own calendar — league
+a week captured before it ended unless given `--force`, and fails if those dates disagree with its own calendar — league
 weeks are a short Tue–Sun week 1, then Mon–Sun. Yahoo stretches some weeks over two Mon–Sun spans
 (week 7 of 2026-27, Nov 30 – Dec 13, and the All-Star week); list each in `LONG_WEEKS` in
 `src/ccsv_rumble/config.py`, and both the run and the capture tool number later weeks to match. A
@@ -230,8 +235,7 @@ the captures navigate the tab themselves and it may be showing ESPN by the time 
 **If the capture is skipped**, the run fails: it exits 1, publishes nothing, and sends a failure
 notification naming the missing week and the command that captures it. Last week's page stays live.
 A week captured too early (before its last Sunday is over), or with a misread column, fails the same
-way. Capture and push, then re-run the workflow by hand; or let the next scheduled run pick the
-week up as a backfill. The one exception is the correction window: a recent week the capture no
+way. Capture, then run again; or let the next week's run pick the week up as a backfill. The one exception is the correction window: a recent week the capture no
 longer carries is skipped (the archived version stands), since there is nothing to correct it with.
 
 <details>

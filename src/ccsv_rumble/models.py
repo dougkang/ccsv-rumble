@@ -38,6 +38,11 @@ class EventType(StrEnum):
     ADD = "add"
     DROP = "drop"
     STANDOUT_PERFORMANCE = "standout_performance"
+    #: A player changed teams without a reciprocal move in the same file pair,
+    #: so the files cannot say whether it was a trade (spec 007 FR-006).
+    MOVE = "move"
+    IL = "il"
+    OUT = "out"
 
 
 class LifecycleState(StrEnum):
@@ -133,6 +138,19 @@ class Transaction:
     occurred_on: date
     team_ids: tuple[TeamId, ...]
     player_name: str | None = None
+    # Fields below come from diffing daily roster files (spec 007). All default
+    # empty so snapshots archived before it still load.
+    player_id: str = ""
+    #: The two daily files bracketing the change (FR-007).
+    from_day: date | None = None
+    to_day: date | None = None
+    from_team: TeamId | None = None
+    to_team: TeamId | None = None
+    old_status: str = ""
+    new_status: str = ""
+    #: Player ids on each team concerned, in the file FR-008 names, so
+    #: significance is decided without the daily files.
+    team_context: dict[TeamId, tuple[str, ...]] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)

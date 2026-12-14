@@ -89,6 +89,10 @@ def _player_slot(d: dict[str, Any]) -> PlayerSlot:
     )
 
 
+def _optional_date(value: str | None) -> date | None:
+    return date.fromisoformat(value) if value else None
+
+
 def snapshot_from_dict(d: dict[str, Any]) -> Snapshot:
     return Snapshot(
         entry_id=d["entry_id"],
@@ -110,6 +114,16 @@ def snapshot_from_dict(d: dict[str, Any]) -> Snapshot:
                 occurred_on=date.fromisoformat(t["occurred_on"]),
                 team_ids=tuple(t["team_ids"]),
                 player_name=t.get("player_name"),
+                player_id=t.get("player_id", ""),
+                from_day=_optional_date(t.get("from_day")),
+                to_day=_optional_date(t.get("to_day")),
+                from_team=t.get("from_team"),
+                to_team=t.get("to_team"),
+                old_status=t.get("old_status", ""),
+                new_status=t.get("new_status", ""),
+                team_context={
+                    k: tuple(v) for k, v in t.get("team_context", {}).items()
+                },
             )
             for t in d.get("transactions", [])
         ),

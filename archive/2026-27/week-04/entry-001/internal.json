@@ -1,0 +1,1111 @@
+{
+  "algorithm_version": "v1",
+  "constants": {
+    "caw_weight": 0.35,
+    "emw_weight": 0.65,
+    "matchup_win_threshold": 5.0,
+    "recency_half_life_weeks": 4.0,
+    "shrinkage_k": 3.0,
+    "significant_rank_change": 3.0,
+    "standout_baseline_multiple": 1.5,
+    "standout_min_games": 2.0
+  },
+  "entry_id": "entry-001",
+  "events": [
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-02ea5bd467d1",
+      "occurred_on": "2026-11-15",
+      "player_name": "Ty Jerome",
+      "summary": "Ty Jerome listed as O",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-07120a650cfb",
+      "occurred_on": "2026-11-15",
+      "player_name": "Ryan Rollins",
+      "summary": "Ryan Rollins listed as O",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-08d16d9bff1c",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jalen Williams",
+      "summary": "Jalen Williams listed as IL",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-101045825584",
+      "occurred_on": "2026-11-15",
+      "player_name": "Chet Holmgren",
+      "summary": "Chet Holmgren listed as IL",
+      "team_ids": [
+        "t.15"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-1abab0f4e65d",
+      "occurred_on": "2026-11-15",
+      "player_name": "Brandon Ingram",
+      "summary": "Brandon Ingram listed as O",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-1af9438b9462",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jusuf Nurkić",
+      "summary": "Jusuf Nurkić listed as IL",
+      "team_ids": [
+        "t.09"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-2300eb087306",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jalen Duren",
+      "summary": "Jalen Duren listed as IL",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-2b2e298c9cdd",
+      "occurred_on": "2026-11-15",
+      "player_name": "Anthony Edwards",
+      "summary": "Anthony Edwards listed as IL",
+      "team_ids": [
+        "t.15"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-32f6e706c24f",
+      "occurred_on": "2026-11-15",
+      "player_name": "Kyrie Irving",
+      "summary": "Kyrie Irving listed as O",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-368de955f504",
+      "occurred_on": "2026-11-15",
+      "player_name": "Trey Murphy III",
+      "summary": "Trey Murphy III listed as IL",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-3cfdd57735aa",
+      "occurred_on": "2026-11-15",
+      "player_name": "Joel Embiid",
+      "summary": "Joel Embiid listed as O",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-45a130e73da3",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jalen Suggs",
+      "summary": "Jalen Suggs listed as IL",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-46f3c3448902",
+      "occurred_on": "2026-11-15",
+      "player_name": "Justin Champagnie",
+      "summary": "Justin Champagnie listed as IL",
+      "team_ids": [
+        "t.11"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-47f348de8bfd",
+      "occurred_on": "2026-11-15",
+      "player_name": "Norman Powell",
+      "summary": "Norman Powell listed as IL",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-490b444c99c0",
+      "occurred_on": "2026-11-15",
+      "player_name": "Fred VanVleet",
+      "summary": "Fred VanVleet listed as O",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-54953fde46bd",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jaren Jackson Jr.",
+      "summary": "Jaren Jackson Jr. listed as O",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-583fc671c826",
+      "occurred_on": "2026-11-15",
+      "player_name": "Lauri Markkanen",
+      "summary": "Lauri Markkanen listed as IL",
+      "team_ids": [
+        "t.10"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-617cf7a911ea",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jerami Grant",
+      "summary": "Jerami Grant listed as IL",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-62c0b07e90ac",
+      "occurred_on": "2026-11-15",
+      "player_name": "Klay Thompson",
+      "summary": "Klay Thompson listed as IL",
+      "team_ids": [
+        "t.13"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-71486ce9c170",
+      "occurred_on": "2026-11-15",
+      "player_name": "Scottie Barnes",
+      "summary": "Scottie Barnes listed as IL",
+      "team_ids": [
+        "t.07"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-75099b0d0502",
+      "occurred_on": "2026-11-15",
+      "player_name": "Dejounte Murray",
+      "summary": "Dejounte Murray listed as IL",
+      "team_ids": [
+        "t.16"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-7db2065c6347",
+      "occurred_on": "2026-11-15",
+      "player_name": "Cason Wallace",
+      "summary": "Cason Wallace listed as O",
+      "team_ids": [
+        "t.17"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-827d61969292",
+      "occurred_on": "2026-11-15",
+      "player_name": "Tyrese Haliburton",
+      "summary": "Tyrese Haliburton listed as IL",
+      "team_ids": [
+        "t.06"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-86eab8bfce87",
+      "occurred_on": "2026-11-15",
+      "player_name": "Nolan Traore",
+      "summary": "Nolan Traore listed as IL",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-8dffb5ecc360",
+      "occurred_on": "2026-11-15",
+      "player_name": "Stephen Curry",
+      "summary": "Stephen Curry listed as O",
+      "team_ids": [
+        "t.18"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-937bc31bee85",
+      "occurred_on": "2026-11-15",
+      "player_name": "Ja Morant",
+      "summary": "Ja Morant listed as IL",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-9cb30305ecc2",
+      "occurred_on": "2026-11-15",
+      "player_name": "Michael Porter Jr.",
+      "summary": "Michael Porter Jr. listed as IL",
+      "team_ids": [
+        "t.08"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-a201f407f4da",
+      "occurred_on": "2026-11-15",
+      "player_name": "Bennedict Mathurin",
+      "summary": "Bennedict Mathurin listed as O",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-a3bba64492ea",
+      "occurred_on": "2026-11-15",
+      "player_name": "Jimmy Butler III",
+      "summary": "Jimmy Butler III listed as IL",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-a559347703f9",
+      "occurred_on": "2026-11-15",
+      "player_name": "Clint Capela",
+      "summary": "Clint Capela listed as IL",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-a8ff9d241428",
+      "occurred_on": "2026-11-15",
+      "player_name": "Kon Knueppel",
+      "summary": "Kon Knueppel listed as O",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-a93d58c5dbe5",
+      "occurred_on": "2026-11-15",
+      "player_name": "Paolo Banchero",
+      "summary": "Paolo Banchero listed as IL",
+      "team_ids": [
+        "t.09"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-b584afdac6c8",
+      "occurred_on": "2026-11-15",
+      "player_name": "Andrew Nembhard",
+      "summary": "Andrew Nembhard listed as O",
+      "team_ids": [
+        "t.01"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-bee21790bbcd",
+      "occurred_on": "2026-11-15",
+      "player_name": "Austin Reaves",
+      "summary": "Austin Reaves listed as IL",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-c6969aa82d62",
+      "occurred_on": "2026-11-15",
+      "player_name": "Kawhi Leonard",
+      "summary": "Kawhi Leonard listed as IL",
+      "team_ids": [
+        "t.16"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-d4ba3bcad4a6",
+      "occurred_on": "2026-11-15",
+      "player_name": "Caleb Wilson",
+      "summary": "Caleb Wilson listed as IL",
+      "team_ids": [
+        "t.06"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-e1447d040a34",
+      "occurred_on": "2026-11-15",
+      "player_name": "Maxime Raynaud",
+      "summary": "Maxime Raynaud listed as IL",
+      "team_ids": [
+        "t.09"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-e70e68369e10",
+      "occurred_on": "2026-11-15",
+      "player_name": "Zach LaVine",
+      "summary": "Zach LaVine listed as O",
+      "team_ids": [
+        "t.05"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-e855d52e4bde",
+      "occurred_on": "2026-11-15",
+      "player_name": "Tobias Harris",
+      "summary": "Tobias Harris listed as IL",
+      "team_ids": [
+        "t.12"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-ee76898077e3",
+      "occurred_on": "2026-11-15",
+      "player_name": "Evan Mobley",
+      "summary": "Evan Mobley listed as O",
+      "team_ids": [
+        "t.02"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "O"
+      },
+      "event_id": "evt-04-injury_status-f203d56c418e",
+      "occurred_on": "2026-11-15",
+      "player_name": "De'Aaron Fox",
+      "summary": "De'Aaron Fox listed as O",
+      "team_ids": [
+        "t.10"
+      ],
+      "type": "injury_status"
+    },
+    {
+      "detail": {
+        "status": "IL"
+      },
+      "event_id": "evt-04-injury_status-fa9f46090c6a",
+      "occurred_on": "2026-11-15",
+      "player_name": "Shaedon Sharpe",
+      "summary": "Shaedon Sharpe listed as IL",
+      "team_ids": [
+        "t.14"
+      ],
+      "type": "injury_status"
+    }
+  ],
+  "ranking": {
+    "algorithm_version": "v1",
+    "draft_algorithm_version": "",
+    "entries": [
+      {
+        "actual_win_pct": 1.0,
+        "category_profile": {
+          "ast": 1.0,
+          "blk": 0.058823529411764705,
+          "fg_pct": 0.7058823529411765,
+          "ft_pct": 0.8823529411764706,
+          "pts": 0.7058823529411765,
+          "reb": 0.7058823529411765,
+          "stl": 1.0,
+          "to": 0.7647058823529411,
+          "tpm": 0.7941176470588235
+        },
+        "caw": 0.6608234731594229,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.8593748472842816,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.6702686295055421,
+        "previous_rank": 2,
+        "rank": 1,
+        "rank_change": 1,
+        "roster_prior": 0.5107843137254902,
+        "schedule_luck": 0.1406251527157184,
+        "team_id": "t.14",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.5,
+        "category_profile": {
+          "ast": 0.9411764705882353,
+          "blk": 0.7647058823529411,
+          "fg_pct": 1.0,
+          "ft_pct": 0.2647058823529412,
+          "pts": 1.0,
+          "reb": 0.8823529411764706,
+          "stl": 0.8235294117647058,
+          "to": 0.20588235294117646,
+          "tpm": 0.6764705882352942
+        },
+        "caw": 0.639493089471813,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.7731790487850206,
+        "emw_proj": null,
+        "luck_band": "VERY_UNLUCKY",
+        "movement": "significant",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.6476424326531687,
+        "previous_rank": 5,
+        "rank": 2,
+        "rank_change": 3,
+        "roster_prior": 0.5426470588235294,
+        "schedule_luck": -0.27317904878502064,
+        "team_id": "t.01",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.75,
+        "category_profile": {
+          "ast": 0.29411764705882354,
+          "blk": 0.47058823529411764,
+          "fg_pct": 0.0,
+          "ft_pct": 0.8235294117647058,
+          "pts": 0.17647058823529413,
+          "reb": 0.17647058823529413,
+          "stl": 0.8823529411764706,
+          "to": 0.9411764705882353,
+          "tpm": 0.5588235294117647
+        },
+        "caw": 0.556258332068491,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.5721679808838122,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.6265022946075175,
+        "previous_rank": 1,
+        "rank": 3,
+        "rank_change": -2,
+        "roster_prior": 0.7063725490196078,
+        "schedule_luck": 0.17783201911618784,
+        "team_id": "t.03",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 1.0,
+        "category_profile": {
+          "ast": 0.5882352941176471,
+          "blk": 0.3235294117647059,
+          "fg_pct": 0.11764705882352941,
+          "ft_pct": 0.7058823529411765,
+          "pts": 0.7647058823529411,
+          "reb": 0.35294117647058826,
+          "stl": 0.3235294117647059,
+          "to": 0.0,
+          "tpm": 1.0
+        },
+        "caw": 0.566583044655596,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.7022795315169805,
+        "emw_proj": null,
+        "luck_band": "VERY_LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.570465813074401,
+        "previous_rank": 4,
+        "rank": 4,
+        "rank_change": 0,
+        "roster_prior": 0.45803921568627454,
+        "schedule_luck": 0.2977204684830195,
+        "team_id": "t.08",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.75,
+        "category_profile": {
+          "ast": 0.6470588235294118,
+          "blk": 0.7647058823529411,
+          "fg_pct": 0.8823529411764706,
+          "ft_pct": 0.38235294117647056,
+          "pts": 0.6470588235294118,
+          "reb": 0.9411764705882353,
+          "stl": 0.11764705882352941,
+          "to": 0.29411764705882354,
+          "tpm": 0.0
+        },
+        "caw": 0.4938901821080956,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.5164309082340962,
+        "emw_proj": null,
+        "luck_band": "VERY_LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.5695448107405019,
+        "previous_rank": 7,
+        "rank": 5,
+        "rank_change": 2,
+        "roster_prior": 0.6508823529411765,
+        "schedule_luck": 0.2335690917659038,
+        "team_id": "t.09",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.5,
+        "category_profile": {
+          "ast": 0.7941176470588235,
+          "blk": 0.7647058823529411,
+          "fg_pct": 0.35294117647058826,
+          "ft_pct": 0.47058823529411764,
+          "pts": 0.9411764705882353,
+          "reb": 0.47058823529411764,
+          "stl": 0.20588235294117646,
+          "to": 0.20588235294117646,
+          "tpm": 0.9411764705882353
+        },
+        "caw": 0.5416055899097937,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.6239168080736932,
+        "emw_proj": null,
+        "luck_band": "UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.5580868567790784,
+        "previous_rank": 8,
+        "rank": 6,
+        "rank_change": 2,
+        "roster_prior": 0.5087254901960784,
+        "schedule_luck": -0.12391680807369321,
+        "team_id": "t.07",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.75,
+        "category_profile": {
+          "ast": 0.8823529411764706,
+          "blk": 1.0,
+          "fg_pct": 0.8235294117647058,
+          "ft_pct": 0.5294117647058824,
+          "pts": 0.35294117647058826,
+          "reb": 0.8235294117647058,
+          "stl": 0.6176470588235294,
+          "to": 0.5882352941176471,
+          "tpm": 0.20588235294117646
+        },
+        "caw": 0.6074265748230683,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.7821903768303237,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.5431476229973893,
+        "previous_rank": 9,
+        "rank": 7,
+        "rank_change": 2,
+        "roster_prior": 0.30598039215686273,
+        "schedule_luck": -0.032190376830323664,
+        "team_id": "t.10",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.5,
+        "category_profile": {
+          "ast": 0.0,
+          "blk": 0.23529411764705882,
+          "fg_pct": 0.7647058823529411,
+          "ft_pct": 0.0,
+          "pts": 0.29411764705882354,
+          "reb": 0.0,
+          "stl": 0.6176470588235294,
+          "to": 0.8235294117647058,
+          "tpm": 0.20588235294117646
+        },
+        "caw": 0.48824337244418736,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.44908335248134046,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "significant",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.535039297847453,
+        "previous_rank": 3,
+        "rank": 8,
+        "rank_change": -5,
+        "roster_prior": 0.6313725490196078,
+        "schedule_luck": 0.05091664751865954,
+        "team_id": "t.02",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.5,
+        "category_profile": {
+          "ast": 0.23529411764705882,
+          "blk": 0.17647058823529413,
+          "fg_pct": 0.17647058823529413,
+          "ft_pct": 0.38235294117647056,
+          "pts": 0.5882352941176471,
+          "reb": 0.23529411764705882,
+          "stl": 0.20588235294117646,
+          "to": 0.5294117647058824,
+          "tpm": 0.35294117647058826
+        },
+        "caw": 0.5018076216879699,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.5417738199004272,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "significant",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.5277682708888451,
+        "previous_rank": 6,
+        "rank": 9,
+        "rank_change": -3,
+        "roster_prior": 0.5277450980392158,
+        "schedule_luck": -0.04177381990042717,
+        "team_id": "t.18",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.25,
+        "category_profile": {
+          "ast": 0.7058823529411765,
+          "blk": 0.9117647058823529,
+          "fg_pct": 0.47058823529411764,
+          "ft_pct": 0.08823529411764706,
+          "pts": 0.4117647058823529,
+          "reb": 0.7647058823529411,
+          "stl": 0.9411764705882353,
+          "to": 0.11764705882352941,
+          "tpm": 0.4411764705882353
+        },
+        "caw": 0.43418785680157035,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.36272274604889587,
+        "emw_proj": null,
+        "luck_band": "UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.5213530787162906,
+        "previous_rank": 11,
+        "rank": 10,
+        "rank_change": 1,
+        "roster_prior": 0.6995098039215686,
+        "schedule_luck": -0.11272274604889587,
+        "team_id": "t.11",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.125,
+        "category_profile": {
+          "ast": 0.35294117647058826,
+          "blk": 0.47058823529411764,
+          "fg_pct": 0.6470588235294118,
+          "ft_pct": 0.7647058823529411,
+          "pts": 0.5294117647058824,
+          "reb": 0.5294117647058824,
+          "stl": 0.6176470588235294,
+          "to": 0.8823529411764706,
+          "tpm": 0.058823529411764705
+        },
+        "caw": 0.497564336162067,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.5096180291004407,
+        "emw_proj": null,
+        "luck_band": "VERY_UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.4831272948478712,
+        "previous_rank": 12,
+        "rank": 11,
+        "rank_change": 1,
+        "roster_prior": 0.4534313725490196,
+        "schedule_luck": -0.38461802910044074,
+        "team_id": "t.13",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.25,
+        "category_profile": {
+          "ast": 0.058823529411764705,
+          "blk": 0.5882352941176471,
+          "fg_pct": 0.9411764705882353,
+          "ft_pct": 0.5882352941176471,
+          "pts": 0.11764705882352941,
+          "reb": 0.058823529411764705,
+          "stl": 0.029411764705882353,
+          "to": 1.0,
+          "tpm": 0.5588235294117647
+        },
+        "caw": 0.4238761887410526,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.300042644108626,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.47311040471964977,
+        "previous_rank": 10,
+        "rank": 12,
+        "rank_change": -2,
+        "roster_prior": 0.6460784313725491,
+        "schedule_luck": -0.05004264410862602,
+        "team_id": "t.17",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.625,
+        "category_profile": {
+          "ast": 0.7941176470588235,
+          "blk": 0.47058823529411764,
+          "fg_pct": 0.23529411764705882,
+          "ft_pct": 0.2647058823529412,
+          "pts": 0.8235294117647058,
+          "reb": 1.0,
+          "stl": 0.4411764705882353,
+          "to": 0.35294117647058826,
+          "tpm": 0.4411764705882353
+        },
+        "caw": 0.43635034844099696,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.37992348643204976,
+        "emw_proj": null,
+        "luck_band": "VERY_LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.40237610414447333,
+        "previous_rank": 15,
+        "rank": 13,
+        "rank_change": 2,
+        "roster_prior": 0.40598039215686277,
+        "schedule_luck": 0.24507651356795024,
+        "team_id": "t.12",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.5,
+        "category_profile": {
+          "ast": 0.11764705882352941,
+          "blk": 0.6470588235294118,
+          "fg_pct": 0.058823529411764705,
+          "ft_pct": 0.08823529411764706,
+          "pts": 0.23529411764705882,
+          "reb": 0.4117647058823529,
+          "stl": 0.4411764705882353,
+          "to": 0.4411764705882353,
+          "tpm": 0.8823529411764706
+        },
+        "caw": 0.44634705514872897,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.3913811061909568,
+        "emw_proj": null,
+        "luck_band": "LUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.3970344941695802,
+        "previous_rank": 14,
+        "rank": 14,
+        "rank_change": 0,
+        "roster_prior": 0.378921568627451,
+        "schedule_luck": 0.10861889380904322,
+        "team_id": "t.15",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.25,
+        "category_profile": {
+          "ast": 0.4117647058823529,
+          "blk": 0.3235294117647059,
+          "fg_pct": 0.4117647058823529,
+          "ft_pct": 0.9411764705882353,
+          "pts": 0.058823529411764705,
+          "reb": 0.29411764705882354,
+          "stl": 0.029411764705882353,
+          "to": 0.7058823529411765,
+          "tpm": 0.11764705882352941
+        },
+        "caw": 0.4109665755594775,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.23655043723489283,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.3921977632277128,
+        "previous_rank": 13,
+        "rank": 15,
+        "rank_change": -2,
+        "roster_prior": 0.5183333333333333,
+        "schedule_luck": 0.01344956276510717,
+        "team_id": "t.04",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.5,
+        "category_profile": {
+          "ast": 0.5294117647058824,
+          "blk": 0.11764705882352941,
+          "fg_pct": 0.5882352941176471,
+          "ft_pct": 0.6470588235294118,
+          "pts": 0.8823529411764706,
+          "reb": 0.6470588235294118,
+          "stl": 0.7647058823529411,
+          "to": 0.058823529411764705,
+          "tpm": 0.6764705882352942
+        },
+        "caw": 0.4880555067697456,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.475706371009748,
+        "emw_proj": null,
+        "luck_band": "NEUTRAL",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.38610876184664544,
+        "previous_rank": 17,
+        "rank": 16,
+        "rank_change": 1,
+        "roster_prior": 0.26088235294117645,
+        "schedule_luck": 0.024293628990252003,
+        "team_id": "t.06",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.25,
+        "category_profile": {
+          "ast": 0.47058823529411764,
+          "blk": 0.9117647058823529,
+          "fg_pct": 0.29411764705882354,
+          "ft_pct": 1.0,
+          "pts": 0.47058823529411764,
+          "reb": 0.5882352941176471,
+          "stl": 0.3235294117647059,
+          "to": 0.6470588235294118,
+          "tpm": 0.7941176470588235
+        },
+        "caw": 0.45696900458550205,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.3688840982874028,
+        "emw_proj": null,
+        "luck_band": "UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.36181125591124497,
+        "previous_rank": 18,
+        "rank": 17,
+        "rank_change": 1,
+        "roster_prior": 0.3112745098039216,
+        "schedule_luck": -0.11888409828740282,
+        "team_id": "t.16",
+        "unprojected_count": 0
+      },
+      {
+        "actual_win_pct": 0.0,
+        "category_profile": {
+          "ast": 0.17647058823529413,
+          "blk": 0.0,
+          "fg_pct": 0.5294117647058824,
+          "ft_pct": 0.17647058823529413,
+          "pts": 0.0,
+          "reb": 0.11764705882352941,
+          "stl": 0.6176470588235294,
+          "to": 0.4411764705882353,
+          "tpm": 0.29411764705882354
+        },
+        "caw": 0.3495518474624213,
+        "caw_proj": null,
+        "draft_score": null,
+        "emw": 0.1547744075970113,
+        "emw_proj": null,
+        "luck_band": "UNLUCKY",
+        "movement": "within_noise",
+        "performance_weight": 0.5714285714285714,
+        "power_score": 0.3344148133226347,
+        "previous_rank": 16,
+        "rank": 18,
+        "rank_change": -2,
+        "roster_prior": 0.4830392156862745,
+        "schedule_luck": -0.1547744075970113,
+        "team_id": "t.05",
+        "unprojected_count": 0
+      }
+    ],
+    "week": 4
+  },
+  "season": "2026-27",
+  "week": 4
+}

@@ -39,6 +39,7 @@ from .models import (
     Article,
     CategoryLine,
     DraftResults,
+    EventType,
     LifecycleState,
     LifecycleVerdict,
     ProjectionSnapshot,
@@ -181,8 +182,21 @@ def _capture_build(
     if capture.week != week:
         raise ProviderError(f"capture returned week {capture.week} for week {week}")
     return build_capture_snapshot(
-        capture, roster_capture=raw["rosters"], existing=existing, **kwargs
+        capture,
+        roster_capture=raw["rosters"],
+        existing=existing,
+        transactions=raw.get("transactions"),
+        **kwargs,
     )
+
+
+def _archive_capture(store: ArchiveStore, paths: EntryPaths, raw: Any) -> None:
+    store.write_raw_text(paths.raw_matchups, raw["text"])
+    # The daily roster files the transactions came from, verbatim, so replay
+    # never reads `data/rosters/` (spec 007 FR-011).
+    for name, text in sorted(raw.get("roster_days", {}).items()):
+        paths.raw_rosters_dir.mkdir(exist_ok=True)
+        store.write_raw_text(paths.raw_rosters_dir / name, text)
 
 
 def capture_source(provider: CapturedProvider) -> LeagueSource:
@@ -191,9 +205,7 @@ def capture_source(provider: CapturedProvider) -> LeagueSource:
         name="capture",
         provider=provider,
         build=_capture_build,
-        archive_raw=lambda store, paths, raw: store.write_raw_text(
-            paths.raw_matchups, raw["text"]
-        ),
+        archive_raw=_archive_capture,
         quarantine=lambda store, season, week, at, raw: store.quarantine_text(
             season, week, at, raw["text"]
         ),
@@ -413,7 +425,16 @@ def build_week_page(
         ranking = draft_scoring.build_draft_ranking(draft_entries, week=week)
     else:
         ranking = build_ranking(results, previous_ranks=previous_ranks, roster_prior=prior)
-    events = derive_events(current, results[:-1])
+    events = derive_events(current, results[:-1], projections)
+    if current.transactions:
+        # Spec 007 FR-016 / FR-008a: what survived the significance rule.
+        kept = sum(1 for e in events if e.type is not EventType.STANDOUT_PERFORMANCE)
+        if projections is None or not projections.projections:
+            log.info("week %s: no projections; only trades judged significant", week)
+        log.info(
+            "week %s transactions: detected %s, significant %s",
+            week, len(current.transactions), kept,
+        )
 
     report_internal = internal_report.build(
         season=season,

@@ -11,6 +11,7 @@ from pathlib import Path
 import pytest
 
 from ccsv_rumble.archive.store import ArchiveStore
+from ccsv_rumble.article.generate import parse_content
 from ccsv_rumble.article.validate import validate_article
 from ccsv_rumble.models import ArticleContent, Movement, TeamNote
 from ccsv_rumble.pipeline import execute
@@ -185,3 +186,53 @@ def test_a_rejected_article_is_archived_with_its_reasons(
     assert any(
         f.check == "event_traceability" for f in archived.validation.failures
     )
+
+
+def _payload(notes: list[dict]) -> dict:
+    return {"headline": "h", "intro": "i", "outro": "o", "team_notes": notes}
+
+
+def test_an_empty_stray_note_is_dropped_and_ids_are_trimmed() -> None:
+    content = parse_content(
+        _payload(
+            [
+                {"team_id": "t.01 ", "prose": "Fine week.", "attributed_event_ids": []},
+                {"team_id": "t.05", "prose": "Fine week.", "attributed_event_ids": []},
+                {"team_id": "t.05 ", "prose": "", "attributed_event_ids": []},
+            ]
+        )
+    )
+    assert [note.team_id for note in content.team_notes] == ["t.01", "t.05"]
+
+
+def test_a_real_team_left_blank_still_fails_coverage(report) -> None:
+    notes = [
+        {"team_id": team.team_id, "prose": "Fine week.", "attributed_event_ids": []}
+        for team in report.teams
+    ]
+    notes[0]["prose"] = " "
+    outcome = validate_article(parse_content(_payload(notes)), report)
+    assert any(f.message.startswith("teams with no note") for f in outcome.failures)
+
+
+def test_a_heading_written_into_a_note_is_removed() -> None:
+    content = parse_content(
+        _payload(
+            [
+                {
+                    "team_id": "t.03",
+                    "prose": "1. Triton Aggies (Jung) — up 4 to the top of the mountain.",
+                    "attributed_event_ids": [],
+                },
+                {
+                    "team_id": "t.07",
+                    "prose": "The 1-1 record (ouch) — still fine.",
+                    "attributed_event_ids": [],
+                },
+            ]
+        )
+    )
+    assert [note.prose for note in content.team_notes] == [
+        "Up 4 to the top of the mountain.",
+        "The 1-1 record (ouch) — still fine.",
+    ]
