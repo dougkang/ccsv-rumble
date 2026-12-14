@@ -296,8 +296,8 @@ def load_week(
         raise ProviderError(
             f"week {week} is {start}..{end} in the capture but "
             f"{expected[0]}..{expected[1]} in the league calendar "
-            "(schedule.week_range). If the league changed its week shape -- the "
-            "All-Star break does -- the calendar needs updating."
+            "(schedule.week_range). If Yahoo stretched this week over more than "
+            "one Monday-Sunday span, add it to config.LONG_WEEKS."
         )
     local = captured_at.astimezone(ZoneInfo(tz))
     if local.date() <= end and allow_in_progress:

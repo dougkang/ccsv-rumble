@@ -251,3 +251,12 @@ def test_bad_dates_fail_before_chrome_is_touched(tool, monkeypatch) -> None:
 
     monkeypatch.setattr(tool, "preflight", no_chrome)
     assert tool.main(["matchups", "--week-start", "2026-10-26"]) == 2
+
+
+def test_the_long_week_gets_its_final_capture(tool, tmp_path: Path) -> None:
+    """Week 7 ran Nov 30 - Dec 13: its second Monday is still week 7, and the
+    Monday after it captures week 7's final with week 8 in progress."""
+    snaps = tmp_path / "matchups"
+    assert tool.weeks_to_capture("matchups", None, snaps, date(2026, 12, 7)) == [7]
+    assert tool.weeks_to_capture("dailies", None, snaps, date(2026, 12, 14)) == [7, 8]
+    assert tool.projection_week("all", None, date(2026, 12, 14)) == 9
