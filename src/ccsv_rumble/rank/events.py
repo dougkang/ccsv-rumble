@@ -8,6 +8,7 @@ A changing id would break both the golden-file render test and the article's
 from __future__ import annotations
 
 import hashlib
+import unicodedata
 from collections.abc import Sequence
 from datetime import date
 
@@ -94,6 +95,13 @@ def standout_performances(
     return events
 
 
+def _name_key(name: str) -> str:
+    """Accents, case and punctuation dropped: xlift writes NBA names
+    ("Nikola Jokić", "Terrence Shannon Jr"), Yahoo its own."""
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    return " ".join("".join(c for c in plain.lower() if c.isalnum() or c == " ").split())
+
+
 def slumps(current: Snapshot) -> list[NotableEvent]:
     """Stars playing well below their usual level, from the week's xlift form.
 
@@ -103,12 +111,25 @@ def slumps(current: Snapshot) -> list[NotableEvent]:
     `SLUMP_RATIO` of it. Games he missed are not in either window, so an
     injury is never read as a slump; IL and out moves cover those.
 
+    xlift files each player under its CURRENT roster, which drifts from the
+    week's once later moves are loaded, so a player counts only when the
+    week's archived roster has him on that team. Without an archived roster
+    for a team, its form is taken as given.
+
     The summary carries no xlift value: those are model outputs, and the
     column may cite only facts (FR-013).
     """
     names = {team.team_id: team.name for team in current.teams}
+    rostered = {
+        team_id: {_name_key(slot.name) for slot in slots}
+        for team_id, slots in current.rosters.items()
+        if slots
+    }
     by_team: dict[TeamId, list[PlayerForm]] = {}
     for form in current.player_form:
+        on_team = rostered.get(form.team_id)
+        if on_team is not None and _name_key(form.player_name) not in on_team:
+            continue
         by_team.setdefault(form.team_id, []).append(form)
 
     events: list[NotableEvent] = []

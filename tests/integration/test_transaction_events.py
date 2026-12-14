@@ -182,10 +182,13 @@ def test_form_file_is_archived_and_becomes_slump_events(tmp_path: Path, offline)
         "week": 1,
         "as_of": AFTER,
         "players": [
-            {"team_id": "t.01", "name": "Cold Star", "status": "healthy",
+            {"team_id": "t.01", "name": "Player t.01-00", "status": "healthy",
              "recent_value": 2.0, "recent_games": 5, "usual_value": 10.0, "usual_games": 82},
-            {"team_id": "t.02", "name": "Warm Star", "status": "healthy",
+            {"team_id": "t.02", "name": "Player t.02-00", "status": "healthy",
              "recent_value": 9.0, "recent_games": 5, "usual_value": 10.0, "usual_games": 82},
+            # xlift still files him under t.03, but the week's roster does not.
+            {"team_id": "t.03", "name": "Since Traded", "status": "healthy",
+             "recent_value": 1.0, "recent_games": 5, "usual_value": 10.0, "usual_games": 82},
         ],
     }
     (form_dir / f"{AFTER}.json").write_text(json.dumps(payload), encoding="utf-8")
@@ -197,4 +200,4 @@ def test_form_file_is_archived_and_becomes_slump_events(tmp_path: Path, offline)
     ).read_text(encoding="utf-8")
     internal = json.loads((entry / "internal.json").read_text())
     slumped = [e["player_name"] for e in internal["events"] if e["type"] == "slump"]
-    assert slumped == ["Cold Star"]
+    assert slumped == ["Player t.01-00"]

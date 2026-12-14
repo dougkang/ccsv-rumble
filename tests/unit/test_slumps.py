@@ -94,3 +94,34 @@ def test_player_form_round_trips_through_the_archive() -> None:
     week = _week(_form("t.01", "Star", 1.5, 10.0))
     again = serde.snapshot_from_dict(json.loads(serde.dumps(week)))
     assert again.player_form == week.player_form
+
+
+def test_only_players_on_the_weeks_roster_count() -> None:
+    """xlift files players under its current roster; a later move must not
+    pin a slump on the team he has since left."""
+    from tests.conftest import make_roster
+
+    week = dataclasses.replace(
+        make_snapshot(3),
+        rosters={"t.01": tuple(make_roster("t.01", 3))},
+        player_form=(
+            _form("t.01", "Player t.01-00", 1.0, 10.0),
+            _form("t.01", "Since Traded", 1.0, 12.0),
+        ),
+    )
+    assert _names(week) == ["Player t.01-00"]
+
+
+def test_names_match_across_accents_and_punctuation() -> None:
+    from ccsv_rumble.models import PlayerSlot
+
+    week = dataclasses.replace(
+        make_snapshot(3),
+        rosters={"t.01": (PlayerSlot(player_id="y1", name="Nikola Jokic", team_id="t.01"),
+                          PlayerSlot(player_id="y2", name="Terrence Shannon Jr.", team_id="t.01"))},
+        player_form=(
+            _form("t.01", "Nikola Jokić", 1.0, 10.0),
+            _form("t.01", "Terrence Shannon Jr", 1.0, 9.0),
+        ),
+    )
+    assert _names(week) == ["Nikola Jokić", "Terrence Shannon Jr"]
