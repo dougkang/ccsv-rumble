@@ -43,6 +43,8 @@ class EventType(StrEnum):
     MOVE = "move"
     IL = "il"
     OUT = "out"
+    #: A star playing well below his usual level lately (xlift form).
+    SLUMP = "slump"
 
 
 class LifecycleState(StrEnum):
@@ -163,6 +165,24 @@ class PlayerWeek:
 
 
 @dataclass(frozen=True)
+class PlayerForm:
+    """One rostered player's recent and usual value, from xlift's leaderboard.
+
+    Values are xlift's expected weekly category wins added, over his last
+    `recent_games` and `usual_games` games played. They feed the slump rule
+    only and never reach the page or the article as numbers.
+    """
+
+    team_id: TeamId
+    player_name: str
+    status: str
+    recent_value: float
+    recent_games: int
+    usual_value: float
+    usual_games: int
+
+
+@dataclass(frozen=True)
 class Snapshot:
     """Everything one run acquired for one week.
 
@@ -182,6 +202,8 @@ class Snapshot:
     rosters: dict[TeamId, tuple[PlayerSlot, ...]] = field(default_factory=dict)
     transactions: tuple[Transaction, ...] = ()
     player_weeks: tuple[PlayerWeek, ...] = ()
+    #: xlift form for the week's rostered players, when it was captured.
+    player_form: tuple[PlayerForm, ...] = ()
     stat_category_map: dict[str, str] = field(default_factory=dict)
     supersedes: str | None = None
     raw_source: str = ""

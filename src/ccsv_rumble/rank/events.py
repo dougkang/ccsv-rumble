@@ -8,6 +8,7 @@ A changing id would break both the golden-file render test and the article's
 from __future__ import annotations
 
 import hashlib
+import unicodedata
 from collections.abc import Sequence
 from datetime import date
 
@@ -16,6 +17,7 @@ from ..models import (
     CategoryLine,
     EventType,
     NotableEvent,
+    PlayerForm,
     ProjectionSnapshot,
     Snapshot,
     TeamId,
@@ -90,6 +92,70 @@ def standout_performances(
                 detail={"category": category, "value": value},
             )
         )
+    return events
+
+
+def _name_key(name: str) -> str:
+    """Accents, case and punctuation dropped: xlift writes NBA names
+    ("Nikola Jokić", "Terrence Shannon Jr"), Yahoo its own."""
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    return " ".join("".join(c for c in plain.lower() if c.isalnum() or c == " ").split())
+
+
+def slumps(current: Snapshot) -> list[NotableEvent]:
+    """Stars playing well below their usual level, from the week's xlift form.
+
+    A declared rule, like standouts: a player is a star when he ranks in his
+    fantasy team's top `SLUMP_STAR_RANK` by usual value, and slumping when his
+    value over at least `SLUMP_MIN_GAMES` recent games played is at most
+    `SLUMP_RATIO` of it. Games he missed are not in either window, so an
+    injury is never read as a slump; IL and out moves cover those.
+
+    xlift files each player under its CURRENT roster, which drifts from the
+    week's once later moves are loaded, so a player counts only when the
+    week's archived roster has him on that team. Without an archived roster
+    for a team, its form is taken as given.
+
+    The summary carries no xlift value: those are model outputs, and the
+    column may cite only facts (FR-013).
+    """
+    names = {team.team_id: team.name for team in current.teams}
+    rostered = {
+        team_id: {_name_key(slot.name) for slot in slots}
+        for team_id, slots in current.rosters.items()
+        if slots
+    }
+    by_team: dict[TeamId, list[PlayerForm]] = {}
+    for form in current.player_form:
+        on_team = rostered.get(form.team_id)
+        if on_team is not None and _name_key(form.player_name) not in on_team:
+            continue
+        by_team.setdefault(form.team_id, []).append(form)
+
+    events: list[NotableEvent] = []
+    for team_id in sorted(by_team):
+        ordered = sorted(by_team[team_id], key=lambda f: (-f.usual_value, f.player_name))
+        for form in ordered[: config.SLUMP_STAR_RANK]:
+            if form.usual_value <= 0 or form.recent_games < config.SLUMP_MIN_GAMES:
+                continue
+            if form.recent_value > form.usual_value * config.SLUMP_RATIO:
+                continue
+            team = names.get(team_id, team_id)
+            events.append(
+                NotableEvent(
+                    event_id=make_event_id(
+                        current.week, EventType.SLUMP, f"{team_id}|{form.player_name}"
+                    ),
+                    type=EventType.SLUMP,
+                    team_ids=(team_id,),
+                    player_name=form.player_name,
+                    summary=(
+                        f"{form.player_name} ({team}) has played well below his usual "
+                        f"level over his last {form.recent_games} games"
+                    ),
+                    occurred_on=current.week_end,
+                )
+            )
     return events
 
 
@@ -200,8 +266,10 @@ def derive_events(
     player on IL for a month is one IL move, in the week it happened.
     """
     values = player_values(projections) if projections is not None else {}
-    events = transaction_events(current, values) + standout_performances(
-        current, prior_weeks
+    events = (
+        transaction_events(current, values)
+        + standout_performances(current, prior_weeks)
+        + slumps(current)
     )
     events.sort(key=lambda e: (e.type.value, e.event_id))
     return tuple(events)

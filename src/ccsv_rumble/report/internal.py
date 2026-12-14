@@ -22,6 +22,9 @@ def declared_constants() -> dict[str, float]:
         "significant_rank_change": float(config.SIGNIFICANT_RANK_CHANGE),
         "standout_baseline_multiple": config.STANDOUT_BASELINE_MULTIPLE,
         "standout_min_games": float(config.STANDOUT_MIN_GAMES),
+        "slump_star_rank": float(config.SLUMP_STAR_RANK),
+        "slump_ratio": config.SLUMP_RATIO,
+        "slump_min_games": float(config.SLUMP_MIN_GAMES),
         "matchup_win_threshold": config.MATCHUP_WIN_THRESHOLD,
     }
 

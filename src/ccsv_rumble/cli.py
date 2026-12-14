@@ -90,6 +90,13 @@ def _rosters_dir(args: argparse.Namespace) -> Path:
     return Path(explicit) if explicit else Path(args.rosters).parent / "rosters"
 
 
+def _form_dir(args: argparse.Namespace) -> Path:
+    """`--form-dir`, else the `form/` directory beside `--rosters`, for the
+    same reason as `_rosters_dir`."""
+    explicit = getattr(args, "form_dir", None)
+    return Path(explicit) if explicit else Path(args.rosters).parent / "form"
+
+
 def _league_source(args: argparse.Namespace) -> LeagueSource:
     """The one league data source for this run (FR-002, FR-003).
 
@@ -105,6 +112,7 @@ def _league_source(args: argparse.Namespace) -> LeagueSource:
         season_start=DEFAULT_SEASON_START,
         allow_in_progress=getattr(args, "force", False),
         rosters_dir=_rosters_dir(args),
+        form_dir=_form_dir(args),
     )
     log.info(
         "league source: capture (%s), weeks %s",
@@ -598,6 +606,8 @@ def build_parser() -> argparse.ArgumentParser:
         p.add_argument("--matchups", default="data/matchups")
         # Daily roster files, diffed into transaction events (spec 007).
         p.add_argument("--rosters-dir", default=None)
+        # xlift form files from tools/capture_form.py, read for slump events.
+        p.add_argument("--form-dir", default=None)
         p.add_argument(
             "--force",
             action="store_true",

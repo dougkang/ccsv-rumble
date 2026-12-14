@@ -45,6 +45,9 @@ def compare(existing: Snapshot, fetched: Snapshot) -> WeekDiff:
     if to_jsonable(existing.transactions) != to_jsonable(fetched.transactions):
         reasons.append("transactions changed")
 
+    if to_jsonable(existing.player_form) != to_jsonable(fetched.player_form):
+        reasons.append("player form changed")
+
     if to_jsonable(existing.player_weeks) != to_jsonable(fetched.player_weeks):
         reasons.append("player box scores changed")
 
