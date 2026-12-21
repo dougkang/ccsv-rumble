@@ -565,3 +565,4 @@ class PublishedPage:
     has_article: bool
     path: str
     html: str
+    image: bytes | None = field(default=None, repr=False)

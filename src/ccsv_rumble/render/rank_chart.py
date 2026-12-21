@@ -8,9 +8,8 @@ collide -- and the names stay in ink, so identity never rests on colour alone. H
 adds tap-to-select and a readout, so the chart is complete without it.
 
 Geometry is computed here and rounded here, at the display boundary, so the
-template only places strings. The SVG's minimum width in rank-chart.css equals
-WIDTH, so it never draws below 1:1 and its text never drops under the
-stylesheet's font-size floor; a phone scrolls the chart inside its container.
+template only places strings. Horizontal positions are percentages so the plot
+can stretch independently of its labels.
 """
 
 from __future__ import annotations
@@ -19,12 +18,8 @@ from dataclasses import dataclass
 
 from ..models import PublishableReport
 
-#: viewBox units; rank-chart.css pins the SVG's min-width to the same 36rem.
-WIDTH = 576
-_LEFT, _RIGHT = 28, 372
-_TOP = 12
-_ROW = 20
-_LABEL_GAP = 10
+_ROW = 32
+_TOP = _ROW // 2
 _AXIS_GAP = 26
 
 #: Below this many weeks there is no progression to draw.
@@ -56,13 +51,13 @@ class Line:
     highlighted: bool
     path: str
     points: tuple[Point, ...]
-    label: Label
+    label_top: int
     description: str
 
 
 @dataclass(frozen=True)
 class RankChart:
-    width: int
+    row_height: int
     height: int
     top: str
     bottom: str
@@ -96,7 +91,7 @@ def build(report: PublishableReport) -> RankChart | None:
     bottom = _TOP + _ROW * (floor - 1)
 
     def x(i: int) -> str:
-        return _fmt(_LEFT + (_RIGHT - _LEFT) * i / steps)
+        return _fmt(100 * i / steps)
 
     def y(rank: int) -> str:
         return _fmt(_TOP + _ROW * (rank - 1))
@@ -134,9 +129,7 @@ def build(report: PublishableReport) -> RankChart | None:
             highlighted=team.rank <= HIGHLIGHTED,
             path="".join(path),
             points=tuple(points),
-            label=Label(
-                x=_fmt(_RIGHT + _LABEL_GAP), y=_fmt(float(y(team.rank)) + 4), text=team.team_name
-            ),
+            label_top=_ROW * (team.rank - 1),
             description=f"{team.rank}. {team.team_name}: " + ", ".join(said),
         )
         lines.append(line)
@@ -144,17 +137,20 @@ def build(report: PublishableReport) -> RankChart | None:
 
     drawing = sorted(lines, key=lambda line: (line.highlighted, -line.rank))
     axis = bottom + _AXIS_GAP
+    # Leave room for double-digit week numbers on the narrowest phones.
+    intervals = min(steps, 3)
+    tick_indices = [round(steps * j / intervals) for j in range(intervals + 1)]
     return RankChart(
-        width=WIDTH,
+        row_height=_ROW,
         height=int(axis + 8),
         top=_fmt(_TOP - 6),
         bottom=_fmt(bottom + 6),
         rank_ticks=tuple(
-            Label(x=_fmt(_LEFT - 12), y=_fmt(float(y(r)) + 4), text=str(r))
+            Label(x="-8", y=_fmt(float(y(r)) + 4), text=str(r))
             for r in range(1, floor + 1)
         ),
         week_ticks=tuple(
-            Label(x=x(i), y=_fmt(axis), text=week_label(w.week)) for i, w in enumerate(history)
+            Label(x=x(i), y=_fmt(axis), text=week_label(history[i].week)) for i in tick_indices
         ),
         week_rules=tuple(x(i) for i in range(len(history))),
         lines=tuple(drawing),

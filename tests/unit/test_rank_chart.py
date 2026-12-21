@@ -163,10 +163,43 @@ def test_chart_stylesheet_keeps_the_page_rules() -> None:
         assert float(size.strip()[:-3]) >= 0.72
     for banned in ("border-radius", "box-shadow", "gradient", "italic", "url("):
         assert banned not in css.lower()
-    # The SVG must never draw narrower than its viewBox, or it scales down and
-    # its text drops under the font-size floor.
-    minimum = float(re.search(r"min-width:\s*(\d*\.?\d+)rem", css).group(1)) * 16
-    assert minimum >= rank_chart.WIDTH
+    assert "min-width:" not in css
+    assert "vector-effect: non-scaling-stroke" in css
+
+
+def test_team_names_are_html_beside_the_plot_at_the_current_rank() -> None:
+    # WebKit lost the labels when they were embedded in SVG foreignObject.
+    report = _report(HISTORY)
+    chart = rank_chart.build(report)
+    assert chart is not None
+    html = render_page(report=report, entry_id="e", generated_at="d").html
+    labels = re.findall(
+        r'</svg>\s*<span class="name" style="top: (\d+)px; height: (\d+)px">([^<]+)</span>',
+        html,
+    )
+    assert sorted(labels) == sorted(
+        (str((team.rank - 1) * chart.row_height), str(chart.row_height), team.team_name)
+        for team in report.teams
+    )
+
+
+def test_long_history_fits_the_plot_and_keeps_every_week_in_the_tables() -> None:
+    history = tuple(WeekRanks(week=i, ranks=HISTORY[0].ranks) for i in range(23))
+    report = _report(history)
+    chart = rank_chart.build(report)
+    assert chart is not None
+    assert chart.week_rules[0] == "0" and chart.week_rules[-1] == "100"
+    assert len(chart.week_ticks) == 4
+    assert chart.week_ticks[0].text == "Wk 0"
+    assert chart.week_ticks[-1].text == "Wk 22"
+    html = render_page(report=report, entry_id="e", generated_at="d").html
+    details = html.split('<details class="rank-table">')[1].split("</details>")[0]
+    tables = re.findall(r"<table>(.*?)</table>", details, re.S)
+    assert [table.count('scope="col"') for table in tables] == [9, 9, 8]
+    assert re.findall(r'<th scope="col">(Wk [0-9]+)</th>', details) == list(chart.week_headings)
+    for row in re.findall(r"<tbody>(.*?)</tbody>", details, re.S):
+        for cells in re.findall(r"<tr>(.*?)</tr>", row, re.S):
+            assert cells.count("<td>") in (7, 8)
 
 
 def test_chart_script_is_additive_and_self_contained() -> None:

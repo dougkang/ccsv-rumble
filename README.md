@@ -34,11 +34,41 @@ uv run ccsv-rumble dry-run --week 1        # fetch and render, publish nothing
 |---|---|
 | `run` | The weekly job: detect gaps and corrections, acquire, rank, write, render, push once |
 | `dry-run` | Everything except publishing. `--from-archive` skips network and model entirely |
+| `republish --week N` | Refresh one published page from its saved public report and article |
+| `republish --all` | Refresh all published weeks and the index in one push |
 | `replay --week N` | Rebuild a past week from the archive. No network, no model |
 | `verify --week N --against PATH` | Confirm a replay matches what is published, byte for byte |
 
 Useful flags: `--no-backfill` (current week only), `--recheck-weeks N` (correction
 window; `0` disables), `--entry ID` / `--latest` on replay.
+
+### Optional weekly artwork
+
+Place `image.png` beside the entry’s `publishable.json`, for example
+`archive/2026-27/week-08/entry-001/image.png`. Run `uv run ccsv-rumble republish --week 8`
+to add it to an existing page. The image appears above Rankings and scales to the
+column width. The page and its PNG ship together as `week-08.html` and `week-08.png`.
+Entries without an image keep their original layout.
+
+### Publish a design change
+
+Run one of these from the checkout containing the updated templates and local archive.
+
+```bash
+uv run ccsv-rumble republish --week 8
+uv run ccsv-rumble republish --all
+```
+
+Both commands publish directly to GitHub using the same repository and Git credentials as
+`run`. They read the existing `pages` branch and use the archive entry recorded on each
+page. They preserve the original date, rankings, history and article, including weeks
+that had no article. They skip data collection, scoring and article generation.
+
+Only weeks already on the branch are eligible. An unpublished correction stays unpublished.
+If a required report or article is missing or the saved rankings disagree with the
+published page, the entire update stops before pushing.
+Unchanged output creates no commit. Use `--archive`, `--season` or `--branch` to override
+the defaults.
 
 ## Configuration
 

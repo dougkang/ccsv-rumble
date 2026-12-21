@@ -20,7 +20,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -31,6 +31,10 @@ from .render.html import render_index, robots_txt
 _WEEK_PAGE = re.compile(r"week-\d{2}\.html")
 
 
+_AUTHOR_NAME = "github-actions[bot]"
+_AUTHOR_EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
+
+
 class PublishError(RuntimeError):
     pass
 
@@ -39,10 +43,21 @@ class PublishError(RuntimeError):
 class StagedSite:
     """The complete site content for this run, keyed by published path."""
 
-    files: dict[str, str] = field(default_factory=dict)
+    files: dict[str, str | bytes] = field(default_factory=dict)
 
     def add_page(self, page: PublishedPage) -> None:
         self.files[page.path] = page.html
+        if page.image is not None:
+            self.files[Path(page.path).with_suffix(".png").name] = page.image
+
+    def write_to(self, directory: Path) -> None:
+        for relative, content in sorted(self.files.items()):
+            target = directory / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if isinstance(content, bytes):
+                target.write_bytes(content)
+            else:
+                target.write_text(content, encoding="utf-8")
 
     def finalize(self, *, season: str, weeks: Sequence[int]) -> None:
         self.files["index.html"] = render_index(season=season, weeks=weeks)
@@ -59,10 +74,10 @@ def _git(args: Sequence[str], cwd: Path) -> str:
         text=True,
     )
     if result.returncode != 0:
-        raise PublishError(
-            f"git {' '.join(args)} failed ({result.returncode}): "
-            f"{result.stderr.strip() or result.stdout.strip()}"
-        )
+        # Clone arguments can include the GitHub token in the remote URL.
+        detail = result.stderr.strip() or result.stdout.strip()
+        detail = re.sub(r"https://[^/\s]+@", "https://", detail)
+        raise PublishError(f"git {args[0]} failed ({result.returncode}): {detail}")
     return result.stdout
 
 
@@ -101,8 +116,8 @@ def publish(
     branch: str,
     token: str | None,
     commit_message: str,
-    author_name: str = "github-actions[bot]",
-    author_email: str = "41898282+github-actions[bot]@users.noreply.github.com",
+    author_name: str = _AUTHOR_NAME,
+    author_email: str = _AUTHOR_EMAIL,
     workdir: Path | None = None,
 ) -> bool:
     """Push the staged site. Returns True if a commit was created.
@@ -132,27 +147,65 @@ def publish(
         for existing in checkout.iterdir():
             if existing.name == ".git":
                 continue
-            if _WEEK_PAGE.fullmatch(existing.name) and existing.name not in staged.files:
+            # Keep prior weeks' artwork with their HTML.
+            owner = existing.with_suffix(".html").name
+            if (existing.suffix in {".png", ".html"} and _WEEK_PAGE.fullmatch(owner)
+                    and owner not in staged.files):
                 continue
             if existing.is_dir():
                 shutil.rmtree(existing)
             else:
                 existing.unlink()
 
-        for relative, content in sorted(staged.files.items()):
-            target = checkout / relative
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(content, encoding="utf-8")
-
-        _git(["add", "-A"], cwd=checkout)
-        status = _git(["status", "--porcelain"], cwd=checkout).strip()
-        if not status:
-            return False
-
-        _git(["-c", f"user.name={author_name}", "-c", f"user.email={author_email}",
-              "commit", "-q", "-m", commit_message], cwd=checkout)
-        _git(["push", "origin", f"HEAD:{branch}"], cwd=checkout)
-        return True
+        staged.write_to(checkout)
+        return _commit_and_push(checkout, branch, commit_message, author_name, author_email)
     finally:
         if workdir is None:
             shutil.rmtree(temp_root, ignore_errors=True)
+
+
+def _commit_and_push(
+    checkout: Path, branch: str, commit_message: str, author_name: str, author_email: str
+) -> bool:
+    _git(["add", "-A"], cwd=checkout)
+    status = _git(["status", "--porcelain"], cwd=checkout).strip()
+    if not status:
+        return False
+    _git(["-c", f"user.name={author_name}", "-c", f"user.email={author_email}",
+          "commit", "-q", "-m", commit_message], cwd=checkout)
+    _git(["push", "origin", f"HEAD:{branch}"], cwd=checkout)
+    return True
+
+
+def republish(
+    render_week: Callable[[int, str], PublishedPage],
+    *,
+    week: int | None,
+    season: str,
+    repository: str,
+    branch: str,
+    token: str | None,
+) -> bool:
+    """Update only existing pages in the same checkout used to identify them."""
+    with tempfile.TemporaryDirectory(prefix="ccsv-republish-") as root:
+        checkout = Path(root) / "site"
+        url = _remote_url(repository, token)
+        _git(["clone", "--depth", "1", "--branch", branch, url, str(checkout)], cwd=Path(root))
+        weeks = sorted(
+            int(path.stem[5:]) for path in checkout.iterdir() if _WEEK_PAGE.fullmatch(path.name)
+        )
+        if not weeks or (week is not None and week not in weeks):
+            raise PublishError(f"no matching published weeks on {branch}")
+        selected = weeks if week is None else [week]
+        staged = StagedSite()
+        for number in selected:
+            path = checkout / f"week-{number:02d}.html"
+            page = render_week(number, path.read_text(encoding="utf-8"))
+            staged.add_page(page)
+        if week is None:
+            staged.files["index.html"] = render_index(season=season, weeks=weeks)
+        staged.write_to(checkout)
+        return _commit_and_push(
+            checkout, branch, f"Republish weeks {', '.join(map(str, selected))}",
+            _AUTHOR_NAME, _AUTHOR_EMAIL,
+        )

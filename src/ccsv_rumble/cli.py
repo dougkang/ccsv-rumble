@@ -17,22 +17,24 @@ from __future__ import annotations
 import argparse
 import logging
 import os
+import re
 import sys
 from datetime import date, datetime
+from html import unescape
 from pathlib import Path
 
 from . import config
 from .archive import serde
 from .archive.store import ArchiveStore
 from .article.generate import ArticleUnavailable  # noqa: F401 -- re-exported
+from .fetch.captured import CapturedProvider
 from .fetch.projection_provider import ProjectionError
 from .fetch.provider import ProviderError
 from .fetch.yahoo import YahooProvider
-from .models import ValidationError
+from .models import PublishedPage, ValidationError
 from .notify import GitHubIssueNotifier, Notification, NotifyError, NullNotifier
-from .fetch.captured import CapturedProvider
 from .pipeline import LeagueSource, capture_source, execute, yahoo_source
-from .publish import PublishError, StagedSite, publish, resolve_repository
+from .publish import PublishError, StagedSite, publish, republish, resolve_repository
 from .render.html import render_page
 from .render.validate import PageInvalid, validate_page
 from .schedule import build_plan
@@ -307,8 +309,7 @@ def cmd_run(args: argparse.Namespace, *, dry_run: bool = False) -> int:
     if dry_run:
         out = Path(args.out)
         out.mkdir(parents=True, exist_ok=True)
-        for name, content in sorted(staged.files.items()):
-            (out / name).write_text(content, encoding="utf-8")
+        staged.write_to(out)
         log.info("dry run complete; wrote %s files to %s", len(staged.files), out)
         _report_summary(result)
         return EXIT_OK
@@ -468,6 +469,7 @@ def _render_archived(
     )
     page = render_page(
         report=pr,
+        image=store.read_image(season, week, final.entry_id),
         entry_id=final.entry_id,
         generated_at=generated_at,
         article=content,
@@ -476,6 +478,75 @@ def _render_archived(
     validate_page(page)
     _ = Notification, build_week_page  # keep imports meaningful for callers
     return page
+
+
+def _restyle_published(
+    store: ArchiveStore, season: str, week: int, html: str
+) -> PublishedPage:
+    """Use the exact entry, algorithms and date readers saw, even after corrections."""
+    provenance = re.search(
+        r"<!-- provenance: entry=(entry-\d+) algorithm=([\w.-]+)"
+        r"(?: draft-algorithm=([\w.-]+))? -->", html
+    )
+    updated = re.search(r'<p class="meta">Updated (\d{4}-\d{2}-\d{2})</p>', html)
+    dateline = re.search(rf"{re.escape(season)} &middot; Week {week}\b", html)
+    if not provenance or not updated or not dateline:
+        raise PageInvalid(f"cannot verify published metadata for {season} week {week}")
+    entry, algorithm, draft_algorithm = provenance.groups()
+    raw = store.read_publishable_raw(season, week, entry)
+    if not raw:
+        raise PageInvalid(f"missing publishable.json for {season} week {week} {entry}")
+    report = serde.publishable_from_dict(raw)
+    if report.season != season or report.week != week or not report.teams:
+        raise PageInvalid(f"invalid report for {season} week {week} {entry}")
+
+    # A manually uploaded replay may have recalculated a different order
+    # while retaining the same entry ID. Never silently undo that change.
+    rows = re.findall(
+        r'<th scope="row">(\d+)</th>\s*<td>([^<]*)</td>', html.partition("</table>")[0]
+    )
+    published = [(int(rank), unescape(name)) for rank, name in rows]
+    if published != [(team.rank, team.team_name) for team in report.teams]:
+        raise PageInvalid(f"published rankings differ from {season} week {week} {entry}")
+
+    content = None
+    if 'id="writeup-heading"' in html:
+        article = store.read_article(season, week, entry)
+        if not article or article.week != week or not article.is_publishable:
+            raise PageInvalid(f"missing or invalid article for {season} week {week} {entry}")
+        content = article.content
+    page = render_page(
+        report=report,
+        image=store.read_image(season, week, entry),
+        entry_id=entry,
+        generated_at=updated.group(1),
+        algorithm_version=algorithm,
+        draft_algorithm_version=draft_algorithm or "",
+        article=content,
+    )
+    validate_page(page)
+    return page
+
+
+def cmd_republish(args: argparse.Namespace) -> int:
+    store = _store(args.archive)
+    try:
+        committed = republish(
+            lambda week, html: _restyle_published(store, args.season, week, html),
+            week=args.week,
+            season=args.season,
+            repository=resolve_repository(os.environ.get("GITHUB_REPOSITORY")),
+            branch=args.branch,
+            token=os.environ.get("GITHUB_TOKEN"),
+        )
+    except (PageInvalid, ValueError, KeyError, TypeError) as exc:
+        log.error("cannot render archived page: %s", exc)
+        return EXIT_RENDER
+    except (PublishError, OSError) as exc:
+        log.error("republish failed: %s", exc)
+        return EXIT_PUBLISH
+    log.info("republished" if committed else "no changes; no commit created")
+    return EXIT_OK
 
 
 def cmd_replay(args: argparse.Namespace) -> int:
@@ -497,7 +568,9 @@ def cmd_replay(args: argparse.Namespace) -> int:
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    (out / page.path).write_text(page.html, encoding="utf-8")
+    staged = StagedSite()
+    staged.add_page(page)
+    staged.write_to(out)
     log.info("replayed week %s from %s -> %s", page.week, page.entry_id, out / page.path)
     return EXIT_OK
 
@@ -509,8 +582,6 @@ def _published_entry_id(args: argparse.Namespace) -> str | None:
     candidate = Path(args.against) / f"week-{args.week:02d}.html"
     if not candidate.is_file():
         return None
-    import re
-
     match = re.search(r"provenance: entry=(\S+)", candidate.read_text(encoding="utf-8"))
     return match.group(1) if match else None
 
@@ -572,6 +643,11 @@ def cmd_verify(args: argparse.Namespace) -> int:
         log.error("verify failed to render: %s", exc)
         return EXIT_RENDER
 
+    if page.image is not None:
+        image = published.with_suffix(".png")
+        if not image.is_file() or image.read_bytes() != page.image:
+            log.error("week %s artwork differs from what is published", args.week)
+            return EXIT_RENDER
     if page.html == published.read_text(encoding="utf-8"):
         log.info("week %s matches what is published", args.week)
         return EXIT_OK
@@ -634,6 +710,14 @@ def build_parser() -> argparse.ArgumentParser:
     dry.add_argument("--out", default="build")
     dry.set_defaults(branch=config.PUBLISH_BRANCH_DEFAULT)
 
+    refresh = sub.add_parser("republish", help="rerender published pages from saved reports")
+    refresh.add_argument("--season", default=DEFAULT_SEASON)
+    refresh.add_argument("--archive", type=Path, default=Path("archive"))
+    refresh.add_argument("--branch", default=config.PUBLISH_BRANCH_DEFAULT)
+    target = refresh.add_mutually_exclusive_group(required=True)
+    target.add_argument("--week", type=int, help="update one published week")
+    target.add_argument("--all", action="store_true", help="update every published week and index")
+
     replay = sub.add_parser("replay", help="regenerate a past week from the archive")
     common(replay)
     replay.add_argument("--week", type=int, required=True)
@@ -671,6 +755,8 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_run(args, dry_run=True)
     if args.command == "leagues":
         return cmd_leagues(args)
+    if args.command == "republish":
+        return cmd_republish(args)
     if args.command == "replay":
         return cmd_replay(args)
     if args.command == "verify":

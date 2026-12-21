@@ -69,6 +69,10 @@ class EntryPaths:
         return self.root / "publishable.json"
 
     @property
+    def image(self) -> Path:
+        return self.root / "image.png"
+
+    @property
     def article(self) -> Path:
         return self.root / "article.json"
 
@@ -266,6 +270,10 @@ class ArchiveStore:
         if not path.is_file():
             return None
         return serde.draft_results_from_dict(json.loads(path.read_text(encoding="utf-8")))
+
+    def read_image(self, season: str, week: int, entry_id: str) -> bytes | None:
+        path = self.paths(season, week, entry_id).image
+        return path.read_bytes() if path.is_file() else None
 
     def read_article(self, season: str, week: int, entry_id: str) -> Article | None:
         path = self.paths(season, week, entry_id).article

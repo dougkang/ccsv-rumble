@@ -28,11 +28,11 @@ from .article.generate import generate_article, generate_draft_recap
 from .article.validate import validate_article, validate_draft_recap
 from .fetch import draft as draft_source
 from .fetch import rosters as roster_source
+from .fetch.captured import CapturedProvider, build_capture_snapshot
 from .fetch.normalize import build_snapshot
 from .fetch.projection_provider import ProjectionError
 from .fetch.projections import LocalFileProjectionProvider
 from .fetch.projections import acquire as acquire_projections
-from .fetch.captured import CapturedProvider, build_capture_snapshot
 from .fetch.provider import LeagueDataProvider, ProviderError, WeekNotCaptured
 from .lifecycle import classify, classify_rosters
 from .models import (
@@ -538,6 +538,7 @@ def build_week_page(
     content = article.content if article and article.is_publishable else None
     page = render_page(
         report=report_public,
+        image=store.read_image(season, week, current.entry_id),
         entry_id=current.entry_id,
         generated_at=generated_at,
         article=content,

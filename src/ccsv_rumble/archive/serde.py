@@ -20,13 +20,18 @@ from ..models import (
     DraftPick,
     DraftResults,
     EventType,
+    LuckBand,
     Matchup,
+    Movement,
     PerGameLine,
     PlayerForm,
     PlayerProjection,
     PlayerSlot,
     PlayerWeek,
     ProjectionSnapshot,
+    PublishableEvent,
+    PublishableReport,
+    PublishableTeam,
     Snapshot,
     Team,
     TeamNote,
@@ -198,6 +203,45 @@ def rank_history_from_list(items: list[dict[str, Any]]) -> tuple[WeekRanks, ...]
             ranks=tuple((str(team_id), int(rank)) for team_id, rank in d["ranks"]),
         )
         for d in items
+    )
+
+
+def publishable_from_dict(d: dict[str, Any]) -> PublishableReport:
+    """Restore the public report directly, including pre-chart archives."""
+    return PublishableReport(
+        season=d["season"],
+        week=d["week"],
+        is_projection=d["is_projection"],
+        is_current_week=d.get("is_current_week", True),
+        is_provisional=d.get("is_provisional", False),
+        coverage_note=d.get("coverage_note", ""),
+        rank_history=rank_history_from_list(d.get("rank_history", [])),
+        teams=tuple(
+            PublishableTeam(
+                team_id=t["team_id"],
+                team_name=t["team_name"],
+                manager_display_name=t["manager_display_name"],
+                rank=t["rank"],
+                previous_rank=t["previous_rank"],
+                rank_change=t["rank_change"],
+                movement=Movement(t["movement"]),
+                record=t["record"],
+                luck_band=LuckBand(t["luck_band"]) if t.get("luck_band") else None,
+                category_notes=tuple(t.get("category_notes", [])),
+            )
+            for t in d["teams"]
+        ),
+        events=tuple(
+            PublishableEvent(
+                event_id=e["event_id"],
+                type=EventType(e["type"]),
+                team_ids=tuple(e["team_ids"]),
+                summary=e["summary"],
+                occurred_on=date.fromisoformat(e["occurred_on"]),
+                player_name=e.get("player_name"),
+            )
+            for e in d["events"]
+        ),
     )
 
 

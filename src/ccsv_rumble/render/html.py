@@ -63,16 +63,6 @@ def week_path(week: int) -> str:
     return f"week-{week:02d}.html"
 
 
-def _move_label(team) -> str:
-    if team.movement is Movement.UNAVAILABLE or team.rank_change is None:
-        return "new"
-    if team.rank_change > 0:
-        return f"up {team.rank_change}"
-    if team.rank_change < 0:
-        return f"down {abs(team.rank_change)}"
-    return "even"
-
-
 def _move_class(team) -> str:
     if team.movement is Movement.UNAVAILABLE or team.rank_change is None:
         return "move-new"
@@ -90,6 +80,8 @@ def render_page(
     generated_at: str,
     article: ArticleContent | None = None,
     draft_algorithm_version: str = "",
+    algorithm_version: str = config.ALGORITHM_VERSION,
+    image: bytes | None = None,
 ) -> PublishedPage:
     """Render one week.
 
@@ -105,9 +97,10 @@ def render_page(
     by_id = {team.team_id: team for team in report.teams}
     html = _environment().get_template("page.html.j2").render(
         report=report,
+        image_path=f"week-{report.week:02d}.png" if image is not None else None,
         article=article,
         entry_id=entry_id,
-        algorithm_version=config.ALGORITHM_VERSION,
+        algorithm_version=algorithm_version,
         # FR-033: a rank depending on two algorithms cannot be traced by citing
         # one. A provenance comment is not a ranking-derived figure, so strict
         # disclosure does not reach it.
@@ -116,7 +109,6 @@ def render_page(
         stylesheet=stylesheet(),
         chart_stylesheet=chart_stylesheet(),
         chart_script=chart_script(),
-        move_label=_move_label,
         move_class=_move_class,
         team_name=lambda team_id: names.get(team_id, team_id),
         team_by_id=by_id.get,
@@ -126,10 +118,11 @@ def render_page(
         season=report.season,
         week=report.week,
         entry_id=entry_id,
-        algorithm_version=config.ALGORITHM_VERSION,
+        algorithm_version=algorithm_version,
         has_article=article is not None,
         path=week_path(report.week),
         html=html,
+        image=image,
     )
 
 

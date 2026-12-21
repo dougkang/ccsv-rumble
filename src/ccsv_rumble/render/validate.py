@@ -80,6 +80,8 @@ def validate_page(page: PublishedPage) -> None:
     """Raise `PageInvalid` on anything that must block publication."""
     problems: list[str] = []
     html = page.html
+    if page.image is not None and not page.image.startswith(b"\x89PNG\r\n\x1a\n"):
+        problems.append("image.png is not a PNG")
 
     structure = inspect(html)
     if structure.h1_count != 1:

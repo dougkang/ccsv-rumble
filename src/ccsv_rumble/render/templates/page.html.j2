@@ -1,3 +1,15 @@
+{% macro movement(team) -%}
+  {%- set kind = move_class(team) -%}
+  {%- if kind == "move-up" -%}
+    <span role="img" aria-label="up">▲</span> {{ team.rank_change }}
+  {%- elif kind == "move-down" -%}
+    <span role="img" aria-label="down">▼</span> {{ team.rank_change | abs }}
+  {%- elif kind == "move-flat" -%}
+    <span role="img" aria-label="even">-</span>
+  {%- else -%}
+    new
+  {%- endif -%}
+{%- endmacro %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -34,9 +46,12 @@
 </div>
 
 <main>
+{% if image_path %}
+<img src="{{ image_path }}" alt="" style="display: block; width: 100%; height: auto; border: 1px solid black;">
+{% endif %}
 <section aria-labelledby="standings-heading">
-  <h2 id="standings-heading" class="section-divider">Standings</h2>
-  <div class="table-scroll">
+  <h2 id="standings-heading" class="section-divider">Rankings</h2>
+  <div class="table-scroll rankings">
   <table>
     <caption>Week {{ report.week }} power rankings, all {{ report.teams | length }} teams</caption>
     <thead>
@@ -55,7 +70,7 @@
         <td>{{ team.team_name }}</td>
         <td>{{ team.manager_display_name }}</td>
         <td>{{ team.record }}</td>
-        <td class="move {{ move_class(team) }}">{{ move_label(team) }}</td>
+        <td class="move {{ move_class(team) }}">{{ movement(team) }}</td>
       </tr>
       {%- endfor %}
     </tbody>
@@ -66,38 +81,46 @@
 {% if rank_chart %}
 <section aria-labelledby="history-heading">
   <h2 id="history-heading" class="section-divider">The Journey</h2>
-  <div class="chart-scroll">
-  <svg class="rank-chart" id="rank-chart" viewBox="0 0 {{ rank_chart.width }} {{ rank_chart.height }}" role="group" aria-labelledby="history-heading">
-    {%- for rule in rank_chart.week_rules %}
-    <line class="rule" x1="{{ rule }}" x2="{{ rule }}" y1="{{ rank_chart.top }}" y2="{{ rank_chart.bottom }}"/>
-    {%- endfor %}
-    {%- for tick in rank_chart.rank_ticks %}
-    <text class="tick" x="{{ tick.x }}" y="{{ tick.y }}" text-anchor="end">{{ tick.text }}</text>
-    {%- endfor %}
-    {%- for tick in rank_chart.week_ticks %}
-    <text class="tick" x="{{ tick.x }}" y="{{ tick.y }}" text-anchor="middle">{{ tick.text }}</text>
-    {%- endfor %}
-    {%- for line in rank_chart.lines %}
-    <g class="{{ 'team top series-%d' % line.rank if line.highlighted else 'team' }}" aria-label="{{ line.description }}">
-      <path class="halo" d="{{ line.path }}"/>
-      <path class="trace" d="{{ line.path }}"/>
-      {%- for point in line.points %}
-      <circle class="{{ 'mark projected' if point.projected else 'mark' }}" cx="{{ point.x }}" cy="{{ point.y }}" r="3"/>
+  <div class="chart-frame">
+  <div class="rank-chart" id="rank-chart" role="group" aria-labelledby="history-heading">
+    <svg height="{{ rank_chart.height }}">
+      {%- for rule in rank_chart.week_rules %}
+      <line class="rule" x1="{{ rule }}%" x2="{{ rule }}%" y1="{{ rank_chart.top }}" y2="{{ rank_chart.bottom }}"/>
       {%- endfor %}
-      <path class="hit" d="{{ line.path }}"/>
-      <text class="name" x="{{ line.label.x }}" y="{{ line.label.y }}">{{ line.label.text }}</text>
-    </g>
+      {%- for tick in rank_chart.rank_ticks %}
+      <text class="tick" x="{{ tick.x }}" y="{{ tick.y }}" text-anchor="end">{{ tick.text }}</text>
+      {%- endfor %}
+      {%- for tick in rank_chart.week_ticks %}
+      <text class="tick" x="{{ tick.x }}%" y="{{ tick.y }}" text-anchor="middle">{{ tick.text }}</text>
+      {%- endfor %}
+    </svg>
+    {%- for line in rank_chart.lines %}
+    <div class="{{ 'team top series-%d' % line.rank if line.highlighted else 'team' }}" aria-label="{{ line.description }}">
+      <svg height="{{ rank_chart.height }}">
+        <svg class="plot" viewBox="0 0 100 {{ rank_chart.height }}" preserveAspectRatio="none">
+          <path class="halo" d="{{ line.path }}"/>
+          <path class="trace" d="{{ line.path }}"/>
+          <path class="hit" d="{{ line.path }}"/>
+        </svg>
+        {%- for point in line.points %}
+        <circle class="{{ 'mark projected' if point.projected else 'mark' }}" cx="{{ point.x }}%" cy="{{ point.y }}" r="3"/>
+        {%- endfor %}
+      </svg>
+      <span class="name" style="top: {{ line.label_top }}px; height: {{ rank_chart.row_height }}px">{{ line.team_name }}</span>
+    </div>
     {%- endfor %}
-  </svg>
+  </div>
   </div>
   <details class="rank-table">
     <summary>Rank by week</summary>
     <div class="table-scroll">
+    {% for headings in rank_chart.week_headings | batch(8) %}
+    {% set start = loop.index0 * 8 %}
     <table>
       <thead>
         <tr>
           <th scope="col">Team</th>
-          {%- for heading in rank_chart.week_headings %}
+          {%- for heading in headings %}
           <th scope="col">{{ heading }}</th>
           {%- endfor %}
         </tr>
@@ -106,13 +129,14 @@
         {%- for line, cells in rank_chart.table %}
         <tr>
           <th scope="row">{{ line.team_name }}</th>
-          {%- for cell in cells %}
+          {%- for cell in cells[start:start + 8] %}
           <td>{{ cell }}</td>
           {%- endfor %}
         </tr>
         {%- endfor %}
       </tbody>
     </table>
+    {% endfor %}
     </div>
   </details>
   <script>{{ chart_script | safe }}</script>
@@ -127,7 +151,7 @@
   {%- if note.prose %}
   {%- set team = team_by_id(note.team_id) %}
   <div class="team-note">
-    <p class="team-note-head">{% if team %}<span class="note-rank">{{ team.rank }}.</span> <strong>{{ team.team_name }}</strong> <span class="note-move {{ move_class(team) }}">{{ move_label(team) }}</span>{% else %}<strong>{{ team_name(note.team_id) }}</strong>{% endif %}</p>
+    <p class="team-note-head">{% if team %}<span class="note-rank">{{ team.rank }}.</span> <strong>{{ team.team_name }}</strong> <span class="note-move {{ move_class(team) }}">{{ movement(team) }}</span>{% else %}<strong>{{ team_name(note.team_id) }}</strong>{% endif %}</p>
     <p>{{ note.prose }}</p>
   </div>
   {% endif %}

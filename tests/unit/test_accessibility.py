@@ -82,14 +82,14 @@ def test_no_third_party_resources(html: str) -> None:
 
 def test_stylesheet_is_light_only() -> None:
     """The design philosophy fixes the background at white, and a dark palette
-    cannot be expressed in its four colours -- so there is exactly one scheme,
+    cannot be expressed in its light colours -- so there is exactly one scheme,
     declared so user-agent chrome does not invert around it."""
     css = stylesheet()
     assert "color-scheme: light" in css
     assert "prefers-color-scheme" not in css
 
 
-PALETTE = {"#111", "#fff", "#555", "#f5c518"}
+PALETTE = {"#111", "#fff", "#555", "#f5c518", "#14783b", "#bf2626"}
 FONT_STACK = '"Helvetica Neue", Helvetica, Arial, sans-serif'
 _HEX = re.compile(r"#[0-9a-fA-F]{3,6}\b")
 
@@ -128,7 +128,8 @@ def test_palette_meets_contrast_floor() -> None:
 
     # Contrast first, so a too-light token reports its ratio rather than
     # tripping the palette check below with a less useful message.
-    for fg, bg in (("ink", "paper"), ("muted", "paper"), ("ink", "select")):
+    for fg, bg in (("ink", "paper"), ("muted", "paper"), ("ink", "select"),
+                   ("rise", "paper"), ("fall", "paper")):
         ratio = _contrast(tokens[fg], tokens[bg])
         assert ratio >= 4.5, f"--{fg} on --{bg} is {ratio:.2f}:1"
 

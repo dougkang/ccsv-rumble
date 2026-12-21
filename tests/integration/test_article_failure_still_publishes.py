@@ -40,7 +40,7 @@ def test_every_article_failure_mode_still_publishes_rankings(
     assert result.has_pages, f"{behavior}: the rankings page must still publish"
     page = result.pages[0]
     assert not page.has_article
-    assert "Standings" in page.html, "rankings content must survive"
+    assert ">Rankings</h2>" in page.html, "rankings content must survive"
     assert result.notification.article_failures, "the failure must be reported"
 
 

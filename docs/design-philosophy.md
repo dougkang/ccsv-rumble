@@ -207,4 +207,7 @@ divergence. Derivations are in `specs/003-newspaper-style-alignment/spec.md`.
     `#fb9a99`, `#e31a1c`, `#fdbf6f`, `#ff7f00`, `#cab2d6`. The colours are for marks only:
     lines and their dots. Text stays in ink or muted gray, and every line ends in its team's name,
     so identity never rests on colour alone. The palette lives in `rank-chart.css`, which is
-    inlined only on pages that carry the chart; `style.css` keeps its four tokens.
+    inlined only on pages that carry the chart.
+12. **Rank changes use directional triangles.** Both the table and team notes use green ▲
+    for a rise and red ▼ for a fall. The number stays in ink. Shape and accessible labels
+    convey direction independently of colour.

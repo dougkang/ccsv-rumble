@@ -63,7 +63,7 @@ def test_replay_works_with_no_network_and_no_model(
     page = _render_archived(archived, SEASON, 2, "2026-10-27", None)
 
     assert page.week == 2
-    assert "Standings" in page.html
+    assert ">Rankings</h2>" in page.html
 
 
 def test_replay_reuses_the_archived_article(

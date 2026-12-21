@@ -14,6 +14,8 @@
   --ink: #111;           /* 18.9:1 on paper */
   --paper: #fff;
   --muted: #555;         /* 7.5:1 on paper */
+  --rise: #14783b;
+  --fall: #bf2626;
   --select: #f5c518;     /* reserved: "yours"/"selected" only; unused on this surface */
   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
@@ -114,7 +116,9 @@ tbody th, tbody td { font-size: 0.9rem; }
 tbody th { font-variant-numeric: tabular-nums; width: 3rem; }
 
 .move { font-variant-numeric: tabular-nums; }
-.move-up, .move-down { color: var(--ink); }
+.move-up, .move-down { color: var(--ink); white-space: nowrap; }
+.move-up [role="img"] { color: var(--rise); }
+.move-down [role="img"] { color: var(--fall); }
 .move-flat, .move-new { color: var(--muted); }
 
 /* Article team notes: the standings line, then the prose beneath it. The move
@@ -137,9 +141,28 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 footer { margin-top: 2.5rem; padding-top: 1rem; }
 footer p { margin: 0 0 .5rem; }
 
-@media (max-width: 420px) {
+.rankings tbody td:nth-child(2),
+.rankings tbody td:nth-child(3) { white-space: normal; overflow-wrap: anywhere; }
+
+/* Keep rank, record and movement aligned while the team and manager
+   share a column on phones. */
+@media (max-width: 36rem) {
   body { padding: 1rem 0.75rem 2rem; }
   th, td { padding: 0.28rem 0.25rem; }
+  .rankings tr {
+    display: grid;
+    grid-template-columns: 2.75rem minmax(0, 1fr) 4.5rem 4.5rem;
+    align-items: baseline;
+  }
+  .rankings thead th:nth-child(3) { display: none; }
+  .rankings tbody th { width: auto; }
+  .rankings tbody td:nth-child(2) { padding-bottom: 0; }
+  .rankings tbody td:nth-child(3) {
+    grid-area: 2 / 2;
+    padding-top: 0;
+    color: var(--muted);
+    font-size: .8rem;
+  }
 }</style>
 </head>
 <body>
@@ -156,8 +179,8 @@ footer p { margin: 0 0 .5rem; }
 
 <main>
 <section aria-labelledby="standings-heading">
-  <h2 id="standings-heading" class="section-divider">Standings</h2>
-  <div class="table-scroll">
+  <h2 id="standings-heading" class="section-divider">Rankings</h2>
+  <div class="table-scroll rankings">
   <table>
     <caption>Week 0 power rankings, all 18 teams</caption>
     <thead>

@@ -82,6 +82,26 @@ def test_the_prose_is_a_separate_paragraph_from_the_head() -> None:
     ), "prose is not in its own paragraph beneath the head line"
 
 
+def test_movement_triangles_keep_direction_and_magnitude() -> None:
+    from dataclasses import replace
+
+    from ccsv_rumble.models import Movement
+
+    report = _report_with_movement()
+    teams = tuple(
+        replace(team, rank_change=change, movement=Movement.SIGNIFICANT)
+        for team, change in zip(report.teams, (3, -2, 0), strict=False)
+    )
+    html = _render(replace(report, teams=teams))
+    for kind, label in (
+        ("up", '<span role="img" aria-label="up">▲</span> 3'),
+        ("down", '<span role="img" aria-label="down">▼</span> 2'),
+        ("flat", '<span role="img" aria-label="even">-</span>'),
+    ):
+        assert f'<td class="move move-{kind}">{label}</td>' in html
+        assert f'<span class="note-move move-{kind}">{label}</span>' in html
+
+
 def test_the_note_movement_matches_the_table_for_every_team() -> None:
     """One source of truth. A note disagreeing with the table is worse than
     either being absent, because the reader cannot tell which one is wrong.
@@ -93,13 +113,13 @@ def test_the_note_movement_matches_the_table_for_every_team() -> None:
         team_id: label
         for team_id, label in re.findall(
             r'<td>([^<]*)</td>\s*<td>[^<]*</td>\s*<td>[^<]*</td>\s*'
-            r'<td class="move move-\w+">([^<]*)</td>',
+            r'<td class="move move-\w+">(.*?)</td>',
             html,
         )
     }
     notes = dict(
         re.findall(
-            r'<strong>([^<]*)</strong> <span class="note-move move-\w+">([^<]*)</span>',
+            r'<strong>([^<]*)</strong> <span class="note-move move-\w+">(.*?)</span></p>',
             html,
         )
     )
@@ -129,7 +149,7 @@ def test_the_note_head_adds_no_number_the_table_does_not_have() -> None:
     }
     figures = re.findall(
         r'<span class="note-rank">([^<]*)</span>|'
-        r'<span class="note-move move-\w+">([^<]*)</span>',
+        r'<span class="note-move move-\w+">(.*?)</span></p>',
         section,
     )
     assert figures
