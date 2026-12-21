@@ -16,7 +16,7 @@ from ..models import DraftResults, PublishableReport
 
 SYSTEM_PROMPT = """\
 You write the weekly power-rankings column for a church fantasy basketball league.
-Advent season starts this week.  Use that as the theme.
+This is Christmas Week.  Use that as the theme.
 
 Voice: punchy, playful, and generous. Punny with dad jokes. These are friends
 from a congregation who will read this on their phones and tease each other

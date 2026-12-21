@@ -1,0 +1,1830 @@
+{
+  "week": 7,
+  "as_of": "2026-12-13",
+  "source": "http://cookinggeorge.local:5173",
+  "league_key": "ccsv-2026",
+  "windows": {
+    "recent": 5,
+    "usual": 82
+  },
+  "players": [
+    {
+      "team_id": "t.01",
+      "name": "Alex Caruso",
+      "status": "healthy",
+      "recent_value": 5.0464,
+      "recent_games": 5,
+      "usual_value": 3.9489,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Alex Sarr",
+      "status": "healthy",
+      "recent_value": 5.4871,
+      "recent_games": 5,
+      "usual_value": 6.4375,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Andrew Nembhard",
+      "status": "healthy",
+      "recent_value": 3.8118,
+      "recent_games": 5,
+      "usual_value": 4.6064,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Anthony Black",
+      "status": "healthy",
+      "recent_value": 5.3197,
+      "recent_games": 5,
+      "usual_value": 5.7708,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Cedric Coward",
+      "status": "healthy",
+      "recent_value": 8.1707,
+      "recent_games": 5,
+      "usual_value": 8.0834,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Devin Booker",
+      "status": "healthy",
+      "recent_value": 5.2611,
+      "recent_games": 5,
+      "usual_value": 7.6211,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Fred VanVleet",
+      "status": "healthy",
+      "recent_value": 6.4006,
+      "recent_games": 5,
+      "usual_value": 5.998,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Giannis Antetokounmpo",
+      "status": "healthy",
+      "recent_value": 9.9158,
+      "recent_games": 5,
+      "usual_value": 9.5777,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Jerami Grant",
+      "status": "healthy",
+      "recent_value": 0.9333,
+      "recent_games": 5,
+      "usual_value": 1.159,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.01",
+      "name": "Nolan Traore",
+      "status": "IL",
+      "recent_value": -2.6751,
+      "recent_games": 5,
+      "usual_value": -3.4728,
+      "usual_games": 70
+    },
+    {
+      "team_id": "t.01",
+      "name": "Walker Kessler",
+      "status": "healthy",
+      "recent_value": 7.7924,
+      "recent_games": 5,
+      "usual_value": 8.8234,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Ayo Dosunmu",
+      "status": "healthy",
+      "recent_value": 4.9837,
+      "recent_games": 5,
+      "usual_value": 7.5577,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Brook Lopez",
+      "status": "healthy",
+      "recent_value": 7.1804,
+      "recent_games": 5,
+      "usual_value": 6.2394,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Christian Braun",
+      "status": "healthy",
+      "recent_value": 4.6303,
+      "recent_games": 5,
+      "usual_value": 6.573,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Daniss Jenkins",
+      "status": "healthy",
+      "recent_value": 5.942,
+      "recent_games": 5,
+      "usual_value": 5.1961,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "De'Andre Hunter",
+      "status": "healthy",
+      "recent_value": 3.9518,
+      "recent_games": 5,
+      "usual_value": 3.8151,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Derik Queen",
+      "status": "healthy",
+      "recent_value": 7.7002,
+      "recent_games": 5,
+      "usual_value": 5.3305,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Evan Mobley",
+      "status": "healthy",
+      "recent_value": 3.3581,
+      "recent_games": 5,
+      "usual_value": 5.8046,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Jaren Jackson Jr.",
+      "status": "IL",
+      "recent_value": -2.4275,
+      "recent_games": 5,
+      "usual_value": -3.1482,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Kevin Huerter",
+      "status": "healthy",
+      "recent_value": 3.8081,
+      "recent_games": 5,
+      "usual_value": 3.6527,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Kon Knueppel",
+      "status": "IL",
+      "recent_value": -2.9121,
+      "recent_games": 5,
+      "usual_value": -3.2522,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Payton Pritchard",
+      "status": "healthy",
+      "recent_value": 5.8432,
+      "recent_games": 5,
+      "usual_value": 5.5308,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.02",
+      "name": "Shai Gilgeous-Alexander",
+      "status": "healthy",
+      "recent_value": 10.5971,
+      "recent_games": 5,
+      "usual_value": 11.7574,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Bam Adebayo",
+      "status": "healthy",
+      "recent_value": 8.0754,
+      "recent_games": 5,
+      "usual_value": 9.7867,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Brandon Miller",
+      "status": "healthy",
+      "recent_value": 7.2348,
+      "recent_games": 5,
+      "usual_value": 6.0695,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "CJ McCollum",
+      "status": "IL",
+      "recent_value": -2.1731,
+      "recent_games": 5,
+      "usual_value": -3.1797,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Josh Hart",
+      "status": "healthy",
+      "recent_value": 5.6943,
+      "recent_games": 5,
+      "usual_value": 4.9375,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Luka Dončić",
+      "status": "Q",
+      "recent_value": 7.241,
+      "recent_games": 5,
+      "usual_value": 8.5037,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Nickeil Alexander-Walker",
+      "status": "healthy",
+      "recent_value": 7.3857,
+      "recent_games": 5,
+      "usual_value": 8.0111,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Pelle Larsson",
+      "status": "O",
+      "recent_value": -0.4449,
+      "recent_games": 5,
+      "usual_value": -0.974,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Peyton Watson",
+      "status": "healthy",
+      "recent_value": 4.448,
+      "recent_games": 5,
+      "usual_value": 4.7974,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Sandro Mamukelashvili",
+      "status": "healthy",
+      "recent_value": 4.5489,
+      "recent_games": 5,
+      "usual_value": 3.9617,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Tre Jones",
+      "status": "healthy",
+      "recent_value": 5.347,
+      "recent_games": 5,
+      "usual_value": 4.3352,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.03",
+      "name": "Zach Edey",
+      "status": "healthy",
+      "recent_value": 2.3272,
+      "recent_games": 5,
+      "usual_value": 3.2171,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Aaron Nesmith",
+      "status": "healthy",
+      "recent_value": 6.4552,
+      "recent_games": 5,
+      "usual_value": 3.2051,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Donovan Clingan",
+      "status": "healthy",
+      "recent_value": 8.6125,
+      "recent_games": 5,
+      "usual_value": 9.952,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Donovan Mitchell",
+      "status": "healthy",
+      "recent_value": 9.7623,
+      "recent_games": 5,
+      "usual_value": 10.191,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Kevin Durant",
+      "status": "healthy",
+      "recent_value": 7.946,
+      "recent_games": 5,
+      "usual_value": 9.2769,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Keyonte George",
+      "status": "healthy",
+      "recent_value": 6.5465,
+      "recent_games": 5,
+      "usual_value": 7.0978,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Kyshawn George",
+      "status": "healthy",
+      "recent_value": 11.654,
+      "recent_games": 5,
+      "usual_value": 8.7554,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Mikal Bridges",
+      "status": "healthy",
+      "recent_value": 10.0855,
+      "recent_games": 5,
+      "usual_value": 5.4264,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Myles Turner",
+      "status": "O",
+      "recent_value": 0.1444,
+      "recent_games": 5,
+      "usual_value": -1.2327,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Saddiq Bey",
+      "status": "healthy",
+      "recent_value": 6.0185,
+      "recent_games": 5,
+      "usual_value": 6.286,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.04",
+      "name": "Zion Williamson",
+      "status": "healthy",
+      "recent_value": 12.2669,
+      "recent_games": 5,
+      "usual_value": 7.7681,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Dillon Brooks",
+      "status": "healthy",
+      "recent_value": 6.5188,
+      "recent_games": 5,
+      "usual_value": 4.3673,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Ja Morant",
+      "status": "healthy",
+      "recent_value": 3.0846,
+      "recent_games": 5,
+      "usual_value": 3.5756,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Jaden McDaniels",
+      "status": "healthy",
+      "recent_value": 5.1638,
+      "recent_games": 5,
+      "usual_value": 7.9718,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Jaime Jaquez Jr.",
+      "status": "healthy",
+      "recent_value": 6.175,
+      "recent_games": 5,
+      "usual_value": 4.0579,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Jaylen Brown",
+      "status": "IL",
+      "recent_value": -2.1927,
+      "recent_games": 5,
+      "usual_value": -2.9911,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Jordan Poole",
+      "status": "healthy",
+      "recent_value": 2.8888,
+      "recent_games": 5,
+      "usual_value": 3.4697,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Kenrich Williams",
+      "status": "healthy",
+      "recent_value": 4.8434,
+      "recent_games": 5,
+      "usual_value": 3.2914,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Kyle Kuzma",
+      "status": "O",
+      "recent_value": 0.1618,
+      "recent_games": 5,
+      "usual_value": -1.1328,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "LaMelo Ball",
+      "status": "IL",
+      "recent_value": -1.9972,
+      "recent_games": 5,
+      "usual_value": -2.8993,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Scoot Henderson",
+      "status": "healthy",
+      "recent_value": 5.9271,
+      "recent_games": 5,
+      "usual_value": 2.0153,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Terrence Shannon Jr",
+      "status": "IL",
+      "recent_value": -1.8305,
+      "recent_games": 5,
+      "usual_value": -3.2602,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Tristan da Silva",
+      "status": "healthy",
+      "recent_value": 6.242,
+      "recent_games": 5,
+      "usual_value": 5.0587,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.05",
+      "name": "Zach LaVine",
+      "status": "healthy",
+      "recent_value": 1.8202,
+      "recent_games": 5,
+      "usual_value": 0.4856,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Aday Mara",
+      "status": "healthy",
+      "recent_value": 5.4074,
+      "recent_games": 5,
+      "usual_value": 3.2655,
+      "usual_games": 19
+    },
+    {
+      "team_id": "t.06",
+      "name": "Caleb Wilson",
+      "status": "IL",
+      "recent_value": -2.5898,
+      "recent_games": 5,
+      "usual_value": -3.4848,
+      "usual_games": 10
+    },
+    {
+      "team_id": "t.06",
+      "name": "Deni Avdija",
+      "status": "healthy",
+      "recent_value": 11.1685,
+      "recent_games": 5,
+      "usual_value": 8.2632,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Franz Wagner",
+      "status": "IL",
+      "recent_value": 0.234,
+      "recent_games": 5,
+      "usual_value": -0.772,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Jalen Green",
+      "status": "healthy",
+      "recent_value": 2.4929,
+      "recent_games": 5,
+      "usual_value": 1.7705,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Jared McCain",
+      "status": "healthy",
+      "recent_value": 6.1073,
+      "recent_games": 5,
+      "usual_value": 2.9914,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Keaton Wagler",
+      "status": "healthy",
+      "recent_value": 2.3983,
+      "recent_games": 5,
+      "usual_value": 1.5183,
+      "usual_games": 23
+    },
+    {
+      "team_id": "t.06",
+      "name": "Reed Sheppard",
+      "status": "healthy",
+      "recent_value": 5.7972,
+      "recent_games": 5,
+      "usual_value": 4.7211,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Rui Hachimura",
+      "status": "healthy",
+      "recent_value": 6.9742,
+      "recent_games": 5,
+      "usual_value": 3.9801,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Stephon Castle",
+      "status": "healthy",
+      "recent_value": 11.2387,
+      "recent_games": 5,
+      "usual_value": 7.0369,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.06",
+      "name": "Tyrese Haliburton",
+      "status": "Q",
+      "recent_value": 5.601,
+      "recent_games": 5,
+      "usual_value": 5.2461,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Ace Bailey",
+      "status": "healthy",
+      "recent_value": 8.4042,
+      "recent_games": 5,
+      "usual_value": 6.6672,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Charles Bassey",
+      "status": "healthy",
+      "recent_value": 5.3371,
+      "recent_games": 5,
+      "usual_value": 3.1695,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Coby White",
+      "status": "healthy",
+      "recent_value": 7.2783,
+      "recent_games": 5,
+      "usual_value": 4.4741,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Cooper Flagg",
+      "status": "healthy",
+      "recent_value": 15.0875,
+      "recent_games": 5,
+      "usual_value": 12.1405,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Danny Wolf",
+      "status": "healthy",
+      "recent_value": 7.5886,
+      "recent_games": 5,
+      "usual_value": 3.8151,
+      "usual_games": 75
+    },
+    {
+      "team_id": "t.07",
+      "name": "Jeremiah Fears",
+      "status": "healthy",
+      "recent_value": 6.4922,
+      "recent_games": 5,
+      "usual_value": 5.3786,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Josh Giddey",
+      "status": "healthy",
+      "recent_value": 5.5802,
+      "recent_games": 5,
+      "usual_value": 4.7039,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Julius Randle",
+      "status": "healthy",
+      "recent_value": 9.476,
+      "recent_games": 5,
+      "usual_value": 7.0792,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Onyeka Okongwu",
+      "status": "healthy",
+      "recent_value": 9.1259,
+      "recent_games": 5,
+      "usual_value": 8.4886,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.07",
+      "name": "Scottie Barnes",
+      "status": "healthy",
+      "recent_value": 13.5153,
+      "recent_games": 5,
+      "usual_value": 10.0461,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Brandin Podziemski",
+      "status": "healthy",
+      "recent_value": 9.3239,
+      "recent_games": 5,
+      "usual_value": 7.0437,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Collin Murray-Boyles",
+      "status": "Q",
+      "recent_value": 4.3087,
+      "recent_games": 5,
+      "usual_value": 2.7584,
+      "usual_games": 77
+    },
+    {
+      "team_id": "t.08",
+      "name": "Darius Acuff Jr.",
+      "status": "healthy",
+      "recent_value": 10.4141,
+      "recent_games": 5,
+      "usual_value": 6.9865,
+      "usual_games": 23
+    },
+    {
+      "team_id": "t.08",
+      "name": "Donte DiVincenzo",
+      "status": "IL",
+      "recent_value": -2.9942,
+      "recent_games": 5,
+      "usual_value": -3.8291,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Landry Shamet",
+      "status": "healthy",
+      "recent_value": 4.4081,
+      "recent_games": 5,
+      "usual_value": 2.9427,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Michael Porter Jr.",
+      "status": "healthy",
+      "recent_value": 10.649,
+      "recent_games": 5,
+      "usual_value": 8.0749,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Moussa Diabaté",
+      "status": "healthy",
+      "recent_value": 6.922,
+      "recent_games": 5,
+      "usual_value": 6.0168,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Paul Reed",
+      "status": "IL",
+      "recent_value": -1.6964,
+      "recent_games": 5,
+      "usual_value": -2.6449,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Shaedon Sharpe",
+      "status": "IL",
+      "recent_value": -3.317,
+      "recent_games": 5,
+      "usual_value": -3.9745,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Trey Murphy III",
+      "status": "healthy",
+      "recent_value": 6.9023,
+      "recent_games": 5,
+      "usual_value": 7.3111,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Tyrese Maxey",
+      "status": "healthy",
+      "recent_value": 8.2364,
+      "recent_games": 5,
+      "usual_value": 10.1008,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.08",
+      "name": "Wendell Carter Jr.",
+      "status": "healthy",
+      "recent_value": 5.9094,
+      "recent_games": 5,
+      "usual_value": 6.144,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Ajay Mitchell",
+      "status": "healthy",
+      "recent_value": 7.2292,
+      "recent_games": 5,
+      "usual_value": 5.5946,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Amen Thompson",
+      "status": "healthy",
+      "recent_value": 5.8925,
+      "recent_games": 5,
+      "usual_value": 7.2406,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Darius Garland",
+      "status": "healthy",
+      "recent_value": 6.5134,
+      "recent_games": 5,
+      "usual_value": 6.3017,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Dominick Barlow",
+      "status": "healthy",
+      "recent_value": 4.5354,
+      "recent_games": 5,
+      "usual_value": 2.7209,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Jabari Smith Jr.",
+      "status": "healthy",
+      "recent_value": 8.2436,
+      "recent_games": 5,
+      "usual_value": 8.3742,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Jalen Johnson",
+      "status": "O",
+      "recent_value": 1.2288,
+      "recent_games": 5,
+      "usual_value": 2.9848,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Jarrett Allen",
+      "status": "healthy",
+      "recent_value": 5.3455,
+      "recent_games": 5,
+      "usual_value": 6.5204,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Jusuf Nurkić",
+      "status": "healthy",
+      "recent_value": 3.5948,
+      "recent_games": 5,
+      "usual_value": 4.1836,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Maxime Raynaud",
+      "status": "healthy",
+      "recent_value": 1.0976,
+      "recent_games": 5,
+      "usual_value": 2.012,
+      "usual_games": 77
+    },
+    {
+      "team_id": "t.09",
+      "name": "Paolo Banchero",
+      "status": "IL",
+      "recent_value": -2.3773,
+      "recent_games": 5,
+      "usual_value": -3.2593,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.09",
+      "name": "Ryan Rollins",
+      "status": "healthy",
+      "recent_value": 5.2933,
+      "recent_games": 5,
+      "usual_value": 4.9172,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Bones Hyland",
+      "status": "healthy",
+      "recent_value": 9.1226,
+      "recent_games": 5,
+      "usual_value": 4.8656,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Caleb Martin",
+      "status": "healthy",
+      "recent_value": 3.3858,
+      "recent_games": 5,
+      "usual_value": 0.8035,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Cam Spencer",
+      "status": "healthy",
+      "recent_value": 8.9596,
+      "recent_games": 5,
+      "usual_value": 7.0945,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "De'Aaron Fox",
+      "status": "O",
+      "recent_value": 1.701,
+      "recent_games": 5,
+      "usual_value": 1.2051,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Domantas Sabonis",
+      "status": "healthy",
+      "recent_value": 3.4571,
+      "recent_games": 5,
+      "usual_value": 6.0073,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Isaiah Hartenstein",
+      "status": "healthy",
+      "recent_value": 5.6257,
+      "recent_games": 5,
+      "usual_value": 5.7922,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Jonathan Kuminga",
+      "status": "healthy",
+      "recent_value": 7.2233,
+      "recent_games": 5,
+      "usual_value": 4.6111,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Lauri Markkanen",
+      "status": "healthy",
+      "recent_value": 4.9532,
+      "recent_games": 5,
+      "usual_value": 4.9321,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Miles Bridges",
+      "status": "healthy",
+      "recent_value": 7.9897,
+      "recent_games": 5,
+      "usual_value": 7.7124,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.10",
+      "name": "Victor Wembanyama",
+      "status": "Q",
+      "recent_value": 15.2278,
+      "recent_games": 5,
+      "usual_value": 16.579,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Ausar Thompson",
+      "status": "healthy",
+      "recent_value": 10.0851,
+      "recent_games": 5,
+      "usual_value": 8.3446,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Derrick Jones Jr.",
+      "status": "healthy",
+      "recent_value": 6.5983,
+      "recent_games": 5,
+      "usual_value": 5.0667,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Jalen Duren",
+      "status": "IL",
+      "recent_value": -2.4727,
+      "recent_games": 5,
+      "usual_value": -3.0376,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Jalen Suggs",
+      "status": "healthy",
+      "recent_value": 5.2698,
+      "recent_games": 5,
+      "usual_value": 4.5535,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "James Harden",
+      "status": "healthy",
+      "recent_value": 7.7754,
+      "recent_games": 5,
+      "usual_value": 8.3003,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Jaylen Wells",
+      "status": "healthy",
+      "recent_value": 3.2156,
+      "recent_games": 5,
+      "usual_value": 4.0584,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Justin Champagnie",
+      "status": "IL",
+      "recent_value": -2.5479,
+      "recent_games": 5,
+      "usual_value": -3.3572,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Mikel Brown Jr.",
+      "status": "healthy",
+      "recent_value": 5.7096,
+      "recent_games": 5,
+      "usual_value": 2.988,
+      "usual_games": 19
+    },
+    {
+      "team_id": "t.11",
+      "name": "Naz Reid",
+      "status": "healthy",
+      "recent_value": 6.9002,
+      "recent_games": 5,
+      "usual_value": 6.2188,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Neemias Queta",
+      "status": "Q",
+      "recent_value": 1.4009,
+      "recent_games": 5,
+      "usual_value": 3.8103,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "Nikola Jokić",
+      "status": "healthy",
+      "recent_value": 11.8183,
+      "recent_games": 5,
+      "usual_value": 15.2376,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.11",
+      "name": "P.J. Washington",
+      "status": "healthy",
+      "recent_value": 6.1333,
+      "recent_games": 5,
+      "usual_value": 6.2018,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Darryn Peterson",
+      "status": "healthy",
+      "recent_value": 8.8628,
+      "recent_games": 5,
+      "usual_value": 6.4584,
+      "usual_games": 26
+    },
+    {
+      "team_id": "t.12",
+      "name": "Ivica Zubac",
+      "status": "healthy",
+      "recent_value": 3.8891,
+      "recent_games": 5,
+      "usual_value": 3.426,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Jakob Poeltl",
+      "status": "healthy",
+      "recent_value": 6.8963,
+      "recent_games": 5,
+      "usual_value": 5.0212,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Jaxson Hayes",
+      "status": "healthy",
+      "recent_value": 6.089,
+      "recent_games": 5,
+      "usual_value": 3.6603,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Karl-Anthony Towns",
+      "status": "healthy",
+      "recent_value": 11.0005,
+      "recent_games": 5,
+      "usual_value": 10.6883,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Keldon Johnson",
+      "status": "IL",
+      "recent_value": -1.907,
+      "recent_games": 5,
+      "usual_value": -2.8027,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Norman Powell",
+      "status": "IL",
+      "recent_value": -1.8397,
+      "recent_games": 5,
+      "usual_value": -2.7952,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "RJ Barrett",
+      "status": "healthy",
+      "recent_value": 4.0839,
+      "recent_games": 5,
+      "usual_value": 2.0425,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Tobias Harris",
+      "status": "O",
+      "recent_value": -2.1402,
+      "recent_games": 5,
+      "usual_value": -2.8934,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "Trae Young",
+      "status": "healthy",
+      "recent_value": 9.1427,
+      "recent_games": 5,
+      "usual_value": 7.1618,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.12",
+      "name": "VJ Edgecombe",
+      "status": "healthy",
+      "recent_value": 8.2427,
+      "recent_games": 5,
+      "usual_value": 8.2078,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Anthony Davis",
+      "status": "healthy",
+      "recent_value": 13.8792,
+      "recent_games": 5,
+      "usual_value": 11.8338,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Daniel Gafford",
+      "status": "healthy",
+      "recent_value": 8.9421,
+      "recent_games": 5,
+      "usual_value": 6.545,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Day'Ron Sharpe",
+      "status": "healthy",
+      "recent_value": 7.8488,
+      "recent_games": 5,
+      "usual_value": 6.8023,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Desmond Bane",
+      "status": "healthy",
+      "recent_value": 8.4959,
+      "recent_games": 5,
+      "usual_value": 8.5176,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Dylan Harper",
+      "status": "Q",
+      "recent_value": 3.8872,
+      "recent_games": 5,
+      "usual_value": 4.5385,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Klay Thompson",
+      "status": "healthy",
+      "recent_value": 5.794,
+      "recent_games": 5,
+      "usual_value": 5.3001,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "LeBron James",
+      "status": "healthy",
+      "recent_value": 7.853,
+      "recent_games": 5,
+      "usual_value": 7.8804,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Nic Claxton",
+      "status": "healthy",
+      "recent_value": 0.9567,
+      "recent_games": 5,
+      "usual_value": 3.0012,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Pascal Siakam",
+      "status": "healthy",
+      "recent_value": 9.4394,
+      "recent_games": 5,
+      "usual_value": 7.7879,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.13",
+      "name": "Tyler Herro",
+      "status": "healthy",
+      "recent_value": 7.0642,
+      "recent_games": 5,
+      "usual_value": 7.5679,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Alperen Sengun",
+      "status": "healthy",
+      "recent_value": 10.1411,
+      "recent_games": 5,
+      "usual_value": 10.1571,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Austin Reaves",
+      "status": "healthy",
+      "recent_value": 7.3847,
+      "recent_games": 5,
+      "usual_value": 7.7048,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Damian Lillard",
+      "status": "IL",
+      "recent_value": -1.9814,
+      "recent_games": 5,
+      "usual_value": -3.06,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Davion Mitchell",
+      "status": "healthy",
+      "recent_value": 6.8147,
+      "recent_games": 5,
+      "usual_value": 7.1691,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Dyson Daniels",
+      "status": "healthy",
+      "recent_value": 5.6141,
+      "recent_games": 5,
+      "usual_value": 7.9979,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Goga Bitadze",
+      "status": "healthy",
+      "recent_value": 5.1368,
+      "recent_games": 5,
+      "usual_value": 2.0276,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Immanuel Quickley",
+      "status": "healthy",
+      "recent_value": 8.6259,
+      "recent_games": 5,
+      "usual_value": 6.9726,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Isaiah Joe",
+      "status": "healthy",
+      "recent_value": 8.5761,
+      "recent_games": 5,
+      "usual_value": 5.0048,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Jalen Smith",
+      "status": "healthy",
+      "recent_value": 5.1134,
+      "recent_games": 5,
+      "usual_value": 6.6755,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Jimmy Butler III",
+      "status": "IL",
+      "recent_value": -2.3894,
+      "recent_games": 5,
+      "usual_value": -3.4322,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.14",
+      "name": "Joan Beringer",
+      "status": "O",
+      "recent_value": 0.4383,
+      "recent_games": 5,
+      "usual_value": -1.692,
+      "usual_games": 64
+    },
+    {
+      "team_id": "t.14",
+      "name": "Kevin Porter Jr.",
+      "status": "healthy",
+      "recent_value": 2.3933,
+      "recent_games": 5,
+      "usual_value": 3.9585,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Anthony Edwards",
+      "status": "IL",
+      "recent_value": -2.271,
+      "recent_games": 5,
+      "usual_value": -3.0525,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Chet Holmgren",
+      "status": "IL",
+      "recent_value": -2.1566,
+      "recent_games": 5,
+      "usual_value": -3.0991,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Derrick White",
+      "status": "healthy",
+      "recent_value": 9.0694,
+      "recent_games": 5,
+      "usual_value": 7.4792,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Devin Vassell",
+      "status": "healthy",
+      "recent_value": 9.5413,
+      "recent_games": 5,
+      "usual_value": 7.0077,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Jrue Holiday",
+      "status": "O",
+      "recent_value": -0.5449,
+      "recent_games": 5,
+      "usual_value": -0.9988,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Keegan Murray",
+      "status": "Q",
+      "recent_value": 4.5018,
+      "recent_games": 5,
+      "usual_value": 3.2895,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Khaman Maluach",
+      "status": "healthy",
+      "recent_value": 3.8281,
+      "recent_games": 5,
+      "usual_value": 1.774,
+      "usual_games": 70
+    },
+    {
+      "team_id": "t.15",
+      "name": "Matas Buzelis",
+      "status": "healthy",
+      "recent_value": 7.9405,
+      "recent_games": 5,
+      "usual_value": 6.7772,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Meleek Thomas",
+      "status": "healthy",
+      "recent_value": 2.2883,
+      "recent_games": 5,
+      "usual_value": 2.3776,
+      "usual_games": 20
+    },
+    {
+      "team_id": "t.15",
+      "name": "OG Anunoby",
+      "status": "healthy",
+      "recent_value": 7.4694,
+      "recent_games": 5,
+      "usual_value": 5.2677,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Rudy Gobert",
+      "status": "healthy",
+      "recent_value": 6.5003,
+      "recent_games": 5,
+      "usual_value": 3.7522,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.15",
+      "name": "Tari Eason",
+      "status": "healthy",
+      "recent_value": 7.4445,
+      "recent_games": 5,
+      "usual_value": 5.1649,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Aaron Wiggins",
+      "status": "healthy",
+      "recent_value": 5.8217,
+      "recent_games": 5,
+      "usual_value": 4.6198,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Buddy Hield",
+      "status": "healthy",
+      "recent_value": 6.6027,
+      "recent_games": 5,
+      "usual_value": 3.9605,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Cade Cunningham",
+      "status": "IL",
+      "recent_value": -1.4724,
+      "recent_games": 5,
+      "usual_value": -2.2609,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Dejounte Murray",
+      "status": "healthy",
+      "recent_value": 1.0974,
+      "recent_games": 5,
+      "usual_value": 2.9947,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Duncan Robinson",
+      "status": "healthy",
+      "recent_value": 2.8482,
+      "recent_games": 5,
+      "usual_value": 4.9523,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "John Collins",
+      "status": "healthy",
+      "recent_value": 4.563,
+      "recent_games": 5,
+      "usual_value": 5.2612,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Julian Champagnie",
+      "status": "healthy",
+      "recent_value": 6.7552,
+      "recent_games": 5,
+      "usual_value": 6.3068,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Kawhi Leonard",
+      "status": "IL",
+      "recent_value": -2.4144,
+      "recent_games": 5,
+      "usual_value": -2.7868,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Kel'el Ware",
+      "status": "healthy",
+      "recent_value": 11.5936,
+      "recent_games": 5,
+      "usual_value": 7.1017,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Kyrie Irving",
+      "status": "Q",
+      "recent_value": 5.3447,
+      "recent_games": 5,
+      "usual_value": 6.5823,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Matisse Thybulle",
+      "status": "healthy",
+      "recent_value": 3.1335,
+      "recent_games": 5,
+      "usual_value": 5.1014,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.16",
+      "name": "Toumani Camara",
+      "status": "healthy",
+      "recent_value": 9.0349,
+      "recent_games": 5,
+      "usual_value": 6.4582,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Brandon Ingram",
+      "status": "healthy",
+      "recent_value": 5.917,
+      "recent_games": 5,
+      "usual_value": 4.5128,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Cameron Boozer",
+      "status": "O",
+      "recent_value": 0.1406,
+      "recent_games": 5,
+      "usual_value": -1.2534,
+      "usual_games": 16
+    },
+    {
+      "team_id": "t.17",
+      "name": "Cameron Johnson",
+      "status": "healthy",
+      "recent_value": 5.6112,
+      "recent_games": 5,
+      "usual_value": 4.7557,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Cason Wallace",
+      "status": "O",
+      "recent_value": -2.5321,
+      "recent_games": 5,
+      "usual_value": -2.9283,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Isaiah Jackson",
+      "status": "healthy",
+      "recent_value": 4.3195,
+      "recent_games": 5,
+      "usual_value": 3.1938,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Jalen Williams",
+      "status": "IL",
+      "recent_value": -2.7955,
+      "recent_games": 5,
+      "usual_value": -3.7064,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Jamal Murray",
+      "status": "healthy",
+      "recent_value": 10.6514,
+      "recent_games": 5,
+      "usual_value": 12.2588,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Jayson Tatum",
+      "status": "healthy",
+      "recent_value": 9.8371,
+      "recent_games": 5,
+      "usual_value": 9.9491,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Max Strus",
+      "status": "healthy",
+      "recent_value": 2.8249,
+      "recent_games": 5,
+      "usual_value": 2.3078,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Paul George",
+      "status": "Q",
+      "recent_value": 2.5938,
+      "recent_games": 5,
+      "usual_value": 5.6731,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.17",
+      "name": "Quentin Grimes",
+      "status": "healthy",
+      "recent_value": 2.5973,
+      "recent_games": 5,
+      "usual_value": 3.2116,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "AJ Dybantsa",
+      "status": "healthy",
+      "recent_value": 6.8594,
+      "recent_games": 5,
+      "usual_value": 5.036,
+      "usual_games": 21
+    },
+    {
+      "team_id": "t.18",
+      "name": "Aaron Gordon",
+      "status": "healthy",
+      "recent_value": 4.7484,
+      "recent_games": 5,
+      "usual_value": 4.0495,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Andrew Wiggins",
+      "status": "healthy",
+      "recent_value": 4.5229,
+      "recent_games": 5,
+      "usual_value": 4.8569,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Grayson Allen",
+      "status": "healthy",
+      "recent_value": 5.2194,
+      "recent_games": 5,
+      "usual_value": 5.2964,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Jalen Brunson",
+      "status": "healthy",
+      "recent_value": 7.2825,
+      "recent_games": 5,
+      "usual_value": 8.0689,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Joel Embiid",
+      "status": "healthy",
+      "recent_value": 8.6322,
+      "recent_games": 5,
+      "usual_value": 7.6349,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Kelly Oubre Jr.",
+      "status": "healthy",
+      "recent_value": 8.0139,
+      "recent_games": 5,
+      "usual_value": 5.6839,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Nikola Vučević",
+      "status": "healthy",
+      "recent_value": -1.2251,
+      "recent_games": 5,
+      "usual_value": 1.6932,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Stephen Curry",
+      "status": "healthy",
+      "recent_value": 5.1932,
+      "recent_games": 5,
+      "usual_value": 9.0525,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Ty Jerome",
+      "status": "IL",
+      "recent_value": -2.3458,
+      "recent_games": 5,
+      "usual_value": -2.451,
+      "usual_games": 82
+    },
+    {
+      "team_id": "t.18",
+      "name": "Yaxel Lendeborg",
+      "status": "healthy",
+      "recent_value": 9.9852,
+      "recent_games": 5,
+      "usual_value": 7.9453,
+      "usual_games": 24
+    }
+  ]
+}

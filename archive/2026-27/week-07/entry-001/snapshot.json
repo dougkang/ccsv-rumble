@@ -1,0 +1,8316 @@
+{
+  "acquired_at": "2026-12-14T07:08:49.617915+00:00",
+  "category_totals": {
+    "t.01": {
+      "ast": 188,
+      "blk": 28,
+      "fga": 415,
+      "fgm": 189,
+      "fta": 147,
+      "ftm": 99,
+      "games_played": 0,
+      "pts": 532,
+      "reb": 224,
+      "stl": 39,
+      "to": 85,
+      "tpm": 55
+    },
+    "t.02": {
+      "ast": 123,
+      "blk": 22,
+      "fga": 453,
+      "fgm": 204,
+      "fta": 124,
+      "ftm": 99,
+      "games_played": 0,
+      "pts": 560,
+      "reb": 168,
+      "stl": 34,
+      "to": 75,
+      "tpm": 53
+    },
+    "t.03": {
+      "ast": 132,
+      "blk": 19,
+      "fga": 463,
+      "fgm": 206,
+      "fta": 179,
+      "ftm": 145,
+      "games_played": 0,
+      "pts": 619,
+      "reb": 216,
+      "stl": 39,
+      "to": 68,
+      "tpm": 62
+    },
+    "t.04": {
+      "ast": 141,
+      "blk": 25,
+      "fga": 440,
+      "fgm": 236,
+      "fta": 128,
+      "ftm": 100,
+      "games_played": 0,
+      "pts": 625,
+      "reb": 165,
+      "stl": 32,
+      "to": 66,
+      "tpm": 53
+    },
+    "t.05": {
+      "ast": 79,
+      "blk": 4,
+      "fga": 394,
+      "fgm": 185,
+      "fta": 59,
+      "ftm": 50,
+      "games_played": 0,
+      "pts": 496,
+      "reb": 132,
+      "stl": 29,
+      "to": 64,
+      "tpm": 76
+    },
+    "t.06": {
+      "ast": 134,
+      "blk": 25,
+      "fga": 487,
+      "fgm": 230,
+      "fta": 182,
+      "ftm": 135,
+      "games_played": 0,
+      "pts": 670,
+      "reb": 233,
+      "stl": 43,
+      "to": 79,
+      "tpm": 75
+    },
+    "t.07": {
+      "ast": 208,
+      "blk": 32,
+      "fga": 649,
+      "fgm": 302,
+      "fta": 171,
+      "ftm": 150,
+      "games_played": 0,
+      "pts": 833,
+      "reb": 249,
+      "stl": 54,
+      "to": 113,
+      "tpm": 79
+    },
+    "t.08": {
+      "ast": 127,
+      "blk": 21,
+      "fga": 528,
+      "fgm": 249,
+      "fta": 168,
+      "ftm": 139,
+      "games_played": 0,
+      "pts": 721,
+      "reb": 238,
+      "stl": 58,
+      "to": 61,
+      "tpm": 84
+    },
+    "t.09": {
+      "ast": 158,
+      "blk": 17,
+      "fga": 464,
+      "fgm": 238,
+      "fta": 139,
+      "ftm": 106,
+      "games_played": 0,
+      "pts": 627,
+      "reb": 239,
+      "stl": 33,
+      "to": 96,
+      "tpm": 45
+    },
+    "t.10": {
+      "ast": 141,
+      "blk": 23,
+      "fga": 456,
+      "fgm": 231,
+      "fta": 116,
+      "ftm": 96,
+      "games_played": 0,
+      "pts": 625,
+      "reb": 268,
+      "stl": 34,
+      "to": 79,
+      "tpm": 67
+    },
+    "t.11": {
+      "ast": 154,
+      "blk": 23,
+      "fga": 434,
+      "fgm": 211,
+      "fta": 113,
+      "ftm": 91,
+      "games_played": 0,
+      "pts": 587,
+      "reb": 254,
+      "stl": 36,
+      "to": 104,
+      "tpm": 74
+    },
+    "t.12": {
+      "ast": 136,
+      "blk": 30,
+      "fga": 364,
+      "fgm": 195,
+      "fta": 126,
+      "ftm": 103,
+      "games_played": 0,
+      "pts": 527,
+      "reb": 237,
+      "stl": 29,
+      "to": 61,
+      "tpm": 34
+    },
+    "t.13": {
+      "ast": 140,
+      "blk": 36,
+      "fga": 538,
+      "fgm": 274,
+      "fta": 132,
+      "ftm": 105,
+      "games_played": 0,
+      "pts": 734,
+      "reb": 228,
+      "stl": 36,
+      "to": 73,
+      "tpm": 81
+    },
+    "t.14": {
+      "ast": 224,
+      "blk": 19,
+      "fga": 475,
+      "fgm": 220,
+      "fta": 119,
+      "ftm": 91,
+      "games_played": 0,
+      "pts": 585,
+      "reb": 239,
+      "stl": 48,
+      "to": 96,
+      "tpm": 54
+    },
+    "t.15": {
+      "ast": 118,
+      "blk": 41,
+      "fga": 395,
+      "fgm": 175,
+      "fta": 90,
+      "ftm": 69,
+      "games_played": 0,
+      "pts": 486,
+      "reb": 210,
+      "stl": 41,
+      "to": 51,
+      "tpm": 67
+    },
+    "t.16": {
+      "ast": 77,
+      "blk": 24,
+      "fga": 418,
+      "fgm": 180,
+      "fta": 82,
+      "ftm": 67,
+      "games_played": 0,
+      "pts": 505,
+      "reb": 177,
+      "stl": 43,
+      "to": 39,
+      "tpm": 78
+    },
+    "t.17": {
+      "ast": 130,
+      "blk": 20,
+      "fga": 404,
+      "fgm": 177,
+      "fta": 130,
+      "ftm": 107,
+      "games_played": 0,
+      "pts": 526,
+      "reb": 143,
+      "stl": 33,
+      "to": 67,
+      "tpm": 65
+    },
+    "t.18": {
+      "ast": 139,
+      "blk": 24,
+      "fga": 497,
+      "fgm": 221,
+      "fta": 137,
+      "ftm": 108,
+      "games_played": 0,
+      "pts": 616,
+      "reb": 193,
+      "stl": 40,
+      "to": 73,
+      "tpm": 66
+    }
+  },
+  "completed_scored_weeks": 0,
+  "entry_id": "entry-001",
+  "matchups": [
+    {
+      "away_team_id": "t.06",
+      "home_team_id": "t.01",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.14",
+      "home_team_id": "t.02",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.18",
+      "home_team_id": "t.03",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.11",
+      "home_team_id": "t.04",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.15",
+      "home_team_id": "t.05",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.17",
+      "home_team_id": "t.07",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.13",
+      "home_team_id": "t.08",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.16",
+      "home_team_id": "t.09",
+      "week": 7
+    },
+    {
+      "away_team_id": "t.12",
+      "home_team_id": "t.10",
+      "week": 7
+    }
+  ],
+  "player_form": [
+    {
+      "player_name": "Alex Caruso",
+      "recent_games": 5,
+      "recent_value": 5.0464,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 3.9489
+    },
+    {
+      "player_name": "Alex Sarr",
+      "recent_games": 5,
+      "recent_value": 5.4871,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 6.4375
+    },
+    {
+      "player_name": "Andrew Nembhard",
+      "recent_games": 5,
+      "recent_value": 3.8118,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 4.6064
+    },
+    {
+      "player_name": "Anthony Black",
+      "recent_games": 5,
+      "recent_value": 5.3197,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 5.7708
+    },
+    {
+      "player_name": "Cedric Coward",
+      "recent_games": 5,
+      "recent_value": 8.1707,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 8.0834
+    },
+    {
+      "player_name": "Devin Booker",
+      "recent_games": 5,
+      "recent_value": 5.2611,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 7.6211
+    },
+    {
+      "player_name": "Fred VanVleet",
+      "recent_games": 5,
+      "recent_value": 6.4006,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 5.998
+    },
+    {
+      "player_name": "Giannis Antetokounmpo",
+      "recent_games": 5,
+      "recent_value": 9.9158,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 9.5777
+    },
+    {
+      "player_name": "Jerami Grant",
+      "recent_games": 5,
+      "recent_value": 0.9333,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 1.159
+    },
+    {
+      "player_name": "Nolan Traore",
+      "recent_games": 5,
+      "recent_value": -2.6751,
+      "status": "IL",
+      "team_id": "t.01",
+      "usual_games": 70,
+      "usual_value": -3.4728
+    },
+    {
+      "player_name": "Walker Kessler",
+      "recent_games": 5,
+      "recent_value": 7.7924,
+      "status": "healthy",
+      "team_id": "t.01",
+      "usual_games": 82,
+      "usual_value": 8.8234
+    },
+    {
+      "player_name": "Ayo Dosunmu",
+      "recent_games": 5,
+      "recent_value": 4.9837,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 7.5577
+    },
+    {
+      "player_name": "Brook Lopez",
+      "recent_games": 5,
+      "recent_value": 7.1804,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 6.2394
+    },
+    {
+      "player_name": "Christian Braun",
+      "recent_games": 5,
+      "recent_value": 4.6303,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 6.573
+    },
+    {
+      "player_name": "Daniss Jenkins",
+      "recent_games": 5,
+      "recent_value": 5.942,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 5.1961
+    },
+    {
+      "player_name": "De'Andre Hunter",
+      "recent_games": 5,
+      "recent_value": 3.9518,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 3.8151
+    },
+    {
+      "player_name": "Derik Queen",
+      "recent_games": 5,
+      "recent_value": 7.7002,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 5.3305
+    },
+    {
+      "player_name": "Evan Mobley",
+      "recent_games": 5,
+      "recent_value": 3.3581,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 5.8046
+    },
+    {
+      "player_name": "Jaren Jackson Jr.",
+      "recent_games": 5,
+      "recent_value": -2.4275,
+      "status": "IL",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": -3.1482
+    },
+    {
+      "player_name": "Kevin Huerter",
+      "recent_games": 5,
+      "recent_value": 3.8081,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 3.6527
+    },
+    {
+      "player_name": "Kon Knueppel",
+      "recent_games": 5,
+      "recent_value": -2.9121,
+      "status": "IL",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": -3.2522
+    },
+    {
+      "player_name": "Payton Pritchard",
+      "recent_games": 5,
+      "recent_value": 5.8432,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 5.5308
+    },
+    {
+      "player_name": "Shai Gilgeous-Alexander",
+      "recent_games": 5,
+      "recent_value": 10.5971,
+      "status": "healthy",
+      "team_id": "t.02",
+      "usual_games": 82,
+      "usual_value": 11.7574
+    },
+    {
+      "player_name": "Bam Adebayo",
+      "recent_games": 5,
+      "recent_value": 8.0754,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 9.7867
+    },
+    {
+      "player_name": "Brandon Miller",
+      "recent_games": 5,
+      "recent_value": 7.2348,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 6.0695
+    },
+    {
+      "player_name": "CJ McCollum",
+      "recent_games": 5,
+      "recent_value": -2.1731,
+      "status": "IL",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": -3.1797
+    },
+    {
+      "player_name": "Josh Hart",
+      "recent_games": 5,
+      "recent_value": 5.6943,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 4.9375
+    },
+    {
+      "player_name": "Luka Dončić",
+      "recent_games": 5,
+      "recent_value": 7.241,
+      "status": "Q",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 8.5037
+    },
+    {
+      "player_name": "Nickeil Alexander-Walker",
+      "recent_games": 5,
+      "recent_value": 7.3857,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 8.0111
+    },
+    {
+      "player_name": "Pelle Larsson",
+      "recent_games": 5,
+      "recent_value": -0.4449,
+      "status": "O",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": -0.974
+    },
+    {
+      "player_name": "Peyton Watson",
+      "recent_games": 5,
+      "recent_value": 4.448,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 4.7974
+    },
+    {
+      "player_name": "Sandro Mamukelashvili",
+      "recent_games": 5,
+      "recent_value": 4.5489,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 3.9617
+    },
+    {
+      "player_name": "Tre Jones",
+      "recent_games": 5,
+      "recent_value": 5.347,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 4.3352
+    },
+    {
+      "player_name": "Zach Edey",
+      "recent_games": 5,
+      "recent_value": 2.3272,
+      "status": "healthy",
+      "team_id": "t.03",
+      "usual_games": 82,
+      "usual_value": 3.2171
+    },
+    {
+      "player_name": "Aaron Nesmith",
+      "recent_games": 5,
+      "recent_value": 6.4552,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 3.2051
+    },
+    {
+      "player_name": "Donovan Clingan",
+      "recent_games": 5,
+      "recent_value": 8.6125,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 9.952
+    },
+    {
+      "player_name": "Donovan Mitchell",
+      "recent_games": 5,
+      "recent_value": 9.7623,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 10.191
+    },
+    {
+      "player_name": "Kevin Durant",
+      "recent_games": 5,
+      "recent_value": 7.946,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 9.2769
+    },
+    {
+      "player_name": "Keyonte George",
+      "recent_games": 5,
+      "recent_value": 6.5465,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 7.0978
+    },
+    {
+      "player_name": "Kyshawn George",
+      "recent_games": 5,
+      "recent_value": 11.654,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 8.7554
+    },
+    {
+      "player_name": "Mikal Bridges",
+      "recent_games": 5,
+      "recent_value": 10.0855,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 5.4264
+    },
+    {
+      "player_name": "Myles Turner",
+      "recent_games": 5,
+      "recent_value": 0.1444,
+      "status": "O",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": -1.2327
+    },
+    {
+      "player_name": "Saddiq Bey",
+      "recent_games": 5,
+      "recent_value": 6.0185,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 6.286
+    },
+    {
+      "player_name": "Zion Williamson",
+      "recent_games": 5,
+      "recent_value": 12.2669,
+      "status": "healthy",
+      "team_id": "t.04",
+      "usual_games": 82,
+      "usual_value": 7.7681
+    },
+    {
+      "player_name": "Dillon Brooks",
+      "recent_games": 5,
+      "recent_value": 6.5188,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 4.3673
+    },
+    {
+      "player_name": "Ja Morant",
+      "recent_games": 5,
+      "recent_value": 3.0846,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 3.5756
+    },
+    {
+      "player_name": "Jaden McDaniels",
+      "recent_games": 5,
+      "recent_value": 5.1638,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 7.9718
+    },
+    {
+      "player_name": "Jaime Jaquez Jr.",
+      "recent_games": 5,
+      "recent_value": 6.175,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 4.0579
+    },
+    {
+      "player_name": "Jaylen Brown",
+      "recent_games": 5,
+      "recent_value": -2.1927,
+      "status": "IL",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": -2.9911
+    },
+    {
+      "player_name": "Jordan Poole",
+      "recent_games": 5,
+      "recent_value": 2.8888,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 3.4697
+    },
+    {
+      "player_name": "Kenrich Williams",
+      "recent_games": 5,
+      "recent_value": 4.8434,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 3.2914
+    },
+    {
+      "player_name": "Kyle Kuzma",
+      "recent_games": 5,
+      "recent_value": 0.1618,
+      "status": "O",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": -1.1328
+    },
+    {
+      "player_name": "LaMelo Ball",
+      "recent_games": 5,
+      "recent_value": -1.9972,
+      "status": "IL",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": -2.8993
+    },
+    {
+      "player_name": "Scoot Henderson",
+      "recent_games": 5,
+      "recent_value": 5.9271,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 2.0153
+    },
+    {
+      "player_name": "Terrence Shannon Jr",
+      "recent_games": 5,
+      "recent_value": -1.8305,
+      "status": "IL",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": -3.2602
+    },
+    {
+      "player_name": "Tristan da Silva",
+      "recent_games": 5,
+      "recent_value": 6.242,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 5.0587
+    },
+    {
+      "player_name": "Zach LaVine",
+      "recent_games": 5,
+      "recent_value": 1.8202,
+      "status": "healthy",
+      "team_id": "t.05",
+      "usual_games": 82,
+      "usual_value": 0.4856
+    },
+    {
+      "player_name": "Aday Mara",
+      "recent_games": 5,
+      "recent_value": 5.4074,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 19,
+      "usual_value": 3.2655
+    },
+    {
+      "player_name": "Caleb Wilson",
+      "recent_games": 5,
+      "recent_value": -2.5898,
+      "status": "IL",
+      "team_id": "t.06",
+      "usual_games": 10,
+      "usual_value": -3.4848
+    },
+    {
+      "player_name": "Deni Avdija",
+      "recent_games": 5,
+      "recent_value": 11.1685,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 8.2632
+    },
+    {
+      "player_name": "Franz Wagner",
+      "recent_games": 5,
+      "recent_value": 0.234,
+      "status": "IL",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": -0.772
+    },
+    {
+      "player_name": "Jalen Green",
+      "recent_games": 5,
+      "recent_value": 2.4929,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 1.7705
+    },
+    {
+      "player_name": "Jared McCain",
+      "recent_games": 5,
+      "recent_value": 6.1073,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 2.9914
+    },
+    {
+      "player_name": "Keaton Wagler",
+      "recent_games": 5,
+      "recent_value": 2.3983,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 23,
+      "usual_value": 1.5183
+    },
+    {
+      "player_name": "Reed Sheppard",
+      "recent_games": 5,
+      "recent_value": 5.7972,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 4.7211
+    },
+    {
+      "player_name": "Rui Hachimura",
+      "recent_games": 5,
+      "recent_value": 6.9742,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 3.9801
+    },
+    {
+      "player_name": "Stephon Castle",
+      "recent_games": 5,
+      "recent_value": 11.2387,
+      "status": "healthy",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 7.0369
+    },
+    {
+      "player_name": "Tyrese Haliburton",
+      "recent_games": 5,
+      "recent_value": 5.601,
+      "status": "Q",
+      "team_id": "t.06",
+      "usual_games": 82,
+      "usual_value": 5.2461
+    },
+    {
+      "player_name": "Ace Bailey",
+      "recent_games": 5,
+      "recent_value": 8.4042,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 6.6672
+    },
+    {
+      "player_name": "Charles Bassey",
+      "recent_games": 5,
+      "recent_value": 5.3371,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 3.1695
+    },
+    {
+      "player_name": "Coby White",
+      "recent_games": 5,
+      "recent_value": 7.2783,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 4.4741
+    },
+    {
+      "player_name": "Cooper Flagg",
+      "recent_games": 5,
+      "recent_value": 15.0875,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 12.1405
+    },
+    {
+      "player_name": "Danny Wolf",
+      "recent_games": 5,
+      "recent_value": 7.5886,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 75,
+      "usual_value": 3.8151
+    },
+    {
+      "player_name": "Jeremiah Fears",
+      "recent_games": 5,
+      "recent_value": 6.4922,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 5.3786
+    },
+    {
+      "player_name": "Josh Giddey",
+      "recent_games": 5,
+      "recent_value": 5.5802,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 4.7039
+    },
+    {
+      "player_name": "Julius Randle",
+      "recent_games": 5,
+      "recent_value": 9.476,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 7.0792
+    },
+    {
+      "player_name": "Onyeka Okongwu",
+      "recent_games": 5,
+      "recent_value": 9.1259,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 8.4886
+    },
+    {
+      "player_name": "Scottie Barnes",
+      "recent_games": 5,
+      "recent_value": 13.5153,
+      "status": "healthy",
+      "team_id": "t.07",
+      "usual_games": 82,
+      "usual_value": 10.0461
+    },
+    {
+      "player_name": "Brandin Podziemski",
+      "recent_games": 5,
+      "recent_value": 9.3239,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 7.0437
+    },
+    {
+      "player_name": "Collin Murray-Boyles",
+      "recent_games": 5,
+      "recent_value": 4.3087,
+      "status": "Q",
+      "team_id": "t.08",
+      "usual_games": 77,
+      "usual_value": 2.7584
+    },
+    {
+      "player_name": "Darius Acuff Jr.",
+      "recent_games": 5,
+      "recent_value": 10.4141,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 23,
+      "usual_value": 6.9865
+    },
+    {
+      "player_name": "Donte DiVincenzo",
+      "recent_games": 5,
+      "recent_value": -2.9942,
+      "status": "IL",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": -3.8291
+    },
+    {
+      "player_name": "Landry Shamet",
+      "recent_games": 5,
+      "recent_value": 4.4081,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 2.9427
+    },
+    {
+      "player_name": "Michael Porter Jr.",
+      "recent_games": 5,
+      "recent_value": 10.649,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 8.0749
+    },
+    {
+      "player_name": "Moussa Diabaté",
+      "recent_games": 5,
+      "recent_value": 6.922,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 6.0168
+    },
+    {
+      "player_name": "Paul Reed",
+      "recent_games": 5,
+      "recent_value": -1.6964,
+      "status": "IL",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": -2.6449
+    },
+    {
+      "player_name": "Shaedon Sharpe",
+      "recent_games": 5,
+      "recent_value": -3.317,
+      "status": "IL",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": -3.9745
+    },
+    {
+      "player_name": "Trey Murphy III",
+      "recent_games": 5,
+      "recent_value": 6.9023,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 7.3111
+    },
+    {
+      "player_name": "Tyrese Maxey",
+      "recent_games": 5,
+      "recent_value": 8.2364,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 10.1008
+    },
+    {
+      "player_name": "Wendell Carter Jr.",
+      "recent_games": 5,
+      "recent_value": 5.9094,
+      "status": "healthy",
+      "team_id": "t.08",
+      "usual_games": 82,
+      "usual_value": 6.144
+    },
+    {
+      "player_name": "Ajay Mitchell",
+      "recent_games": 5,
+      "recent_value": 7.2292,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 5.5946
+    },
+    {
+      "player_name": "Amen Thompson",
+      "recent_games": 5,
+      "recent_value": 5.8925,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 7.2406
+    },
+    {
+      "player_name": "Darius Garland",
+      "recent_games": 5,
+      "recent_value": 6.5134,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 6.3017
+    },
+    {
+      "player_name": "Dominick Barlow",
+      "recent_games": 5,
+      "recent_value": 4.5354,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 2.7209
+    },
+    {
+      "player_name": "Jabari Smith Jr.",
+      "recent_games": 5,
+      "recent_value": 8.2436,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 8.3742
+    },
+    {
+      "player_name": "Jalen Johnson",
+      "recent_games": 5,
+      "recent_value": 1.2288,
+      "status": "O",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 2.9848
+    },
+    {
+      "player_name": "Jarrett Allen",
+      "recent_games": 5,
+      "recent_value": 5.3455,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 6.5204
+    },
+    {
+      "player_name": "Jusuf Nurkić",
+      "recent_games": 5,
+      "recent_value": 3.5948,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 4.1836
+    },
+    {
+      "player_name": "Maxime Raynaud",
+      "recent_games": 5,
+      "recent_value": 1.0976,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 77,
+      "usual_value": 2.012
+    },
+    {
+      "player_name": "Paolo Banchero",
+      "recent_games": 5,
+      "recent_value": -2.3773,
+      "status": "IL",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": -3.2593
+    },
+    {
+      "player_name": "Ryan Rollins",
+      "recent_games": 5,
+      "recent_value": 5.2933,
+      "status": "healthy",
+      "team_id": "t.09",
+      "usual_games": 82,
+      "usual_value": 4.9172
+    },
+    {
+      "player_name": "Bones Hyland",
+      "recent_games": 5,
+      "recent_value": 9.1226,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 4.8656
+    },
+    {
+      "player_name": "Caleb Martin",
+      "recent_games": 5,
+      "recent_value": 3.3858,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 0.8035
+    },
+    {
+      "player_name": "Cam Spencer",
+      "recent_games": 5,
+      "recent_value": 8.9596,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 7.0945
+    },
+    {
+      "player_name": "De'Aaron Fox",
+      "recent_games": 5,
+      "recent_value": 1.701,
+      "status": "O",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 1.2051
+    },
+    {
+      "player_name": "Domantas Sabonis",
+      "recent_games": 5,
+      "recent_value": 3.4571,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 6.0073
+    },
+    {
+      "player_name": "Isaiah Hartenstein",
+      "recent_games": 5,
+      "recent_value": 5.6257,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 5.7922
+    },
+    {
+      "player_name": "Jonathan Kuminga",
+      "recent_games": 5,
+      "recent_value": 7.2233,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 4.6111
+    },
+    {
+      "player_name": "Lauri Markkanen",
+      "recent_games": 5,
+      "recent_value": 4.9532,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 4.9321
+    },
+    {
+      "player_name": "Miles Bridges",
+      "recent_games": 5,
+      "recent_value": 7.9897,
+      "status": "healthy",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 7.7124
+    },
+    {
+      "player_name": "Victor Wembanyama",
+      "recent_games": 5,
+      "recent_value": 15.2278,
+      "status": "Q",
+      "team_id": "t.10",
+      "usual_games": 82,
+      "usual_value": 16.579
+    },
+    {
+      "player_name": "Ausar Thompson",
+      "recent_games": 5,
+      "recent_value": 10.0851,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 8.3446
+    },
+    {
+      "player_name": "Derrick Jones Jr.",
+      "recent_games": 5,
+      "recent_value": 6.5983,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 5.0667
+    },
+    {
+      "player_name": "Jalen Duren",
+      "recent_games": 5,
+      "recent_value": -2.4727,
+      "status": "IL",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": -3.0376
+    },
+    {
+      "player_name": "Jalen Suggs",
+      "recent_games": 5,
+      "recent_value": 5.2698,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 4.5535
+    },
+    {
+      "player_name": "James Harden",
+      "recent_games": 5,
+      "recent_value": 7.7754,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 8.3003
+    },
+    {
+      "player_name": "Jaylen Wells",
+      "recent_games": 5,
+      "recent_value": 3.2156,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 4.0584
+    },
+    {
+      "player_name": "Justin Champagnie",
+      "recent_games": 5,
+      "recent_value": -2.5479,
+      "status": "IL",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": -3.3572
+    },
+    {
+      "player_name": "Mikel Brown Jr.",
+      "recent_games": 5,
+      "recent_value": 5.7096,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 19,
+      "usual_value": 2.988
+    },
+    {
+      "player_name": "Naz Reid",
+      "recent_games": 5,
+      "recent_value": 6.9002,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 6.2188
+    },
+    {
+      "player_name": "Neemias Queta",
+      "recent_games": 5,
+      "recent_value": 1.4009,
+      "status": "Q",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 3.8103
+    },
+    {
+      "player_name": "Nikola Jokić",
+      "recent_games": 5,
+      "recent_value": 11.8183,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 15.2376
+    },
+    {
+      "player_name": "P.J. Washington",
+      "recent_games": 5,
+      "recent_value": 6.1333,
+      "status": "healthy",
+      "team_id": "t.11",
+      "usual_games": 82,
+      "usual_value": 6.2018
+    },
+    {
+      "player_name": "Darryn Peterson",
+      "recent_games": 5,
+      "recent_value": 8.8628,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 26,
+      "usual_value": 6.4584
+    },
+    {
+      "player_name": "Ivica Zubac",
+      "recent_games": 5,
+      "recent_value": 3.8891,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 3.426
+    },
+    {
+      "player_name": "Jakob Poeltl",
+      "recent_games": 5,
+      "recent_value": 6.8963,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 5.0212
+    },
+    {
+      "player_name": "Jaxson Hayes",
+      "recent_games": 5,
+      "recent_value": 6.089,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 3.6603
+    },
+    {
+      "player_name": "Karl-Anthony Towns",
+      "recent_games": 5,
+      "recent_value": 11.0005,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 10.6883
+    },
+    {
+      "player_name": "Keldon Johnson",
+      "recent_games": 5,
+      "recent_value": -1.907,
+      "status": "IL",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": -2.8027
+    },
+    {
+      "player_name": "Norman Powell",
+      "recent_games": 5,
+      "recent_value": -1.8397,
+      "status": "IL",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": -2.7952
+    },
+    {
+      "player_name": "RJ Barrett",
+      "recent_games": 5,
+      "recent_value": 4.0839,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 2.0425
+    },
+    {
+      "player_name": "Tobias Harris",
+      "recent_games": 5,
+      "recent_value": -2.1402,
+      "status": "O",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": -2.8934
+    },
+    {
+      "player_name": "Trae Young",
+      "recent_games": 5,
+      "recent_value": 9.1427,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 7.1618
+    },
+    {
+      "player_name": "VJ Edgecombe",
+      "recent_games": 5,
+      "recent_value": 8.2427,
+      "status": "healthy",
+      "team_id": "t.12",
+      "usual_games": 82,
+      "usual_value": 8.2078
+    },
+    {
+      "player_name": "Anthony Davis",
+      "recent_games": 5,
+      "recent_value": 13.8792,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 11.8338
+    },
+    {
+      "player_name": "Daniel Gafford",
+      "recent_games": 5,
+      "recent_value": 8.9421,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 6.545
+    },
+    {
+      "player_name": "Day'Ron Sharpe",
+      "recent_games": 5,
+      "recent_value": 7.8488,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 6.8023
+    },
+    {
+      "player_name": "Desmond Bane",
+      "recent_games": 5,
+      "recent_value": 8.4959,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 8.5176
+    },
+    {
+      "player_name": "Dylan Harper",
+      "recent_games": 5,
+      "recent_value": 3.8872,
+      "status": "Q",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 4.5385
+    },
+    {
+      "player_name": "Klay Thompson",
+      "recent_games": 5,
+      "recent_value": 5.794,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 5.3001
+    },
+    {
+      "player_name": "LeBron James",
+      "recent_games": 5,
+      "recent_value": 7.853,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 7.8804
+    },
+    {
+      "player_name": "Nic Claxton",
+      "recent_games": 5,
+      "recent_value": 0.9567,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 3.0012
+    },
+    {
+      "player_name": "Pascal Siakam",
+      "recent_games": 5,
+      "recent_value": 9.4394,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 7.7879
+    },
+    {
+      "player_name": "Tyler Herro",
+      "recent_games": 5,
+      "recent_value": 7.0642,
+      "status": "healthy",
+      "team_id": "t.13",
+      "usual_games": 82,
+      "usual_value": 7.5679
+    },
+    {
+      "player_name": "Alperen Sengun",
+      "recent_games": 5,
+      "recent_value": 10.1411,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 10.1571
+    },
+    {
+      "player_name": "Austin Reaves",
+      "recent_games": 5,
+      "recent_value": 7.3847,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 7.7048
+    },
+    {
+      "player_name": "Damian Lillard",
+      "recent_games": 5,
+      "recent_value": -1.9814,
+      "status": "IL",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": -3.06
+    },
+    {
+      "player_name": "Davion Mitchell",
+      "recent_games": 5,
+      "recent_value": 6.8147,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 7.1691
+    },
+    {
+      "player_name": "Dyson Daniels",
+      "recent_games": 5,
+      "recent_value": 5.6141,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 7.9979
+    },
+    {
+      "player_name": "Goga Bitadze",
+      "recent_games": 5,
+      "recent_value": 5.1368,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 2.0276
+    },
+    {
+      "player_name": "Immanuel Quickley",
+      "recent_games": 5,
+      "recent_value": 8.6259,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 6.9726
+    },
+    {
+      "player_name": "Isaiah Joe",
+      "recent_games": 5,
+      "recent_value": 8.5761,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 5.0048
+    },
+    {
+      "player_name": "Jalen Smith",
+      "recent_games": 5,
+      "recent_value": 5.1134,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 6.6755
+    },
+    {
+      "player_name": "Jimmy Butler III",
+      "recent_games": 5,
+      "recent_value": -2.3894,
+      "status": "IL",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": -3.4322
+    },
+    {
+      "player_name": "Joan Beringer",
+      "recent_games": 5,
+      "recent_value": 0.4383,
+      "status": "O",
+      "team_id": "t.14",
+      "usual_games": 64,
+      "usual_value": -1.692
+    },
+    {
+      "player_name": "Kevin Porter Jr.",
+      "recent_games": 5,
+      "recent_value": 2.3933,
+      "status": "healthy",
+      "team_id": "t.14",
+      "usual_games": 82,
+      "usual_value": 3.9585
+    },
+    {
+      "player_name": "Anthony Edwards",
+      "recent_games": 5,
+      "recent_value": -2.271,
+      "status": "IL",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": -3.0525
+    },
+    {
+      "player_name": "Chet Holmgren",
+      "recent_games": 5,
+      "recent_value": -2.1566,
+      "status": "IL",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": -3.0991
+    },
+    {
+      "player_name": "Derrick White",
+      "recent_games": 5,
+      "recent_value": 9.0694,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 7.4792
+    },
+    {
+      "player_name": "Devin Vassell",
+      "recent_games": 5,
+      "recent_value": 9.5413,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 7.0077
+    },
+    {
+      "player_name": "Jrue Holiday",
+      "recent_games": 5,
+      "recent_value": -0.5449,
+      "status": "O",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": -0.9988
+    },
+    {
+      "player_name": "Keegan Murray",
+      "recent_games": 5,
+      "recent_value": 4.5018,
+      "status": "Q",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 3.2895
+    },
+    {
+      "player_name": "Khaman Maluach",
+      "recent_games": 5,
+      "recent_value": 3.8281,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 70,
+      "usual_value": 1.774
+    },
+    {
+      "player_name": "Matas Buzelis",
+      "recent_games": 5,
+      "recent_value": 7.9405,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 6.7772
+    },
+    {
+      "player_name": "Meleek Thomas",
+      "recent_games": 5,
+      "recent_value": 2.2883,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 20,
+      "usual_value": 2.3776
+    },
+    {
+      "player_name": "OG Anunoby",
+      "recent_games": 5,
+      "recent_value": 7.4694,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 5.2677
+    },
+    {
+      "player_name": "Rudy Gobert",
+      "recent_games": 5,
+      "recent_value": 6.5003,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 3.7522
+    },
+    {
+      "player_name": "Tari Eason",
+      "recent_games": 5,
+      "recent_value": 7.4445,
+      "status": "healthy",
+      "team_id": "t.15",
+      "usual_games": 82,
+      "usual_value": 5.1649
+    },
+    {
+      "player_name": "Aaron Wiggins",
+      "recent_games": 5,
+      "recent_value": 5.8217,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 4.6198
+    },
+    {
+      "player_name": "Buddy Hield",
+      "recent_games": 5,
+      "recent_value": 6.6027,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 3.9605
+    },
+    {
+      "player_name": "Cade Cunningham",
+      "recent_games": 5,
+      "recent_value": -1.4724,
+      "status": "IL",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": -2.2609
+    },
+    {
+      "player_name": "Dejounte Murray",
+      "recent_games": 5,
+      "recent_value": 1.0974,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 2.9947
+    },
+    {
+      "player_name": "Duncan Robinson",
+      "recent_games": 5,
+      "recent_value": 2.8482,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 4.9523
+    },
+    {
+      "player_name": "John Collins",
+      "recent_games": 5,
+      "recent_value": 4.563,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 5.2612
+    },
+    {
+      "player_name": "Julian Champagnie",
+      "recent_games": 5,
+      "recent_value": 6.7552,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 6.3068
+    },
+    {
+      "player_name": "Kawhi Leonard",
+      "recent_games": 5,
+      "recent_value": -2.4144,
+      "status": "IL",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": -2.7868
+    },
+    {
+      "player_name": "Kel'el Ware",
+      "recent_games": 5,
+      "recent_value": 11.5936,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 7.1017
+    },
+    {
+      "player_name": "Kyrie Irving",
+      "recent_games": 5,
+      "recent_value": 5.3447,
+      "status": "Q",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 6.5823
+    },
+    {
+      "player_name": "Matisse Thybulle",
+      "recent_games": 5,
+      "recent_value": 3.1335,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 5.1014
+    },
+    {
+      "player_name": "Toumani Camara",
+      "recent_games": 5,
+      "recent_value": 9.0349,
+      "status": "healthy",
+      "team_id": "t.16",
+      "usual_games": 82,
+      "usual_value": 6.4582
+    },
+    {
+      "player_name": "Brandon Ingram",
+      "recent_games": 5,
+      "recent_value": 5.917,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 4.5128
+    },
+    {
+      "player_name": "Cameron Boozer",
+      "recent_games": 5,
+      "recent_value": 0.1406,
+      "status": "O",
+      "team_id": "t.17",
+      "usual_games": 16,
+      "usual_value": -1.2534
+    },
+    {
+      "player_name": "Cameron Johnson",
+      "recent_games": 5,
+      "recent_value": 5.6112,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 4.7557
+    },
+    {
+      "player_name": "Cason Wallace",
+      "recent_games": 5,
+      "recent_value": -2.5321,
+      "status": "O",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": -2.9283
+    },
+    {
+      "player_name": "Isaiah Jackson",
+      "recent_games": 5,
+      "recent_value": 4.3195,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 3.1938
+    },
+    {
+      "player_name": "Jalen Williams",
+      "recent_games": 5,
+      "recent_value": -2.7955,
+      "status": "IL",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": -3.7064
+    },
+    {
+      "player_name": "Jamal Murray",
+      "recent_games": 5,
+      "recent_value": 10.6514,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 12.2588
+    },
+    {
+      "player_name": "Jayson Tatum",
+      "recent_games": 5,
+      "recent_value": 9.8371,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 9.9491
+    },
+    {
+      "player_name": "Max Strus",
+      "recent_games": 5,
+      "recent_value": 2.8249,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 2.3078
+    },
+    {
+      "player_name": "Paul George",
+      "recent_games": 5,
+      "recent_value": 2.5938,
+      "status": "Q",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 5.6731
+    },
+    {
+      "player_name": "Quentin Grimes",
+      "recent_games": 5,
+      "recent_value": 2.5973,
+      "status": "healthy",
+      "team_id": "t.17",
+      "usual_games": 82,
+      "usual_value": 3.2116
+    },
+    {
+      "player_name": "AJ Dybantsa",
+      "recent_games": 5,
+      "recent_value": 6.8594,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 21,
+      "usual_value": 5.036
+    },
+    {
+      "player_name": "Aaron Gordon",
+      "recent_games": 5,
+      "recent_value": 4.7484,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 4.0495
+    },
+    {
+      "player_name": "Andrew Wiggins",
+      "recent_games": 5,
+      "recent_value": 4.5229,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 4.8569
+    },
+    {
+      "player_name": "Grayson Allen",
+      "recent_games": 5,
+      "recent_value": 5.2194,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 5.2964
+    },
+    {
+      "player_name": "Jalen Brunson",
+      "recent_games": 5,
+      "recent_value": 7.2825,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 8.0689
+    },
+    {
+      "player_name": "Joel Embiid",
+      "recent_games": 5,
+      "recent_value": 8.6322,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 7.6349
+    },
+    {
+      "player_name": "Kelly Oubre Jr.",
+      "recent_games": 5,
+      "recent_value": 8.0139,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 5.6839
+    },
+    {
+      "player_name": "Nikola Vučević",
+      "recent_games": 5,
+      "recent_value": -1.2251,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 1.6932
+    },
+    {
+      "player_name": "Stephen Curry",
+      "recent_games": 5,
+      "recent_value": 5.1932,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": 9.0525
+    },
+    {
+      "player_name": "Ty Jerome",
+      "recent_games": 5,
+      "recent_value": -2.3458,
+      "status": "IL",
+      "team_id": "t.18",
+      "usual_games": 82,
+      "usual_value": -2.451
+    },
+    {
+      "player_name": "Yaxel Lendeborg",
+      "recent_games": 5,
+      "recent_value": 9.9852,
+      "status": "healthy",
+      "team_id": "t.18",
+      "usual_games": 24,
+      "usual_value": 7.9453
+    }
+  ],
+  "player_weeks": [],
+  "raw_source": "matchups.csv",
+  "rosters": {
+    "t.01": [
+      {
+        "name": "Anthony Black",
+        "player_id": "nba.p.10095",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Alex Sarr",
+        "player_id": "nba.p.10294",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Nolan Traore",
+        "player_id": "nba.p.10455",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Cedric Coward",
+        "player_id": "nba.p.10465",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Giannis Antetokounmpo",
+        "player_id": "nba.p.5185",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Devin Booker",
+        "player_id": "nba.p.5473",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Fred VanVleet",
+        "player_id": "nba.p.5727",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Alex Caruso",
+        "player_id": "nba.p.5754",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Walker Kessler",
+        "player_id": "nba.p.6712",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Andrew Nembhard",
+        "player_id": "nba.p.6721",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      },
+      {
+        "name": "Collin Gillespie",
+        "player_id": "nba.p.6751",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.01"
+      }
+    ],
+    "t.02": [
+      {
+        "name": "Daniss Jenkins",
+        "player_id": "nba.p.10316",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Derik Queen",
+        "player_id": "nba.p.10444",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Kon Knueppel",
+        "player_id": "nba.p.10450",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Kingston Flemings",
+        "player_id": "nba.p.10574",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Brook Lopez",
+        "player_id": "nba.p.4472",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Andrew Wiggins",
+        "player_id": "nba.p.5292",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Jaren Jackson Jr.",
+        "player_id": "nba.p.6015",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Shai Gilgeous-Alexander",
+        "player_id": "nba.p.6022",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "De'Andre Hunter",
+        "player_id": "nba.p.6166",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Payton Pritchard",
+        "player_id": "nba.p.6418",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Evan Mobley",
+        "player_id": "nba.p.6514",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Ayo Dosunmu",
+        "player_id": "nba.p.6580",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      },
+      {
+        "name": "Christian Braun",
+        "player_id": "nba.p.6711",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.02"
+      }
+    ],
+    "t.03": [
+      {
+        "name": "Brandon Miller",
+        "player_id": "nba.p.10104",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Zach Edey",
+        "player_id": "nba.p.10287",
+        "positions": [
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Pelle Larsson",
+        "player_id": "nba.p.10312",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "CJ McCollum",
+        "player_id": "nba.p.5161",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Bam Adebayo",
+        "player_id": "nba.p.5827",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Josh Hart",
+        "player_id": "nba.p.5843",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Luka Dončić",
+        "player_id": "nba.p.6014",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "N. Alexander-Walker",
+        "player_id": "nba.p.6205",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Tre Jones",
+        "player_id": "nba.p.6433",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Sandro Mamukelashvili",
+        "player_id": "nba.p.6596",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      },
+      {
+        "name": "Peyton Watson",
+        "player_id": "nba.p.6720",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.03"
+      }
+    ],
+    "t.04": [
+      {
+        "name": "Keyonte George",
+        "player_id": "nba.p.10100",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Kyshawn George",
+        "player_id": "nba.p.10272",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Donovan Clingan",
+        "player_id": "nba.p.10285",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Kevin Durant",
+        "player_id": "nba.p.4244",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Myles Turner",
+        "player_id": "nba.p.5471",
+        "positions": [
+          "FC"
+        ],
+        "status": "O",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Donovan Mitchell",
+        "player_id": "nba.p.5826",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Mikal Bridges",
+        "player_id": "nba.p.6021",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Zion Williamson",
+        "player_id": "nba.p.6163",
+        "positions": [
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Aaron Nesmith",
+        "player_id": "nba.p.6406",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      },
+      {
+        "name": "Saddiq Bey",
+        "player_id": "nba.p.6411",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.04"
+      }
+    ],
+    "t.05": [
+      {
+        "name": "Jaime Jaquez Jr.",
+        "player_id": "nba.p.10092",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Tristan da Silva",
+        "player_id": "nba.p.10275",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Brayden Burries",
+        "player_id": "nba.p.10576",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Zach LaVine",
+        "player_id": "nba.p.5324",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Jaylen Brown",
+        "player_id": "nba.p.5602",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Dillon Brooks",
+        "player_id": "nba.p.5858",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Kenrich Williams",
+        "player_id": "nba.p.6076",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Ja Morant",
+        "player_id": "nba.p.6164",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Jordan Poole",
+        "player_id": "nba.p.6216",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Luguentz Dort",
+        "player_id": "nba.p.6254",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      },
+      {
+        "name": "LaMelo Ball",
+        "player_id": "nba.p.6395",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.05"
+      },
+      {
+        "name": "Jaden McDaniels",
+        "player_id": "nba.p.6420",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.05"
+      }
+    ],
+    "t.06": [
+      {
+        "name": "Jared McCain",
+        "player_id": "nba.p.10276",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Reed Sheppard",
+        "player_id": "nba.p.10288",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Stephon Castle",
+        "player_id": "nba.p.10290",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Sion James",
+        "player_id": "nba.p.10498",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Aday Mara",
+        "player_id": "nba.p.10579",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Caleb Wilson",
+        "player_id": "nba.p.10595",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Bobby Portis Jr.",
+        "player_id": "nba.p.5482",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Rui Hachimura",
+        "player_id": "nba.p.6171",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Deni Avdija",
+        "player_id": "nba.p.6401",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Tyrese Haliburton",
+        "player_id": "nba.p.6404",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Jalen Green",
+        "player_id": "nba.p.6513",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Franz Wagner",
+        "player_id": "nba.p.6550",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      },
+      {
+        "name": "Brandon Williams",
+        "player_id": "nba.p.6679",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.06"
+      }
+    ],
+    "t.07": [
+      {
+        "name": "Scoot Henderson",
+        "player_id": "nba.p.10048",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Jeremiah Fears",
+        "player_id": "nba.p.10440",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Ace Bailey",
+        "player_id": "nba.p.10462",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Cooper Flagg",
+        "player_id": "nba.p.10468",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Julius Randle",
+        "player_id": "nba.p.5318",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Coby White",
+        "player_id": "nba.p.6169",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Onyeka Okongwu",
+        "player_id": "nba.p.6398",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Scottie Barnes",
+        "player_id": "nba.p.6515",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Josh Giddey",
+        "player_id": "nba.p.6548",
+        "positions": [
+          "G"
+        ],
+        "status": "Q",
+        "team_id": "t.07"
+      },
+      {
+        "name": "Charles Bassey",
+        "player_id": "nba.p.6595",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.07"
+      }
+    ],
+    "t.08": [
+      {
+        "name": "Brandin Podziemski",
+        "player_id": "nba.p.10115",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Collin Murray-Boyles",
+        "player_id": "nba.p.10443",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Darius Acuff Jr.",
+        "player_id": "nba.p.10582",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Buddy Hield",
+        "player_id": "nba.p.5637",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Michael Porter Jr.",
+        "player_id": "nba.p.6025",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Donte DiVincenzo",
+        "player_id": "nba.p.6028",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Grayson Allen",
+        "player_id": "nba.p.6032",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Tyrese Maxey",
+        "player_id": "nba.p.6413",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Paul Reed",
+        "player_id": "nba.p.6450",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Trey Murphy III",
+        "player_id": "nba.p.6559",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Aaron Wiggins",
+        "player_id": "nba.p.6597",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Shaedon Sharpe",
+        "player_id": "nba.p.6697",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.08"
+      },
+      {
+        "name": "Moussa Diabaté",
+        "player_id": "nba.p.6733",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.08"
+      }
+    ],
+    "t.09": [
+      {
+        "name": "Amen Thompson",
+        "player_id": "nba.p.10108",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Zaccharie Risacher",
+        "player_id": "nba.p.10296",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Ajay Mitchell",
+        "player_id": "nba.p.10304",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Maxime Raynaud",
+        "player_id": "nba.p.10496",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Jusuf Nurkić",
+        "player_id": "nba.p.5327",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Jarrett Allen",
+        "player_id": "nba.p.5835",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Kevin Huerter",
+        "player_id": "nba.p.6030",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Robert Williams III",
+        "player_id": "nba.p.6038",
+        "positions": [
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Darius Garland",
+        "player_id": "nba.p.6167",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Jalen Johnson",
+        "player_id": "nba.p.6562",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Paolo Banchero",
+        "player_id": "nba.p.6691",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.09"
+      },
+      {
+        "name": "Jabari Smith Jr.",
+        "player_id": "nba.p.6693",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.09"
+      }
+    ],
+    "t.10": [
+      {
+        "name": "Victor Wembanyama",
+        "player_id": "nba.p.10094",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Cam Spencer",
+        "player_id": "nba.p.10327",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Ryan Kalkbrenner",
+        "player_id": "nba.p.10476",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Domantas Sabonis",
+        "player_id": "nba.p.5642",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "De'Aaron Fox",
+        "player_id": "nba.p.5767",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Lauri Markkanen",
+        "player_id": "nba.p.5769",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Isaiah Hartenstein",
+        "player_id": "nba.p.5856",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Miles Bridges",
+        "player_id": "nba.p.6023",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Caleb Martin",
+        "player_id": "nba.p.6275",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Naji Marshall",
+        "player_id": "nba.p.6499",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      },
+      {
+        "name": "Jonathan Kuminga",
+        "player_id": "nba.p.6549",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.10"
+      }
+    ],
+    "t.11": [
+      {
+        "name": "Ausar Thompson",
+        "player_id": "nba.p.10096",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Jaylen Wells",
+        "player_id": "nba.p.10340",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "James Harden",
+        "player_id": "nba.p.4563",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Nikola Jokić",
+        "player_id": "nba.p.5352",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Derrick Jones Jr.",
+        "player_id": "nba.p.5747",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "P.J. Washington",
+        "player_id": "nba.p.6174",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Naz Reid",
+        "player_id": "nba.p.6253",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Jalen Suggs",
+        "player_id": "nba.p.6516",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Neemias Queta",
+        "player_id": "nba.p.6581",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Justin Champagnie",
+        "player_id": "nba.p.6632",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Jalen Duren",
+        "player_id": "nba.p.6703",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.11"
+      },
+      {
+        "name": "Gui Santos",
+        "player_id": "nba.p.6745",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.11"
+      }
+    ],
+    "t.12": [
+      {
+        "name": "VJ Edgecombe",
+        "player_id": "nba.p.10454",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Darryn Peterson",
+        "player_id": "nba.p.10590",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Tobias Harris",
+        "player_id": "nba.p.4901",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Karl-Anthony Towns",
+        "player_id": "nba.p.5432",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Norman Powell",
+        "player_id": "nba.p.5506",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Jakob Poeltl",
+        "player_id": "nba.p.5640",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Ivica Zubac",
+        "player_id": "nba.p.5663",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Trae Young",
+        "player_id": "nba.p.6016",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "RJ Barrett",
+        "player_id": "nba.p.6165",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "O",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Jaxson Hayes",
+        "player_id": "nba.p.6170",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      },
+      {
+        "name": "Keldon Johnson",
+        "player_id": "nba.p.6217",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.12"
+      }
+    ],
+    "t.13": [
+      {
+        "name": "Dylan Harper",
+        "player_id": "nba.p.10467",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.13"
+      },
+      {
+        "name": "LeBron James",
+        "player_id": "nba.p.3704",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Klay Thompson",
+        "player_id": "nba.p.4892",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Anthony Davis",
+        "player_id": "nba.p.5007",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Pascal Siakam",
+        "player_id": "nba.p.5658",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Tyler Herro",
+        "player_id": "nba.p.6175",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Nic Claxton",
+        "player_id": "nba.p.6219",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Daniel Gafford",
+        "player_id": "nba.p.6226",
+        "positions": [
+          "FC"
+        ],
+        "status": "Q",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Obi Toppin",
+        "player_id": "nba.p.6400",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Desmond Bane",
+        "player_id": "nba.p.6422",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      },
+      {
+        "name": "Day'Ron Sharpe",
+        "player_id": "nba.p.6571",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.13"
+      }
+    ],
+    "t.14": [
+      {
+        "name": "Ja'Kobe Walter",
+        "player_id": "nba.p.10278",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Terrence Shannon Jr.",
+        "player_id": "nba.p.10280",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Jimmy Butler III",
+        "player_id": "nba.p.4912",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Damian Lillard",
+        "player_id": "nba.p.5012",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Mo Bamba",
+        "player_id": "nba.p.6017",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Kevin Porter Jr.",
+        "player_id": "nba.p.6218",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Jalen Smith",
+        "player_id": "nba.p.6402",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Immanuel Quickley",
+        "player_id": "nba.p.6417",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Isaiah Joe",
+        "player_id": "nba.p.6441",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Davion Mitchell",
+        "player_id": "nba.p.6551",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Alperen Şengün",
+        "player_id": "nba.p.6558",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Austin Reaves",
+        "player_id": "nba.p.6606",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      },
+      {
+        "name": "Dyson Daniels",
+        "player_id": "nba.p.6698",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.14"
+      }
+    ],
+    "t.15": [
+      {
+        "name": "Matas Buzelis",
+        "player_id": "nba.p.10265",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Khaman Maluach",
+        "player_id": "nba.p.10447",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Meleek Thomas",
+        "player_id": "nba.p.10617",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Jrue Holiday",
+        "player_id": "nba.p.4622",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Rudy Gobert",
+        "player_id": "nba.p.5197",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "OG Anunoby",
+        "player_id": "nba.p.5836",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Derrick White",
+        "player_id": "nba.p.5842",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Anthony Edwards",
+        "player_id": "nba.p.6355",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Devin Vassell",
+        "player_id": "nba.p.6403",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Chet Holmgren",
+        "player_id": "nba.p.6692",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Keegan Murray",
+        "player_id": "nba.p.6694",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      },
+      {
+        "name": "Tari Eason",
+        "player_id": "nba.p.6707",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.15"
+      }
+    ],
+    "t.16": [
+      {
+        "name": "Toumani Camara",
+        "player_id": "nba.p.10065",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Kel'el Ware",
+        "player_id": "nba.p.10274",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Yves Missi",
+        "player_id": "nba.p.10289",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Kyrie Irving",
+        "player_id": "nba.p.4840",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Kawhi Leonard",
+        "player_id": "nba.p.4896",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Dejounte Murray",
+        "player_id": "nba.p.5660",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.16"
+      },
+      {
+        "name": "John Collins",
+        "player_id": "nba.p.5832",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Wendell Carter Jr.",
+        "player_id": "nba.p.6018",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Duncan Robinson",
+        "player_id": "nba.p.6073",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Matisse Thybulle",
+        "player_id": "nba.p.6208",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Cade Cunningham",
+        "player_id": "nba.p.6512",
+        "positions": [
+          "G"
+        ],
+        "status": "O",
+        "team_id": "t.16"
+      },
+      {
+        "name": "Julian Champagnie",
+        "player_id": "nba.p.6754",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.16"
+      }
+    ],
+    "t.17": [
+      {
+        "name": "Cason Wallace",
+        "player_id": "nba.p.10107",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "O",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Cameron Boozer",
+        "player_id": "nba.p.10592",
+        "positions": [
+          "FC"
+        ],
+        "status": "O",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Paul George",
+        "player_id": "nba.p.4725",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Brandon Ingram",
+        "player_id": "nba.p.5601",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Jamal Murray",
+        "player_id": "nba.p.5638",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Jayson Tatum",
+        "player_id": "nba.p.5765",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Cameron Johnson",
+        "player_id": "nba.p.6173",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Max Strus",
+        "player_id": "nba.p.6267",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Isaiah Jackson",
+        "player_id": "nba.p.6564",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Quentin Grimes",
+        "player_id": "nba.p.6567",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.17"
+      },
+      {
+        "name": "Jalen Williams",
+        "player_id": "nba.p.6702",
+        "positions": [
+          "FC"
+        ],
+        "status": "IL",
+        "team_id": "t.17"
+      }
+    ],
+    "t.18": [
+      {
+        "name": "Yaxel Lendeborg",
+        "player_id": "nba.p.10571",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "AJ Dybantsa",
+        "player_id": "nba.p.10599",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Stephen Curry",
+        "player_id": "nba.p.4612",
+        "positions": [
+          "G"
+        ],
+        "status": "IL",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Nikola Vučević",
+        "player_id": "nba.p.4897",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Joel Embiid",
+        "player_id": "nba.p.5294",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Kelly Oubre Jr.",
+        "player_id": "nba.p.5475",
+        "positions": [
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Landry Shamet",
+        "player_id": "nba.p.6037",
+        "positions": [
+          "G",
+          "FC"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Jalen Brunson",
+        "player_id": "nba.p.6044",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "De'Anthony Melton",
+        "player_id": "nba.p.6057",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      },
+      {
+        "name": "Ty Jerome",
+        "player_id": "nba.p.6212",
+        "positions": [
+          "G"
+        ],
+        "status": "",
+        "team_id": "t.18"
+      }
+    ]
+  },
+  "season": "2026-27",
+  "stat_category_map": {},
+  "supersedes": null,
+  "teams": [
+    {
+      "manager_display_name": "Doug Kang",
+      "name": "3rd Rock from the Suns",
+      "team_id": "t.01"
+    },
+    {
+      "manager_display_name": "Daniel",
+      "name": "Elsie’s World",
+      "team_id": "t.02"
+    },
+    {
+      "manager_display_name": "Jung",
+      "name": "Triton Aggies",
+      "team_id": "t.03"
+    },
+    {
+      "manager_display_name": "Paul",
+      "name": "#14th Scariest Team",
+      "team_id": "t.04"
+    },
+    {
+      "manager_display_name": "Isaac",
+      "name": "Isaac Destroyer of Worlds",
+      "team_id": "t.05"
+    },
+    {
+      "manager_display_name": "William",
+      "name": "Willy the baller",
+      "team_id": "t.06"
+    },
+    {
+      "manager_display_name": "Ethan",
+      "name": "The Wongster",
+      "team_id": "t.07"
+    },
+    {
+      "manager_display_name": "Noah",
+      "name": "Lebron’s Coach",
+      "team_id": "t.08"
+    },
+    {
+      "manager_display_name": "Brian",
+      "name": "California Burritos",
+      "team_id": "t.09"
+    },
+    {
+      "manager_display_name": "Paul",
+      "name": "The Lou Whoppers",
+      "team_id": "t.10"
+    },
+    {
+      "manager_display_name": "Yoonho",
+      "name": "🥭 smoothie’s team",
+      "team_id": "t.11"
+    },
+    {
+      "manager_display_name": "Keenan",
+      "name": "The best wongster",
+      "team_id": "t.12"
+    },
+    {
+      "manager_display_name": "Jonnel",
+      "name": "WEE-TOO-TALL",
+      "team_id": "t.13"
+    },
+    {
+      "manager_display_name": "Danny",
+      "name": "God's Favorite Danny",
+      "team_id": "t.14"
+    },
+    {
+      "manager_display_name": "Peter",
+      "name": "Peter Piper Picked a Pick&Roll",
+      "team_id": "t.15"
+    },
+    {
+      "manager_display_name": "Ling-jet",
+      "name": "Cade and friends",
+      "team_id": "t.16"
+    },
+    {
+      "manager_display_name": "pa",
+      "name": "pau-erful slacker",
+      "team_id": "t.17"
+    },
+    {
+      "manager_display_name": "Woo",
+      "name": "Woo-Tang 4eva",
+      "team_id": "t.18"
+    }
+  ],
+  "transactions": [
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10048",
+      "player_name": "Scoot Henderson",
+      "team_context": {
+        "t.07": [
+          "nba.p.10048",
+          "nba.p.10440",
+          "nba.p.10462",
+          "nba.p.10468",
+          "nba.p.5318",
+          "nba.p.6169",
+          "nba.p.6398",
+          "nba.p.6515",
+          "nba.p.6548",
+          "nba.p.6595"
+        ]
+      },
+      "team_ids": [
+        "t.07"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.07",
+      "transaction_id": "add:nba.p.10048:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10280",
+      "player_name": "Terrence Shannon Jr.",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.14",
+      "transaction_id": "add:nba.p.10280:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10288",
+      "player_name": "Reed Sheppard",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.06",
+      "transaction_id": "add:nba.p.10288:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10447",
+      "player_name": "Khaman Maluach",
+      "team_context": {
+        "t.15": [
+          "nba.p.10265",
+          "nba.p.10447",
+          "nba.p.10617",
+          "nba.p.4622",
+          "nba.p.5197",
+          "nba.p.5836",
+          "nba.p.5842",
+          "nba.p.6355",
+          "nba.p.6403",
+          "nba.p.6692",
+          "nba.p.6694",
+          "nba.p.6707"
+        ]
+      },
+      "team_ids": [
+        "t.15"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.15",
+      "transaction_id": "add:nba.p.10447:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.4897",
+      "player_name": "Nikola Vučević",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5294",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6057",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.18",
+      "transaction_id": "add:nba.p.4897:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5637",
+      "player_name": "Buddy Hield",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.08",
+      "transaction_id": "add:nba.p.5637:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5754",
+      "player_name": "Alex Caruso",
+      "team_context": {
+        "t.01": [
+          "nba.p.10095",
+          "nba.p.10294",
+          "nba.p.10455",
+          "nba.p.10465",
+          "nba.p.5185",
+          "nba.p.5473",
+          "nba.p.5727",
+          "nba.p.5754",
+          "nba.p.6712",
+          "nba.p.6721",
+          "nba.p.6751"
+        ]
+      },
+      "team_ids": [
+        "t.01"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.01",
+      "transaction_id": "add:nba.p.5754:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6028",
+      "player_name": "Donte DiVincenzo",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.08",
+      "transaction_id": "add:nba.p.6028:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6057",
+      "player_name": "De'Anthony Melton",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5294",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6057",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.18",
+      "transaction_id": "add:nba.p.6057:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6076",
+      "player_name": "Kenrich Williams",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6254",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.05",
+      "transaction_id": "add:nba.p.6076:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6218",
+      "player_name": "Kevin Porter Jr.",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.14",
+      "transaction_id": "add:nba.p.6218:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6254",
+      "player_name": "Luguentz Dort",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6254",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.05",
+      "transaction_id": "add:nba.p.6254:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6275",
+      "player_name": "Caleb Martin",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.10",
+      "transaction_id": "add:nba.p.6275:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6400",
+      "player_name": "Obi Toppin",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6400",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.13",
+      "transaction_id": "add:nba.p.6400:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6441",
+      "player_name": "Isaiah Joe",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.14",
+      "transaction_id": "add:nba.p.6441:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6679",
+      "player_name": "Brandon Williams",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.06",
+      "transaction_id": "add:nba.p.6679:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6720",
+      "player_name": "Peyton Watson",
+      "team_context": {
+        "t.03": [
+          "nba.p.10104",
+          "nba.p.10287",
+          "nba.p.10312",
+          "nba.p.5161",
+          "nba.p.5827",
+          "nba.p.5843",
+          "nba.p.6014",
+          "nba.p.6205",
+          "nba.p.6433",
+          "nba.p.6596",
+          "nba.p.6720"
+        ]
+      },
+      "team_ids": [
+        "t.03"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.03",
+      "transaction_id": "add:nba.p.6720:2026-11-22:2026-11-30",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.08",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10452",
+      "player_name": "Kasparas Jakučionis",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10452",
+          "nba.p.10582",
+          "nba.p.6025",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10452:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.06",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10485",
+      "player_name": "Will Richard",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10290",
+          "nba.p.10485",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10485:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.10",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10572",
+      "player_name": "Morez Johnson Jr.",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.10572",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10572:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.18",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10573",
+      "player_name": "Bennett Stirtz",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10573",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.5294",
+          "nba.p.5295",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10573:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.18",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5295",
+      "player_name": "Aaron Gordon",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10573",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.5294",
+          "nba.p.5295",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.5295:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.01",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5336",
+      "player_name": "Clint Capela",
+      "team_context": {
+        "t.01": [
+          "nba.p.10095",
+          "nba.p.10294",
+          "nba.p.10455",
+          "nba.p.10465",
+          "nba.p.5185",
+          "nba.p.5336",
+          "nba.p.5473",
+          "nba.p.5727",
+          "nba.p.6712",
+          "nba.p.6721",
+          "nba.p.6751"
+        ]
+      },
+      "team_ids": [
+        "t.01"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.5336:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.16",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5350",
+      "player_name": "Jerami Grant",
+      "team_context": {
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5350",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.16"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.5350:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.15",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5840",
+      "player_name": "Kyle Kuzma",
+      "team_context": {
+        "t.15": [
+          "nba.p.10265",
+          "nba.p.10590",
+          "nba.p.10617",
+          "nba.p.4622",
+          "nba.p.5197",
+          "nba.p.5840",
+          "nba.p.5842",
+          "nba.p.6355",
+          "nba.p.6403",
+          "nba.p.6692",
+          "nba.p.6694",
+          "nba.p.6707"
+        ]
+      },
+      "team_ids": [
+        "t.15"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.5840:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.14",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6058",
+      "player_name": "Svi Mykhailiuk",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6058",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698",
+          "nba.p.6776"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6058:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.05",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6397",
+      "player_name": "Isaac Okoro",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6397",
+          "nba.p.6420",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6397:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.09",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6577",
+      "player_name": "Herbert Jones",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6577",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6577:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.12",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6696",
+      "player_name": "Bennedict Mathurin",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.5836",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217",
+          "nba.p.6696"
+        ]
+      },
+      "team_ids": [
+        "t.12"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6696:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.05",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6734",
+      "player_name": "Ryan Rollins",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6397",
+          "nba.p.6420",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6734:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.14",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6776",
+      "player_name": "Quenton Jackson",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6058",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698",
+          "nba.p.6776"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6776:2026-11-22:2026-11-30",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "IL",
+      "player_id": "nba.p.10443",
+      "player_name": "Collin Murray-Boyles",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10452",
+          "nba.p.10582",
+          "nba.p.6025",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.10443:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.10467",
+      "player_name": "Dylan Harper",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.10467:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.10579",
+      "player_name": "Aday Mara",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10290",
+          "nba.p.10485",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.10579:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.3704",
+      "player_name": "LeBron James",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.3704:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5007",
+      "player_name": "Anthony Davis",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5007:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5012",
+      "player_name": "Damian Lillard",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6058",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698",
+          "nba.p.6776"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5012:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5324",
+      "player_name": "Zach LaVine",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6397",
+          "nba.p.6420",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5324:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "IL",
+      "player_id": "nba.p.5327",
+      "player_name": "Jusuf Nurkić",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6577",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5327:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.5506",
+      "player_name": "Norman Powell",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.5836",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217",
+          "nba.p.6696"
+        ]
+      },
+      "team_ids": [
+        "t.12"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5506:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "Q",
+      "occurred_on": "2026-11-30",
+      "old_status": "IL",
+      "player_id": "nba.p.5602",
+      "player_name": "Jaylen Brown",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6397",
+          "nba.p.6420",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5602:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.6032",
+      "player_name": "Grayson Allen",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10452",
+          "nba.p.10582",
+          "nba.p.6025",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6032:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "IL",
+      "player_id": "nba.p.6164",
+      "player_name": "Ja Morant",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6397",
+          "nba.p.6420",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6164:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6395",
+      "player_name": "LaMelo Ball",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6397",
+          "nba.p.6420",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6395:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "IL",
+      "player_id": "nba.p.6606",
+      "player_name": "Austin Reaves",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6058",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698",
+          "nba.p.6776"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6606:2026-11-22:2026-11-30",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.4725",
+      "player_name": "Paul George",
+      "team_context": {
+        "t.17": [
+          "nba.p.10107",
+          "nba.p.10592",
+          "nba.p.4725",
+          "nba.p.5601",
+          "nba.p.5638",
+          "nba.p.5765",
+          "nba.p.6173",
+          "nba.p.6267",
+          "nba.p.6564",
+          "nba.p.6567",
+          "nba.p.6702"
+        ]
+      },
+      "team_ids": [
+        "t.17"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.4725:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.5185",
+      "player_name": "Giannis Antetokounmpo",
+      "team_context": {
+        "t.01": [
+          "nba.p.10095",
+          "nba.p.10294",
+          "nba.p.10455",
+          "nba.p.10465",
+          "nba.p.5185",
+          "nba.p.5336",
+          "nba.p.5473",
+          "nba.p.5727",
+          "nba.p.6712",
+          "nba.p.6721",
+          "nba.p.6751"
+        ]
+      },
+      "team_ids": [
+        "t.01"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.5185:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5471",
+      "player_name": "Myles Turner",
+      "team_context": {
+        "t.04": [
+          "nba.p.10100",
+          "nba.p.10272",
+          "nba.p.10285",
+          "nba.p.4244",
+          "nba.p.5471",
+          "nba.p.5826",
+          "nba.p.6021",
+          "nba.p.6163",
+          "nba.p.6406",
+          "nba.p.6411"
+        ]
+      },
+      "team_ids": [
+        "t.04"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.5471:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.6022",
+      "player_name": "Shai Gilgeous-Alexander",
+      "team_context": {
+        "t.02": [
+          "nba.p.10316",
+          "nba.p.10444",
+          "nba.p.10450",
+          "nba.p.10574",
+          "nba.p.4472",
+          "nba.p.5292",
+          "nba.p.6015",
+          "nba.p.6022",
+          "nba.p.6166",
+          "nba.p.6418",
+          "nba.p.6514",
+          "nba.p.6580",
+          "nba.p.6711"
+        ]
+      },
+      "team_ids": [
+        "t.02"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6022:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.6170",
+      "player_name": "Jaxson Hayes",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.5836",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217",
+          "nba.p.6696"
+        ]
+      },
+      "team_ids": [
+        "t.12"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6170:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.6174",
+      "player_name": "P.J. Washington",
+      "team_context": {
+        "t.11": [
+          "nba.p.10096",
+          "nba.p.10340",
+          "nba.p.4563",
+          "nba.p.5352",
+          "nba.p.5747",
+          "nba.p.6174",
+          "nba.p.6253",
+          "nba.p.6516",
+          "nba.p.6581",
+          "nba.p.6632",
+          "nba.p.6703",
+          "nba.p.6745"
+        ]
+      },
+      "team_ids": [
+        "t.11"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6174:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "O",
+      "player_id": "nba.p.6219",
+      "player_name": "Nic Claxton",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6219:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.6512",
+      "player_name": "Cade Cunningham",
+      "team_context": {
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5350",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.16"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6512:2026-11-22:2026-11-30",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.15",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.10590",
+      "player_name": "Darryn Peterson",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.10590",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217"
+        ],
+        "t.15": [
+          "nba.p.10265",
+          "nba.p.10590",
+          "nba.p.10617",
+          "nba.p.4622",
+          "nba.p.5197",
+          "nba.p.5840",
+          "nba.p.5842",
+          "nba.p.6355",
+          "nba.p.6403",
+          "nba.p.6692",
+          "nba.p.6694",
+          "nba.p.6707"
+        ]
+      },
+      "team_ids": [
+        "t.12",
+        "t.15"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.12",
+      "transaction_id": "trade:nba.p.10590:2026-11-22:2026-11-30",
+      "type": "trade"
+    },
+    {
+      "from_day": "2026-11-22",
+      "from_team": "t.12",
+      "new_status": "",
+      "occurred_on": "2026-11-30",
+      "old_status": "",
+      "player_id": "nba.p.5836",
+      "player_name": "OG Anunoby",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.5836",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217",
+          "nba.p.6696"
+        ],
+        "t.15": [
+          "nba.p.10265",
+          "nba.p.10447",
+          "nba.p.10617",
+          "nba.p.4622",
+          "nba.p.5197",
+          "nba.p.5836",
+          "nba.p.5842",
+          "nba.p.6355",
+          "nba.p.6403",
+          "nba.p.6692",
+          "nba.p.6694",
+          "nba.p.6707"
+        ]
+      },
+      "team_ids": [
+        "t.12",
+        "t.15"
+      ],
+      "to_day": "2026-11-30",
+      "to_team": "t.15",
+      "transaction_id": "trade:nba.p.5836:2026-11-22:2026-11-30",
+      "type": "trade"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10456",
+      "player_name": "Danny Wolf",
+      "team_context": {
+        "t.07": [
+          "nba.p.10440",
+          "nba.p.10456",
+          "nba.p.10462",
+          "nba.p.10468",
+          "nba.p.5318",
+          "nba.p.6169",
+          "nba.p.6398",
+          "nba.p.6515",
+          "nba.p.6548",
+          "nba.p.6595"
+        ]
+      },
+      "team_ids": [
+        "t.07"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.07",
+      "transaction_id": "add:nba.p.10456:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10460",
+      "player_name": "Joan Beringer",
+      "team_context": {
+        "t.14": [
+          "nba.p.10460",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6206",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.14",
+      "transaction_id": "add:nba.p.10460:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10573",
+      "player_name": "Bennett Stirtz",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10573",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6549",
+          "nba.p.6568"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.10",
+      "transaction_id": "add:nba.p.10573:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10585",
+      "player_name": "Keaton Wagler",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10579",
+          "nba.p.10585",
+          "nba.p.10595",
+          "nba.p.6038",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.06",
+      "transaction_id": "add:nba.p.10585:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10588",
+      "player_name": "Mikel Brown Jr.",
+      "team_context": {
+        "t.11": [
+          "nba.p.10096",
+          "nba.p.10340",
+          "nba.p.10588",
+          "nba.p.4563",
+          "nba.p.5352",
+          "nba.p.5747",
+          "nba.p.6174",
+          "nba.p.6253",
+          "nba.p.6516",
+          "nba.p.6581",
+          "nba.p.6632",
+          "nba.p.6703"
+        ]
+      },
+      "team_ids": [
+        "t.11"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.11",
+      "transaction_id": "add:nba.p.10588:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5295",
+      "player_name": "Aaron Gordon",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5292",
+          "nba.p.5294",
+          "nba.p.5295",
+          "nba.p.5475",
+          "nba.p.6032",
+          "nba.p.6044",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.18",
+      "transaction_id": "add:nba.p.5295:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5350",
+      "player_name": "Jerami Grant",
+      "team_context": {
+        "t.01": [
+          "nba.p.10095",
+          "nba.p.10294",
+          "nba.p.10455",
+          "nba.p.10465",
+          "nba.p.5185",
+          "nba.p.5350",
+          "nba.p.5473",
+          "nba.p.5727",
+          "nba.p.5754",
+          "nba.p.6712",
+          "nba.p.6721"
+        ]
+      },
+      "team_ids": [
+        "t.01"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.01",
+      "transaction_id": "add:nba.p.5350:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5840",
+      "player_name": "Kyle Kuzma",
+      "team_context": {
+        "t.05": [
+          "nba.p.10048",
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10280",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5840",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.05",
+      "transaction_id": "add:nba.p.5840:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6206",
+      "player_name": "Goga Bitadze",
+      "team_context": {
+        "t.14": [
+          "nba.p.10460",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6206",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.14",
+      "transaction_id": "add:nba.p.6206:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6412",
+      "player_name": "Precious Achiuwa",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6167",
+          "nba.p.6412",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.09",
+      "transaction_id": "add:nba.p.6412:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6568",
+      "player_name": "Bones Hyland",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10573",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6549",
+          "nba.p.6568"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.10",
+      "transaction_id": "add:nba.p.6568:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6734",
+      "player_name": "Ryan Rollins",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6167",
+          "nba.p.6412",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693",
+          "nba.p.6734"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.09",
+      "transaction_id": "add:nba.p.6734:2026-11-30:2026-12-13",
+      "type": "add"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.16",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10289",
+      "player_name": "Yves Missi",
+      "team_context": {
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10289:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.09",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10296",
+      "player_name": "Zaccharie Risacher",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10296:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.10",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10476",
+      "player_name": "Ryan Kalkbrenner",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10476:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.06",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10498",
+      "player_name": "Sion James",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10498:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.02",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10574",
+      "player_name": "Kingston Flemings",
+      "team_context": {
+        "t.02": [
+          "nba.p.10316",
+          "nba.p.10444",
+          "nba.p.10450",
+          "nba.p.10574",
+          "nba.p.4472",
+          "nba.p.5292",
+          "nba.p.6015",
+          "nba.p.6022",
+          "nba.p.6166",
+          "nba.p.6418",
+          "nba.p.6514",
+          "nba.p.6580",
+          "nba.p.6711"
+        ]
+      },
+      "team_ids": [
+        "t.02"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10574:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.05",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10576",
+      "player_name": "Brayden Burries",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6254",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.10576:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.06",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5482",
+      "player_name": "Bobby Portis Jr.",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.5482:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.14",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6017",
+      "player_name": "Mo Bamba",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6017:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.18",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6057",
+      "player_name": "De'Anthony Melton",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5294",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6057",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6057:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.05",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6254",
+      "player_name": "Luguentz Dort",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6254",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6254:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.13",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6400",
+      "player_name": "Obi Toppin",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6400",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6400:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.10",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6499",
+      "player_name": "Naji Marshall",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6499:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.06",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6679",
+      "player_name": "Brandon Williams",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6679:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.03",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6720",
+      "player_name": "Peyton Watson",
+      "team_context": {
+        "t.03": [
+          "nba.p.10104",
+          "nba.p.10287",
+          "nba.p.10312",
+          "nba.p.5161",
+          "nba.p.5827",
+          "nba.p.5843",
+          "nba.p.6014",
+          "nba.p.6205",
+          "nba.p.6433",
+          "nba.p.6596",
+          "nba.p.6720"
+        ]
+      },
+      "team_ids": [
+        "t.03"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6720:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.11",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6745",
+      "player_name": "Gui Santos",
+      "team_context": {
+        "t.11": [
+          "nba.p.10096",
+          "nba.p.10340",
+          "nba.p.4563",
+          "nba.p.5352",
+          "nba.p.5747",
+          "nba.p.6174",
+          "nba.p.6253",
+          "nba.p.6516",
+          "nba.p.6581",
+          "nba.p.6632",
+          "nba.p.6703",
+          "nba.p.6745"
+        ]
+      },
+      "team_ids": [
+        "t.11"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6745:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.01",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6751",
+      "player_name": "Collin Gillespie",
+      "team_context": {
+        "t.01": [
+          "nba.p.10095",
+          "nba.p.10294",
+          "nba.p.10455",
+          "nba.p.10465",
+          "nba.p.5185",
+          "nba.p.5473",
+          "nba.p.5727",
+          "nba.p.5754",
+          "nba.p.6712",
+          "nba.p.6721",
+          "nba.p.6751"
+        ]
+      },
+      "team_ids": [
+        "t.01"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "drop:nba.p.6751:2026-11-30:2026-12-13",
+      "type": "drop"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.10467",
+      "player_name": "Dylan Harper",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6400",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.10467:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.10496",
+      "player_name": "Maxime Raynaud",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.10496:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.10579",
+      "player_name": "Aday Mara",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.10579:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.3704",
+      "player_name": "LeBron James",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6400",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.3704:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.4612",
+      "player_name": "Stephen Curry",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5294",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6057",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.4612:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.4901",
+      "player_name": "Tobias Harris",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.10590",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217"
+        ]
+      },
+      "team_ids": [
+        "t.12"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.4901:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.5007",
+      "player_name": "Anthony Davis",
+      "team_context": {
+        "t.13": [
+          "nba.p.10467",
+          "nba.p.3704",
+          "nba.p.4892",
+          "nba.p.5007",
+          "nba.p.5658",
+          "nba.p.6175",
+          "nba.p.6219",
+          "nba.p.6226",
+          "nba.p.6400",
+          "nba.p.6422",
+          "nba.p.6571"
+        ]
+      },
+      "team_ids": [
+        "t.13"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5007:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.5324",
+      "player_name": "Zach LaVine",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6254",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5324:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "Q",
+      "player_id": "nba.p.5602",
+      "player_name": "Jaylen Brown",
+      "team_context": {
+        "t.05": [
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10576",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6254",
+          "nba.p.6395",
+          "nba.p.6420"
+        ]
+      },
+      "team_ids": [
+        "t.05"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5602:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.5660",
+      "player_name": "Dejounte Murray",
+      "team_context": {
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5660:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5767",
+      "player_name": "De'Aaron Fox",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5767:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.5769",
+      "player_name": "Lauri Markkanen",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.5769:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.6073",
+      "player_name": "Duncan Robinson",
+      "team_context": {
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6073:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6212",
+      "player_name": "Ty Jerome",
+      "team_context": {
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5294",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6057",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6212:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6217",
+      "player_name": "Keldon Johnson",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.10590",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217"
+        ]
+      },
+      "team_ids": [
+        "t.12"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6217:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.6218",
+      "player_name": "Kevin Porter Jr.",
+      "team_context": {
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.14"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6218:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6450",
+      "player_name": "Paul Reed",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6450:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "O",
+      "player_id": "nba.p.6512",
+      "player_name": "Cade Cunningham",
+      "team_context": {
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6512:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "IL",
+      "player_id": "nba.p.6514",
+      "player_name": "Evan Mobley",
+      "team_context": {
+        "t.02": [
+          "nba.p.10316",
+          "nba.p.10444",
+          "nba.p.10450",
+          "nba.p.10574",
+          "nba.p.4472",
+          "nba.p.5292",
+          "nba.p.6015",
+          "nba.p.6022",
+          "nba.p.6166",
+          "nba.p.6418",
+          "nba.p.6514",
+          "nba.p.6580",
+          "nba.p.6711"
+        ]
+      },
+      "team_ids": [
+        "t.02"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6514:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "IL",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6550",
+      "player_name": "Franz Wagner",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10498",
+          "nba.p.10579",
+          "nba.p.10595",
+          "nba.p.5482",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550",
+          "nba.p.6679"
+        ]
+      },
+      "team_ids": [
+        "t.06"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "il:nba.p.6550:2026-11-30:2026-12-13",
+      "type": "il"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.07",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10048",
+      "player_name": "Scoot Henderson",
+      "team_context": {
+        "t.05": [
+          "nba.p.10048",
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10280",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5840",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6420"
+        ],
+        "t.07": [
+          "nba.p.10048",
+          "nba.p.10440",
+          "nba.p.10462",
+          "nba.p.10468",
+          "nba.p.5318",
+          "nba.p.6169",
+          "nba.p.6398",
+          "nba.p.6515",
+          "nba.p.6548",
+          "nba.p.6595"
+        ]
+      },
+      "team_ids": [
+        "t.05",
+        "t.07"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.05",
+      "transaction_id": "move:nba.p.10048:2026-11-30:2026-12-13",
+      "type": "move"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.14",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10278",
+      "player_name": "Ja'Kobe Walter",
+      "team_context": {
+        "t.03": [
+          "nba.p.10104",
+          "nba.p.10278",
+          "nba.p.10287",
+          "nba.p.10312",
+          "nba.p.5161",
+          "nba.p.5827",
+          "nba.p.5843",
+          "nba.p.6014",
+          "nba.p.6205",
+          "nba.p.6433",
+          "nba.p.6596"
+        ],
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.03",
+        "t.14"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.03",
+      "transaction_id": "move:nba.p.10278:2026-11-30:2026-12-13",
+      "type": "move"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.14",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10280",
+      "player_name": "Terrence Shannon Jr.",
+      "team_context": {
+        "t.05": [
+          "nba.p.10048",
+          "nba.p.10092",
+          "nba.p.10275",
+          "nba.p.10280",
+          "nba.p.5324",
+          "nba.p.5602",
+          "nba.p.5840",
+          "nba.p.5858",
+          "nba.p.6076",
+          "nba.p.6164",
+          "nba.p.6216",
+          "nba.p.6395",
+          "nba.p.6420"
+        ],
+        "t.14": [
+          "nba.p.10278",
+          "nba.p.10280",
+          "nba.p.4912",
+          "nba.p.5012",
+          "nba.p.6017",
+          "nba.p.6218",
+          "nba.p.6402",
+          "nba.p.6417",
+          "nba.p.6441",
+          "nba.p.6551",
+          "nba.p.6558",
+          "nba.p.6606",
+          "nba.p.6698"
+        ]
+      },
+      "team_ids": [
+        "t.05",
+        "t.14"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.05",
+      "transaction_id": "move:nba.p.10280:2026-11-30:2026-12-13",
+      "type": "move"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.02",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5292",
+      "player_name": "Andrew Wiggins",
+      "team_context": {
+        "t.02": [
+          "nba.p.10316",
+          "nba.p.10444",
+          "nba.p.10450",
+          "nba.p.10574",
+          "nba.p.4472",
+          "nba.p.5292",
+          "nba.p.6015",
+          "nba.p.6022",
+          "nba.p.6166",
+          "nba.p.6418",
+          "nba.p.6514",
+          "nba.p.6580",
+          "nba.p.6711"
+        ],
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5292",
+          "nba.p.5294",
+          "nba.p.5295",
+          "nba.p.5475",
+          "nba.p.6032",
+          "nba.p.6044",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.02",
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.18",
+      "transaction_id": "move:nba.p.5292:2026-11-30:2026-12-13",
+      "type": "move"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.09",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6030",
+      "player_name": "Kevin Huerter",
+      "team_context": {
+        "t.02": [
+          "nba.p.10316",
+          "nba.p.10444",
+          "nba.p.10450",
+          "nba.p.4472",
+          "nba.p.6015",
+          "nba.p.6022",
+          "nba.p.6030",
+          "nba.p.6166",
+          "nba.p.6418",
+          "nba.p.6514",
+          "nba.p.6580",
+          "nba.p.6711"
+        ],
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.02",
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.02",
+      "transaction_id": "move:nba.p.6030:2026-11-30:2026-12-13",
+      "type": "move"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.09",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6038",
+      "player_name": "Robert Williams III",
+      "team_context": {
+        "t.06": [
+          "nba.p.10276",
+          "nba.p.10288",
+          "nba.p.10290",
+          "nba.p.10579",
+          "nba.p.10585",
+          "nba.p.10595",
+          "nba.p.6038",
+          "nba.p.6171",
+          "nba.p.6401",
+          "nba.p.6404",
+          "nba.p.6513",
+          "nba.p.6550"
+        ],
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.06",
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.06",
+      "transaction_id": "move:nba.p.6038:2026-11-30:2026-12-13",
+      "type": "move"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.10443",
+      "player_name": "Collin Murray-Boyles",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ]
+      },
+      "team_ids": [
+        "t.08"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.10443:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.4622",
+      "player_name": "Jrue Holiday",
+      "team_context": {
+        "t.15": [
+          "nba.p.10265",
+          "nba.p.10447",
+          "nba.p.10617",
+          "nba.p.4622",
+          "nba.p.5197",
+          "nba.p.5836",
+          "nba.p.5842",
+          "nba.p.6355",
+          "nba.p.6403",
+          "nba.p.6692",
+          "nba.p.6694",
+          "nba.p.6707"
+        ]
+      },
+      "team_ids": [
+        "t.15"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.4622:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.4725",
+      "player_name": "Paul George",
+      "team_context": {
+        "t.17": [
+          "nba.p.10107",
+          "nba.p.10592",
+          "nba.p.4725",
+          "nba.p.5601",
+          "nba.p.5638",
+          "nba.p.5765",
+          "nba.p.6173",
+          "nba.p.6267",
+          "nba.p.6564",
+          "nba.p.6567",
+          "nba.p.6702"
+        ]
+      },
+      "team_ids": [
+        "t.17"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.4725:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5856",
+      "player_name": "Isaiah Hartenstein",
+      "team_context": {
+        "t.10": [
+          "nba.p.10094",
+          "nba.p.10327",
+          "nba.p.10476",
+          "nba.p.5642",
+          "nba.p.5767",
+          "nba.p.5769",
+          "nba.p.5856",
+          "nba.p.6023",
+          "nba.p.6275",
+          "nba.p.6499",
+          "nba.p.6549"
+        ]
+      },
+      "team_ids": [
+        "t.10"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.5856:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6014",
+      "player_name": "Luka Dončić",
+      "team_context": {
+        "t.03": [
+          "nba.p.10104",
+          "nba.p.10287",
+          "nba.p.10312",
+          "nba.p.5161",
+          "nba.p.5827",
+          "nba.p.5843",
+          "nba.p.6014",
+          "nba.p.6205",
+          "nba.p.6433",
+          "nba.p.6596",
+          "nba.p.6720"
+        ]
+      },
+      "team_ids": [
+        "t.03"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6014:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "O",
+      "player_id": "nba.p.6165",
+      "player_name": "RJ Barrett",
+      "team_context": {
+        "t.12": [
+          "nba.p.10454",
+          "nba.p.10590",
+          "nba.p.4901",
+          "nba.p.5432",
+          "nba.p.5506",
+          "nba.p.5640",
+          "nba.p.5663",
+          "nba.p.6016",
+          "nba.p.6165",
+          "nba.p.6170",
+          "nba.p.6217"
+        ]
+      },
+      "team_ids": [
+        "t.12"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6165:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6418",
+      "player_name": "Payton Pritchard",
+      "team_context": {
+        "t.02": [
+          "nba.p.10316",
+          "nba.p.10444",
+          "nba.p.10450",
+          "nba.p.10574",
+          "nba.p.4472",
+          "nba.p.5292",
+          "nba.p.6015",
+          "nba.p.6022",
+          "nba.p.6166",
+          "nba.p.6418",
+          "nba.p.6514",
+          "nba.p.6580",
+          "nba.p.6711"
+        ]
+      },
+      "team_ids": [
+        "t.02"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6418:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6562",
+      "player_name": "Jalen Johnson",
+      "team_context": {
+        "t.09": [
+          "nba.p.10108",
+          "nba.p.10296",
+          "nba.p.10304",
+          "nba.p.10496",
+          "nba.p.5327",
+          "nba.p.5835",
+          "nba.p.6030",
+          "nba.p.6038",
+          "nba.p.6167",
+          "nba.p.6562",
+          "nba.p.6691",
+          "nba.p.6693"
+        ]
+      },
+      "team_ids": [
+        "t.09"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6562:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6581",
+      "player_name": "Neemias Queta",
+      "team_context": {
+        "t.11": [
+          "nba.p.10096",
+          "nba.p.10340",
+          "nba.p.4563",
+          "nba.p.5352",
+          "nba.p.5747",
+          "nba.p.6174",
+          "nba.p.6253",
+          "nba.p.6516",
+          "nba.p.6581",
+          "nba.p.6632",
+          "nba.p.6703",
+          "nba.p.6745"
+        ]
+      },
+      "team_ids": [
+        "t.11"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6581:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": null,
+      "new_status": "O",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6694",
+      "player_name": "Keegan Murray",
+      "team_context": {
+        "t.15": [
+          "nba.p.10265",
+          "nba.p.10447",
+          "nba.p.10617",
+          "nba.p.4622",
+          "nba.p.5197",
+          "nba.p.5836",
+          "nba.p.5842",
+          "nba.p.6355",
+          "nba.p.6403",
+          "nba.p.6692",
+          "nba.p.6694",
+          "nba.p.6707"
+        ]
+      },
+      "team_ids": [
+        "t.15"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": null,
+      "transaction_id": "out:nba.p.6694:2026-11-30:2026-12-13",
+      "type": "out"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.08",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.5637",
+      "player_name": "Buddy Hield",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ],
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5637",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6597",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.08",
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.16",
+      "transaction_id": "trade:nba.p.5637:2026-11-30:2026-12-13",
+      "type": "trade"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.16",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6018",
+      "player_name": "Wendell Carter Jr.",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.6018",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6037",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6697",
+          "nba.p.6733"
+        ],
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.10289",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6018",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.08",
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.08",
+      "transaction_id": "trade:nba.p.6018:2026-11-30:2026-12-13",
+      "type": "trade"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.08",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6032",
+      "player_name": "Grayson Allen",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ],
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5292",
+          "nba.p.5294",
+          "nba.p.5295",
+          "nba.p.5475",
+          "nba.p.6032",
+          "nba.p.6044",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.08",
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.18",
+      "transaction_id": "trade:nba.p.6032:2026-11-30:2026-12-13",
+      "type": "trade"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.18",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6037",
+      "player_name": "Landry Shamet",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.6018",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6037",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6697",
+          "nba.p.6733"
+        ],
+        "t.18": [
+          "nba.p.10571",
+          "nba.p.10599",
+          "nba.p.4612",
+          "nba.p.4897",
+          "nba.p.5294",
+          "nba.p.5475",
+          "nba.p.6037",
+          "nba.p.6044",
+          "nba.p.6057",
+          "nba.p.6212"
+        ]
+      },
+      "team_ids": [
+        "t.08",
+        "t.18"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.08",
+      "transaction_id": "trade:nba.p.6037:2026-11-30:2026-12-13",
+      "type": "trade"
+    },
+    {
+      "from_day": "2026-11-30",
+      "from_team": "t.08",
+      "new_status": "",
+      "occurred_on": "2026-12-13",
+      "old_status": "",
+      "player_id": "nba.p.6597",
+      "player_name": "Aaron Wiggins",
+      "team_context": {
+        "t.08": [
+          "nba.p.10115",
+          "nba.p.10443",
+          "nba.p.10582",
+          "nba.p.5637",
+          "nba.p.6025",
+          "nba.p.6028",
+          "nba.p.6032",
+          "nba.p.6413",
+          "nba.p.6450",
+          "nba.p.6559",
+          "nba.p.6597",
+          "nba.p.6697",
+          "nba.p.6733"
+        ],
+        "t.16": [
+          "nba.p.10065",
+          "nba.p.10274",
+          "nba.p.4840",
+          "nba.p.4896",
+          "nba.p.5637",
+          "nba.p.5660",
+          "nba.p.5832",
+          "nba.p.6073",
+          "nba.p.6208",
+          "nba.p.6512",
+          "nba.p.6597",
+          "nba.p.6754"
+        ]
+      },
+      "team_ids": [
+        "t.08",
+        "t.16"
+      ],
+      "to_day": "2026-12-13",
+      "to_team": "t.16",
+      "transaction_id": "trade:nba.p.6597:2026-11-30:2026-12-13",
+      "type": "trade"
+    }
+  ],
+  "week": 7,
+  "week_end": "2026-12-13",
+  "week_start": "2026-11-30"
+}
