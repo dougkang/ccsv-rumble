@@ -25,7 +25,7 @@ def run_with(client, tmp_path: Path):
         RunPlan(SEASON, (1,), (), 1),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=client,
+        article_provider=client,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )

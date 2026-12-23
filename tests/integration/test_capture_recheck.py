@@ -42,7 +42,7 @@ def _run(tmp_path: Path, plan: RunPlan, rows, *, roster_size: int = 10):
         plan,
         source=source,
         store=ArchiveStore(tmp_path / "archive"),
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-11-03",
         projections_path=tmp_path / "no-projections.csv",
     )

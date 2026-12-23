@@ -25,6 +25,7 @@ from . import config
 from .archive import diff as archive_diff
 from .archive.store import ArchiveStore, EntryPaths
 from .article.generate import generate_article, generate_draft_recap
+from .article.providers import ArticleProvider
 from .article.validate import validate_article, validate_draft_recap
 from .fetch import draft as draft_source
 from .fetch import rosters as roster_source
@@ -399,7 +400,7 @@ def build_week_page(
     previous_ranks: dict[TeamId, int] | None,
     is_current_week: bool,
     generated_at: str,
-    anthropic_client: Any | None,
+    article_provider: ArticleProvider | None,
     notification: Notification,
     projections: ProjectionSnapshot | None,
     is_week_zero: bool = False,
@@ -495,10 +496,10 @@ def build_week_page(
     # gives no sign the section is missing.
     write_recap = is_week_zero and draft_results is not None
     # Only a notification when an article was actually possible. On a
-    # rankings-only deployment -- no ANTHROPIC_API_KEY -- there was never going
+    # rankings-only deployment -- no article provider -- there was never going
     # to be a recap, so reporting its absence would fire every run and train
     # the maintainer to ignore the one channel Principle II has.
-    if is_week_zero and draft_results is None and anthropic_client is not None:
+    if is_week_zero and draft_results is None and article_provider is not None:
         log.warning(
             "week 0 draft results unavailable or incomplete; publishing the "
             "ranking with no article (FR-049)"
@@ -508,11 +509,11 @@ def build_week_page(
         )
 
     article: Article | None = None
-    if anthropic_client is not None and (write_recap or not is_week_zero):
+    if article_provider is not None and (write_recap or not is_week_zero):
         article = (
-            generate_draft_recap(report_public, draft_results, anthropic_client)
+            generate_draft_recap(report_public, draft_results, article_provider)
             if write_recap and draft_results is not None
-            else generate_article(report_public, anthropic_client)
+            else generate_article(report_public, article_provider)
         )
         if article.content is not None:
             outcome = (
@@ -556,7 +557,7 @@ def execute(
     provider: LeagueDataProvider | None = None,
     source: LeagueSource | None = None,
     store: ArchiveStore,
-    anthropic_client: Any | None,
+    article_provider: ArticleProvider | None,
     generated_at: str,
     projections_path: Path,
     rosters_path: Path | None = None,
@@ -737,7 +738,7 @@ def execute(
             previous_ranks=previous_ranks,
             is_current_week=(week == plan.current_week),
             generated_at=generated_at,
-            anthropic_client=anthropic_client,
+            article_provider=article_provider,
             notification=result.notification,
             projections=projections,
             is_week_zero=(week == 0),

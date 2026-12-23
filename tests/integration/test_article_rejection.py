@@ -173,7 +173,7 @@ def test_a_rejected_article_is_archived_with_its_reasons(
         RunPlan(SEASON, (1,), (), 1),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=FakeAnthropic(behavior="fabricate"),
+        article_provider=FakeAnthropic(behavior="fabricate"),
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )

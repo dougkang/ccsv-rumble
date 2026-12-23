@@ -28,7 +28,7 @@ def archived(tmp_path: Path, fake_snapshot_builder) -> ArchiveStore:
         RunPlan(SEASON, (1, 2, 3), (), 3),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=FakeAnthropic(),
+        article_provider=FakeAnthropic(),
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )
@@ -90,7 +90,7 @@ def test_replay_resolves_the_requested_entry(
         RunPlan(SEASON, (), (2,), 3),
         provider=FakeProvider(),
         store=archived,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )
@@ -123,7 +123,7 @@ def test_replay_matches_execute_output(
         RunPlan(SEASON, (1, 2, 3, 4), (), 4),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )
@@ -154,7 +154,7 @@ def test_rank_history_chart_replays_byte_identical(
         RunPlan(SEASON, (1, 2, 3), (), 3),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=FakeAnthropic(),
+        article_provider=FakeAnthropic(),
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )
