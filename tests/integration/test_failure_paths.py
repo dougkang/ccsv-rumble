@@ -36,7 +36,7 @@ def test_a_fetch_failure_produces_no_pages(
             RunPlan(SEASON, (1,), (), 1),
             provider=provider,
             store=store,
-            anthropic_client=None,
+            article_provider=None,
             generated_at="2026-10-27",
             projections_path=tmp_path / "missing.csv",
         )
@@ -57,7 +57,7 @@ def test_a_mid_backfill_failure_publishes_nothing_at_all(
             RunPlan(SEASON, (1, 2, 3), (), 3),
             provider=provider,
             store=store,
-            anthropic_client=FakeAnthropic(),
+            article_provider=FakeAnthropic(),
             generated_at="2026-10-27",
             projections_path=tmp_path / "missing.csv",
         )

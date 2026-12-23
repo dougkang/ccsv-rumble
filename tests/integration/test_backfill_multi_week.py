@@ -34,7 +34,7 @@ def seeded(tmp_path: Path, fake_snapshot_builder) -> ArchiveStore:
         plan,
         provider=provider,
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )
@@ -47,7 +47,7 @@ def run_backfill(store: ArchiveStore, tmp_path: Path, client):
         plan,
         provider=FakeProvider(),
         store=store,
-        anthropic_client=client,
+        article_provider=client,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )

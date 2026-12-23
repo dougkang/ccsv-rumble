@@ -9,6 +9,7 @@ from typing import Any
 
 import pytest
 
+from ccsv_rumble.article.providers import AnthropicProvider
 from tests.conftest import make_snapshot
 
 
@@ -77,7 +78,7 @@ class _Response:
     stop_details: Any = None
 
 
-class FakeAnthropic:
+class FakeAnthropic(AnthropicProvider):
     """Stands in for the SDK client.
 
     Recovers the teams and week from the real prompt rather than being handed
@@ -89,6 +90,7 @@ class FakeAnthropic:
         behavior: str = "ok",
         fail_weeks: set[int] | None = None,
     ) -> None:
+        super().__init__(client=self)
         self.behavior = behavior
         self.fail_weeks = fail_weeks or set()
         self.calls: list[int] = []

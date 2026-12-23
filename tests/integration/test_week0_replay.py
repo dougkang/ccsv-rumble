@@ -53,7 +53,7 @@ def published(tmp_path: Path, week_zero) -> tuple[ArchiveStore, str, Path]:
         RunPlan(SEASON, (), (), 0),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-22",
         projections_path=live,
         rosters_path=rosters,

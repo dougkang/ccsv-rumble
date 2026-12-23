@@ -133,7 +133,8 @@ PUBLISH_BRANCH_DEFAULT: Final[str] = "pages"
 PAGE_WEIGHT_BUDGET_BYTES: Final[int] = 500_000
 
 # --- Article generation -------------------------------------------------------
-ARTICLE_MODEL: Final[str] = "claude-opus-5"
+ANTHROPIC_ARTICLE_MODEL: Final[str] = "claude-opus-5"
+OPENAI_ARTICLE_MODEL: Final[str] = "gpt-4.1"
 ARTICLE_MAX_TOKENS: Final[int] = 16_000
 ARTICLE_FALLBACK_BETA: Final[str] = "server-side-fallback-2026-07-01"
 

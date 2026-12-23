@@ -27,6 +27,7 @@ from . import config
 from .archive import serde
 from .archive.store import ArchiveStore
 from .article.generate import ArticleUnavailable  # noqa: F401 -- re-exported
+from .article.providers import AnthropicProvider, ArticleProvider, OpenAIProvider
 from .fetch.captured import CapturedProvider
 from .fetch.projection_provider import ProjectionError
 from .fetch.provider import ProviderError
@@ -124,17 +125,22 @@ def _league_source(args: argparse.Namespace) -> LeagueSource:
     return capture_source(provider)
 
 
-def _anthropic_client():
-    """None when no key is configured -- the rankings-only path (FR-029)."""
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        log.info("ANTHROPIC_API_KEY not set; publishing rankings only")
+def _article_provider(name: str) -> ArticleProvider | None:
+    key = f"{name.upper()}_API_KEY"
+    if not os.environ.get(key):
+        log.info("%s not set; publishing rankings only", key)
         return None
     try:
+        if name == "openai":
+            import openai
+
+            return OpenAIProvider(openai.OpenAI())
         import anthropic
-    except ImportError:
-        log.warning("anthropic SDK unavailable; publishing rankings only")
+
+        return AnthropicProvider(anthropic.Anthropic())
+    except Exception as exc:
+        log.warning("Cannot initialize %s (%s); publishing rankings only", name, type(exc).__name__)
         return None
-    return anthropic.Anthropic()
 
 
 def _notifier():
@@ -250,7 +256,7 @@ def cmd_run(args: argparse.Namespace, *, dry_run: bool = False) -> int:
             plan,
             source=source,
             store=store,
-            anthropic_client=None if dry_run and args.no_article else _anthropic_client(),
+            article_provider=None if args.no_article else _article_provider(args.article_provider),
             generated_at=generated_at,
             projections_path=Path(args.projections),
             rosters_path=Path(args.rosters) if getattr(args, "rosters", None) else None,
@@ -697,7 +703,7 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--no-backfill", action="store_true")
     run.add_argument("--recheck-weeks", type=int, default=None)
     run.add_argument("--branch", default=config.PUBLISH_BRANCH_DEFAULT)
-    run.set_defaults(from_archive=False, no_article=False, out="build")
+    run.set_defaults(from_archive=False, out="build")
 
     dry = sub.add_parser("dry-run", help="everything except publishing")
     common(dry)
@@ -706,7 +712,13 @@ def build_parser() -> argparse.ArgumentParser:
     dry.add_argument("--no-backfill", action="store_true")
     dry.add_argument("--recheck-weeks", type=int, default=None)
     dry.add_argument("--from-archive", action="store_true")
-    dry.add_argument("--no-article", action="store_true")
+    for command in (run, dry):
+        articles = command.add_mutually_exclusive_group()
+        articles.add_argument("--no-article", action="store_true", help="skip article generation")
+        articles.add_argument(
+            "--article-provider", choices=("anthropic", "openai"), default="anthropic",
+            help="write weekly columns and draft recaps with this provider (default: anthropic)",
+        )
     dry.add_argument("--out", default="build")
     dry.set_defaults(branch=config.PUBLISH_BRANCH_DEFAULT)
 
