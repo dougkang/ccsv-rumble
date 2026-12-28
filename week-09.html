@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Week 9 Power Rankings</title>
+<style>/* Inlined at build time. Visual style follows docs/design-philosophy.md, including
+   its project amendments. No third-party font, script, or stylesheet is fetched
+   at page load (constitution Principle IV). Contrast ratios are >= 4.5:1 (light
+   only); layout is readable from 320px with no horizontal scrolling. */
+:root {
+  color-scheme: light;
+  --ink: #111;           /* 18.9:1 on paper */
+  --paper: #fff;
+  --muted: #555;         /* 7.5:1 on paper */
+  --rise: #14783b;
+  --fall: #bf2626;
+  --select: #f5c518;     /* reserved: "yours"/"selected" only; unused on this surface */
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+/* One narrow column, centered in the viewport, so prose stays at a readable measure. */
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Masthead: the page's nameplate. It carries the heaviest rule on the page and
+   floats at the top of the viewport while the page scrolls beneath it. */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  background: var(--paper);
+  border-bottom: 4px solid var(--ink);
+  padding: .5rem 0 .6rem;
+}
+h1 { font-size: 2.8rem; font-weight: 900; letter-spacing: -0.04em; line-height: 1; margin: 0; }
+.dateline { padding-top: .75rem; }
+.back { font-size: 1.8rem; font-weight: 700; line-height: 1; text-decoration: none; }
+
+/* Two roles share the h2 tag, so the class carries the difference. */
+h2.section-divider {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  text-align: center;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: .5rem;
+  margin: 2rem 0 1rem;
+}
+h2.headline {
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-align: left;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: .5rem;
+  margin: 1.5rem 0 .75rem;
+}
+
+/* Sections are set apart from one another by a hairline, dotted and muted, subtler than the h2 rules. */
+main > section + section,
+footer { border-top: 1px dotted var(--muted); }
+main > section + section { padding-top: .5rem; margin-top: 2rem; }
+strong { font-weight: 700; }
+
+.meta { color: var(--muted); margin: 0 0 1rem; font-size: .9rem; }
+.note { color: var(--muted); }
+
+.badge {
+  display: inline;
+  margin-left: .5rem;
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+
+/* Wide content scrolls inside its own container; the body never does. The table
+   stays a real table so it can fill the column. */
+.table-scroll { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+caption { text-align: left; color: var(--muted); font-size: 0.9rem; padding-bottom: .5rem; }
+/* Rows are separated by padding, not lines. The table's one rule sits on the
+   header cells. */
+th, td { text-align: left; padding: .3rem .5rem; }
+thead th {
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--ink);
+}
+/* Rank and Move are the numeric columns: first and last. */
+thead th:first-child, thead th:last-child, tbody th, td.move { text-align: right; }
+tbody th, tbody td { font-size: 0.9rem; }
+tbody th { font-variant-numeric: tabular-nums; width: 3rem; }
+
+.move { font-variant-numeric: tabular-nums; }
+.move-up, .move-down { color: var(--ink); white-space: nowrap; }
+.move-up [role="img"] { color: var(--rise); }
+.move-down [role="img"] { color: var(--fall); }
+.move-flat, .move-new { color: var(--muted); }
+
+/* Article team notes: the standings line, then the prose beneath it. The move
+   span deliberately carries no colour of its own -- it inherits .move-up /
+   .move-down / .move-flat / .move-new so a note reads the same as the table. */
+.team-note { margin: 1rem 0; max-width: 40rem; }
+.team-note-head { margin: 0 0 .15rem; }
+.team-note p { margin: 0; }
+.note-rank { font-variant-numeric: tabular-nums; color: var(--muted); }
+.note-move { font-variant-numeric: tabular-nums; font-size: 0.9rem; }
+
+.plain-list { list-style: none; padding-left: 0; }
+li { margin: .3rem 0; }
+
+p, li { font-size: 1rem; }
+
+a { color: var(--ink); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+footer { margin-top: 2.5rem; padding-top: 1rem; }
+footer p { margin: 0 0 .5rem; }
+
+.rankings tbody td:nth-child(2),
+.rankings tbody td:nth-child(3) { white-space: normal; overflow-wrap: anywhere; }
+
+/* Keep rank, record and movement aligned while the team and manager
+   share a column on phones. */
+@media (max-width: 36rem) {
+  body { padding: 1rem 0.75rem 2rem; }
+  th, td { padding: 0.28rem 0.25rem; }
+  .rankings tr {
+    display: grid;
+    grid-template-columns: 2.75rem minmax(0, 1fr) 4.5rem 4.5rem;
+    align-items: baseline;
+  }
+  .rankings thead th:nth-child(3) { display: none; }
+  .rankings tbody th { width: auto; }
+  .rankings tbody td:nth-child(2) { padding-bottom: 0; }
+  .rankings tbody td:nth-child(3) {
+    grid-area: 2 / 2;
+    padding-top: 0;
+    color: var(--muted);
+    font-size: .8rem;
+  }
+}</style>
+<style>/* Inlined only into pages that carry the rank-history chart, so pages
+   published before it existed replay byte-identical (SC-005). Same floors and
+   banned primitives as style.css.
+
+   One line per team. The current top six take the qualitative palette below,
+   in its listed order by rank (design-philosophy amendment 11); the rest are
+   muted gray. Names stay in ink, so colour is never the only key. No state
+   changes a name's weight, which would shift its width as the pointer moves. Hover,
+   keyboard focus and a tapped selection all trace a team the same way --
+   heavier, cased in paper so it reads across the lines it crosses -- and fade
+   every other line. Only paths scale with the plot. Labels and markers
+   keep their natural size, with two lines available for long names. */
+.chart-frame {
+  --names: min(12.75rem, 42vw);
+  padding: 0 var(--names) 0 1.75rem;
+  margin-top: .75rem;
+}
+.rank-chart {
+  --series-1: #a6cee3;
+  --series-2: #1f78b4;
+  --series-3: #b2df8a;
+  --series-4: #33a02c;
+  --series-5: #fb9a99;
+  --series-6: #e31a1c;
+  --series-7: #fdbf6f;
+  --series-8: #ff7f00;
+  --series-9: #cab2d6;
+  position: relative;
+}
+.rank-chart svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.rank-chart .team.series-1 { color: var(--series-1); }
+.rank-chart .team.series-2 { color: var(--series-2); }
+.rank-chart .team.series-3 { color: var(--series-3); }
+.rank-chart .team.series-4 { color: var(--series-4); }
+.rank-chart .team.series-5 { color: var(--series-5); }
+.rank-chart .team.series-6 { color: var(--series-6); }
+.rank-chart .team.series-7 { color: var(--series-7); }
+.rank-chart .team.series-8 { color: var(--series-8); }
+.rank-chart .team.series-9 { color: var(--series-9); }
+
+/* Overlay each team's plot on the axes. Only the line and its HTML
+   label should receive taps, so lower layers remain selectable. */
+.rank-chart .team { position: absolute; inset: 0; pointer-events: none; color: var(--ink); cursor: pointer; outline: none; }
+.rank-chart path { vector-effect: non-scaling-stroke; }
+.rank-chart .name {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  left: 100%;
+  width: var(--names);
+  pointer-events: auto;
+  padding-left: .5rem;
+  font-size: .75rem;
+  line-height: 1.15;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.rank-chart text { fill: var(--muted); font-size: 0.75rem; font-family: var(--font); font-variant-numeric: tabular-nums; }
+.rank-chart .rule { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1 3; }
+
+.rank-chart .trace,
+.rank-chart .halo,
+.rank-chart .hit { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.rank-chart .trace { stroke: var(--muted); stroke-opacity: .45; stroke-width: 1.25; }
+.rank-chart .halo { stroke: none; stroke-width: 7; }
+.rank-chart .hit { stroke: transparent; stroke-width: 14; pointer-events: stroke; }
+.rank-chart .mark { display: none; fill: currentColor; }
+.rank-chart .projected { fill: var(--paper); stroke: currentColor; stroke-width: 1.5; }
+
+.rank-chart .top .trace { stroke: currentColor; stroke-opacity: 1; stroke-width: 2.5; }
+.rank-chart .top .mark { display: inline; }
+.rank-chart .top .name { color: var(--ink); font-weight: 700; }
+
+.rank-chart .team:hover .trace,
+.rank-chart .team:focus-visible .trace,
+.rank-chart .team.selected .trace { stroke: currentColor; stroke-opacity: 1; stroke-width: 3.5; }
+.rank-chart .team:hover .halo,
+.rank-chart .team:focus-visible .halo,
+.rank-chart .team.selected .halo { stroke: var(--paper); }
+.rank-chart .team:hover .mark,
+.rank-chart .team:focus-visible .mark,
+.rank-chart .team.selected .mark { display: inline; }
+.rank-chart .team:hover .name,
+.rank-chart .team:focus-visible .name,
+.rank-chart .team.selected .name { color: var(--ink); text-decoration: underline; }
+
+/* While one team is traced, every other line steps back, the top six too. */
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .trace { stroke-opacity: .18; }
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .mark { display: none; }
+.rank-chart:has(.team:hover, .team:focus-visible, .team.selected) .team:not(:hover, :focus-visible, .selected) .name { color: var(--muted); }
+
+.rank-table { margin-top: 1rem; }
+.rank-table summary { cursor: pointer; color: var(--muted); font-size: 0.9rem; }
+.rank-table td { text-align: right; font-variant-numeric: tabular-nums; }
+
+.rank-table table { table-layout: fixed; margin-top: .75rem; }
+.rank-table th, .rank-table td { padding-inline: .125rem; white-space: normal; }
+.rank-table th:first-child { width: 34%; text-align: left; overflow-wrap: anywhere; }
+.rank-table thead th { text-align: right; }
+@media (max-width: 36rem) {
+  .rank-table tbody th, .rank-table td { font-size: .8rem; }
+}</style>
+</head>
+<body>
+<!-- provenance: entry=entry-001 algorithm=v1 -->
+<header>
+  <a class="back" href="index.html" aria-label="All weeks">&larr;</a>
+  <h1>Power Rankings</h1>
+</header>
+<div class="dateline">
+  <p class="meta">
+    2026-27 &middot; Week 9  </p>
+</div>
+
+<main>
+<section aria-labelledby="standings-heading">
+  <h2 id="standings-heading" class="section-divider">Rankings</h2>
+  <div class="table-scroll rankings">
+  <table>
+    <caption>Week 9 power rankings, all 18 teams</caption>
+    <thead>
+      <tr>
+        <th scope="col">Rank</th>
+        <th scope="col">Team</th>
+        <th scope="col">Manager</th>
+        <th scope="col">Record</th>
+        <th scope="col">Move</th>
+      </tr>
+    </thead>
+    <tbody>      <tr>
+        <th scope="row">1</th>
+        <td>Lebron’s Coach</td>
+        <td>Noah</td>
+        <td>50-29-2</td>
+        <td class="move move-up"><span role="img" aria-label="up">▲</span> 2</td>
+      </tr>      <tr>
+        <th scope="row">2</th>
+        <td>The Lou Whoppers</td>
+        <td>Paul</td>
+        <td>50-29-2</td>
+        <td class="move move-flat"><span role="img" aria-label="even">-</span></td>
+      </tr>      <tr>
+        <th scope="row">3</th>
+        <td>3rd Rock from the Suns</td>
+        <td>Doug Kang</td>
+        <td>41-40-0</td>
+        <td class="move move-up"><span role="img" aria-label="up">▲</span> 2</td>
+      </tr>      <tr>
+        <th scope="row">4</th>
+        <td>The Wongster</td>
+        <td>Ethan</td>
+        <td>43-37-1</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 3</td>
+      </tr>      <tr>
+        <th scope="row">5</th>
+        <td>God&#39;s Favorite Danny</td>
+        <td>Danny</td>
+        <td>48-30-3</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 1</td>
+      </tr>      <tr>
+        <th scope="row">6</th>
+        <td>🥭 smoothie’s team</td>
+        <td>Yoonho</td>
+        <td>41-38-2</td>
+        <td class="move move-flat"><span role="img" aria-label="even">-</span></td>
+      </tr>      <tr>
+        <th scope="row">7</th>
+        <td>Willy the baller</td>
+        <td>William</td>
+        <td>41-37-3</td>
+        <td class="move move-flat"><span role="img" aria-label="even">-</span></td>
+      </tr>      <tr>
+        <th scope="row">8</th>
+        <td>WEE-TOO-TALL</td>
+        <td>Jonnel</td>
+        <td>29-49-3</td>
+        <td class="move move-up"><span role="img" aria-label="up">▲</span> 4</td>
+      </tr>      <tr>
+        <th scope="row">9</th>
+        <td>Triton Aggies</td>
+        <td>Jung</td>
+        <td>48-32-1</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 1</td>
+      </tr>      <tr>
+        <th scope="row">10</th>
+        <td>Woo-Tang 4eva</td>
+        <td>Woo</td>
+        <td>47-33-1</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 1</td>
+      </tr>      <tr>
+        <th scope="row">11</th>
+        <td>Elsie’s World</td>
+        <td>Daniel</td>
+        <td>39-41-1</td>
+        <td class="move move-flat"><span role="img" aria-label="even">-</span></td>
+      </tr>      <tr>
+        <th scope="row">12</th>
+        <td>The best wongster</td>
+        <td>Keenan</td>
+        <td>34-45-2</td>
+        <td class="move move-up"><span role="img" aria-label="up">▲</span> 3</td>
+      </tr>      <tr>
+        <th scope="row">13</th>
+        <td>Peter Piper Picked a Pick&amp;Roll</td>
+        <td>Peter</td>
+        <td>40-41-0</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 3</td>
+      </tr>      <tr>
+        <th scope="row">14</th>
+        <td>California Burritos</td>
+        <td>Brian</td>
+        <td>36-42-3</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 1</td>
+      </tr>      <tr>
+        <th scope="row">15</th>
+        <td>#14th Scariest Team</td>
+        <td>Paul</td>
+        <td>34-45-2</td>
+        <td class="move move-up"><span role="img" aria-label="up">▲</span> 1</td>
+      </tr>      <tr>
+        <th scope="row">16</th>
+        <td>THE INFIRMARY</td>
+        <td>Ling-jet</td>
+        <td>33-47-1</td>
+        <td class="move move-down"><span role="img" aria-label="down">▼</span> 2</td>
+      </tr>      <tr>
+        <th scope="row">17</th>
+        <td>pau-erful slacker</td>
+        <td>pa</td>
+        <td>33-47-1</td>
+        <td class="move move-flat"><span role="img" aria-label="even">-</span></td>
+      </tr>      <tr>
+        <th scope="row">18</th>
+        <td>Isaac Destroyer of Worlds</td>
+        <td>Isaac</td>
+        <td>27-52-2</td>
+        <td class="move move-flat"><span role="img" aria-label="even">-</span></td>
+      </tr>    </tbody>
+  </table>
+  </div>
+</section>
+
+<section aria-labelledby="history-heading">
+  <h2 id="history-heading" class="section-divider">The Journey</h2>
+  <div class="chart-frame">
+  <div class="rank-chart" id="rank-chart" role="group" aria-labelledby="history-heading">
+    <svg height="594">      <line class="rule" x1="0%" x2="0%" y1="10" y2="566"/>      <line class="rule" x1="11.1%" x2="11.1%" y1="10" y2="566"/>      <line class="rule" x1="22.2%" x2="22.2%" y1="10" y2="566"/>      <line class="rule" x1="33.3%" x2="33.3%" y1="10" y2="566"/>      <line class="rule" x1="44.4%" x2="44.4%" y1="10" y2="566"/>      <line class="rule" x1="55.6%" x2="55.6%" y1="10" y2="566"/>      <line class="rule" x1="66.7%" x2="66.7%" y1="10" y2="566"/>      <line class="rule" x1="77.8%" x2="77.8%" y1="10" y2="566"/>      <line class="rule" x1="88.9%" x2="88.9%" y1="10" y2="566"/>      <line class="rule" x1="100%" x2="100%" y1="10" y2="566"/>      <text class="tick" x="-8" y="20" text-anchor="end">1</text>      <text class="tick" x="-8" y="52" text-anchor="end">2</text>      <text class="tick" x="-8" y="84" text-anchor="end">3</text>      <text class="tick" x="-8" y="116" text-anchor="end">4</text>      <text class="tick" x="-8" y="148" text-anchor="end">5</text>      <text class="tick" x="-8" y="180" text-anchor="end">6</text>      <text class="tick" x="-8" y="212" text-anchor="end">7</text>      <text class="tick" x="-8" y="244" text-anchor="end">8</text>      <text class="tick" x="-8" y="276" text-anchor="end">9</text>      <text class="tick" x="-8" y="308" text-anchor="end">10</text>      <text class="tick" x="-8" y="340" text-anchor="end">11</text>      <text class="tick" x="-8" y="372" text-anchor="end">12</text>      <text class="tick" x="-8" y="404" text-anchor="end">13</text>      <text class="tick" x="-8" y="436" text-anchor="end">14</text>      <text class="tick" x="-8" y="468" text-anchor="end">15</text>      <text class="tick" x="-8" y="500" text-anchor="end">16</text>      <text class="tick" x="-8" y="532" text-anchor="end">17</text>      <text class="tick" x="-8" y="564" text-anchor="end">18</text>      <text class="tick" x="0%" y="586" text-anchor="middle">Wk 0</text>      <text class="tick" x="33.3%" y="586" text-anchor="middle">Wk 3</text>      <text class="tick" x="66.7%" y="586" text-anchor="middle">Wk 6</text>      <text class="tick" x="100%" y="586" text-anchor="middle">Wk 9</text>    </svg>    <div class="team" aria-label="18. Isaac Destroyer of Worlds: Wk 0: 16, Wk 1: 17, Wk 2: 16, Wk 3: 16, Wk 4: 18, Wk 5: 18, Wk 6: 16, Wk 7: 18, Wk 8: 18, Wk 9: 18">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 496L11.1 528L22.2 496L33.3 496L44.4 560L55.6 560L66.7 496L77.8 560L88.9 560L100 560"/>
+          <path class="trace" d="M0 496L11.1 528L22.2 496L33.3 496L44.4 560L55.6 560L66.7 496L77.8 560L88.9 560L100 560"/>
+          <path class="hit" d="M0 496L11.1 528L22.2 496L33.3 496L44.4 560L55.6 560L66.7 496L77.8 560L88.9 560L100 560"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="496" r="3"/>        <circle class="mark" cx="11.1%" cy="528" r="3"/>        <circle class="mark" cx="22.2%" cy="496" r="3"/>        <circle class="mark" cx="33.3%" cy="496" r="3"/>        <circle class="mark" cx="44.4%" cy="560" r="3"/>        <circle class="mark" cx="55.6%" cy="560" r="3"/>        <circle class="mark" cx="66.7%" cy="496" r="3"/>        <circle class="mark" cx="77.8%" cy="560" r="3"/>        <circle class="mark" cx="88.9%" cy="560" r="3"/>        <circle class="mark" cx="100%" cy="560" r="3"/>      </svg>
+      <span class="name" style="top: 544px; height: 32px">Isaac Destroyer of Worlds</span>
+    </div>    <div class="team" aria-label="17. pau-erful slacker: Wk 0: 10, Wk 1: 10, Wk 2: 4, Wk 3: 10, Wk 4: 12, Wk 5: 9, Wk 6: 17, Wk 7: 17, Wk 8: 17, Wk 9: 17">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 304L11.1 304L22.2 112L33.3 304L44.4 368L55.6 272L66.7 528L77.8 528L88.9 528L100 528"/>
+          <path class="trace" d="M0 304L11.1 304L22.2 112L33.3 304L44.4 368L55.6 272L66.7 528L77.8 528L88.9 528L100 528"/>
+          <path class="hit" d="M0 304L11.1 304L22.2 112L33.3 304L44.4 368L55.6 272L66.7 528L77.8 528L88.9 528L100 528"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="304" r="3"/>        <circle class="mark" cx="11.1%" cy="304" r="3"/>        <circle class="mark" cx="22.2%" cy="112" r="3"/>        <circle class="mark" cx="33.3%" cy="304" r="3"/>        <circle class="mark" cx="44.4%" cy="368" r="3"/>        <circle class="mark" cx="55.6%" cy="272" r="3"/>        <circle class="mark" cx="66.7%" cy="528" r="3"/>        <circle class="mark" cx="77.8%" cy="528" r="3"/>        <circle class="mark" cx="88.9%" cy="528" r="3"/>        <circle class="mark" cx="100%" cy="528" r="3"/>      </svg>
+      <span class="name" style="top: 512px; height: 32px">pau-erful slacker</span>
+    </div>    <div class="team" aria-label="16. THE INFIRMARY: Wk 0: 15, Wk 1: 11, Wk 2: 17, Wk 3: 18, Wk 4: 17, Wk 5: 15, Wk 6: 13, Wk 7: 13, Wk 8: 14, Wk 9: 16">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 464L11.1 336L22.2 528L33.3 560L44.4 528L55.6 464L66.7 400L77.8 400L88.9 432L100 496"/>
+          <path class="trace" d="M0 464L11.1 336L22.2 528L33.3 560L44.4 528L55.6 464L66.7 400L77.8 400L88.9 432L100 496"/>
+          <path class="hit" d="M0 464L11.1 336L22.2 528L33.3 560L44.4 528L55.6 464L66.7 400L77.8 400L88.9 432L100 496"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="464" r="3"/>        <circle class="mark" cx="11.1%" cy="336" r="3"/>        <circle class="mark" cx="22.2%" cy="528" r="3"/>        <circle class="mark" cx="33.3%" cy="560" r="3"/>        <circle class="mark" cx="44.4%" cy="528" r="3"/>        <circle class="mark" cx="55.6%" cy="464" r="3"/>        <circle class="mark" cx="66.7%" cy="400" r="3"/>        <circle class="mark" cx="77.8%" cy="400" r="3"/>        <circle class="mark" cx="88.9%" cy="432" r="3"/>        <circle class="mark" cx="100%" cy="496" r="3"/>      </svg>
+      <span class="name" style="top: 480px; height: 32px">THE INFIRMARY</span>
+    </div>    <div class="team" aria-label="15. #14th Scariest Team: Wk 0: 13, Wk 1: 16, Wk 2: 13, Wk 3: 13, Wk 4: 15, Wk 5: 16, Wk 6: 18, Wk 7: 16, Wk 8: 16, Wk 9: 15">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 400L11.1 496L22.2 400L33.3 400L44.4 464L55.6 496L66.7 560L77.8 496L88.9 496L100 464"/>
+          <path class="trace" d="M0 400L11.1 496L22.2 400L33.3 400L44.4 464L55.6 496L66.7 560L77.8 496L88.9 496L100 464"/>
+          <path class="hit" d="M0 400L11.1 496L22.2 400L33.3 400L44.4 464L55.6 496L66.7 560L77.8 496L88.9 496L100 464"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="400" r="3"/>        <circle class="mark" cx="11.1%" cy="496" r="3"/>        <circle class="mark" cx="22.2%" cy="400" r="3"/>        <circle class="mark" cx="33.3%" cy="400" r="3"/>        <circle class="mark" cx="44.4%" cy="464" r="3"/>        <circle class="mark" cx="55.6%" cy="496" r="3"/>        <circle class="mark" cx="66.7%" cy="560" r="3"/>        <circle class="mark" cx="77.8%" cy="496" r="3"/>        <circle class="mark" cx="88.9%" cy="496" r="3"/>        <circle class="mark" cx="100%" cy="464" r="3"/>      </svg>
+      <span class="name" style="top: 448px; height: 32px">#14th Scariest Team</span>
+    </div>    <div class="team" aria-label="14. California Burritos: Wk 0: 12, Wk 1: 4, Wk 2: 2, Wk 3: 7, Wk 4: 5, Wk 5: 11, Wk 6: 9, Wk 7: 12, Wk 8: 13, Wk 9: 14">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 368L11.1 112L22.2 48L33.3 208L44.4 144L55.6 336L66.7 272L77.8 368L88.9 400L100 432"/>
+          <path class="trace" d="M0 368L11.1 112L22.2 48L33.3 208L44.4 144L55.6 336L66.7 272L77.8 368L88.9 400L100 432"/>
+          <path class="hit" d="M0 368L11.1 112L22.2 48L33.3 208L44.4 144L55.6 336L66.7 272L77.8 368L88.9 400L100 432"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="368" r="3"/>        <circle class="mark" cx="11.1%" cy="112" r="3"/>        <circle class="mark" cx="22.2%" cy="48" r="3"/>        <circle class="mark" cx="33.3%" cy="208" r="3"/>        <circle class="mark" cx="44.4%" cy="144" r="3"/>        <circle class="mark" cx="55.6%" cy="336" r="3"/>        <circle class="mark" cx="66.7%" cy="272" r="3"/>        <circle class="mark" cx="77.8%" cy="368" r="3"/>        <circle class="mark" cx="88.9%" cy="400" r="3"/>        <circle class="mark" cx="100%" cy="432" r="3"/>      </svg>
+      <span class="name" style="top: 416px; height: 32px">California Burritos</span>
+    </div>    <div class="team" aria-label="13. Peter Piper Picked a Pick&amp;Roll: Wk 0: 9, Wk 1: 14, Wk 2: 15, Wk 3: 14, Wk 4: 14, Wk 5: 14, Wk 6: 14, Wk 7: 15, Wk 8: 10, Wk 9: 13">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 272L11.1 432L22.2 464L33.3 432L44.4 432L55.6 432L66.7 432L77.8 464L88.9 304L100 400"/>
+          <path class="trace" d="M0 272L11.1 432L22.2 464L33.3 432L44.4 432L55.6 432L66.7 432L77.8 464L88.9 304L100 400"/>
+          <path class="hit" d="M0 272L11.1 432L22.2 464L33.3 432L44.4 432L55.6 432L66.7 432L77.8 464L88.9 304L100 400"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="272" r="3"/>        <circle class="mark" cx="11.1%" cy="432" r="3"/>        <circle class="mark" cx="22.2%" cy="464" r="3"/>        <circle class="mark" cx="33.3%" cy="432" r="3"/>        <circle class="mark" cx="44.4%" cy="432" r="3"/>        <circle class="mark" cx="55.6%" cy="432" r="3"/>        <circle class="mark" cx="66.7%" cy="432" r="3"/>        <circle class="mark" cx="77.8%" cy="464" r="3"/>        <circle class="mark" cx="88.9%" cy="304" r="3"/>        <circle class="mark" cx="100%" cy="400" r="3"/>      </svg>
+      <span class="name" style="top: 384px; height: 32px">Peter Piper Picked a Pick&amp;Roll</span>
+    </div>    <div class="team" aria-label="12. The best wongster: Wk 0: 8, Wk 1: 7, Wk 2: 14, Wk 3: 15, Wk 4: 13, Wk 5: 12, Wk 6: 15, Wk 7: 14, Wk 8: 15, Wk 9: 12">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 240L11.1 208L22.2 432L33.3 464L44.4 400L55.6 368L66.7 464L77.8 432L88.9 464L100 368"/>
+          <path class="trace" d="M0 240L11.1 208L22.2 432L33.3 464L44.4 400L55.6 368L66.7 464L77.8 432L88.9 464L100 368"/>
+          <path class="hit" d="M0 240L11.1 208L22.2 432L33.3 464L44.4 400L55.6 368L66.7 464L77.8 432L88.9 464L100 368"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="240" r="3"/>        <circle class="mark" cx="11.1%" cy="208" r="3"/>        <circle class="mark" cx="22.2%" cy="432" r="3"/>        <circle class="mark" cx="33.3%" cy="464" r="3"/>        <circle class="mark" cx="44.4%" cy="400" r="3"/>        <circle class="mark" cx="55.6%" cy="368" r="3"/>        <circle class="mark" cx="66.7%" cy="464" r="3"/>        <circle class="mark" cx="77.8%" cy="432" r="3"/>        <circle class="mark" cx="88.9%" cy="464" r="3"/>        <circle class="mark" cx="100%" cy="368" r="3"/>      </svg>
+      <span class="name" style="top: 352px; height: 32px">The best wongster</span>
+    </div>    <div class="team" aria-label="11. Elsie’s World: Wk 0: 2, Wk 1: 2, Wk 2: 3, Wk 3: 3, Wk 4: 8, Wk 5: 10, Wk 6: 8, Wk 7: 11, Wk 8: 11, Wk 9: 11">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 48L11.1 48L22.2 80L33.3 80L44.4 240L55.6 304L66.7 240L77.8 336L88.9 336L100 336"/>
+          <path class="trace" d="M0 48L11.1 48L22.2 80L33.3 80L44.4 240L55.6 304L66.7 240L77.8 336L88.9 336L100 336"/>
+          <path class="hit" d="M0 48L11.1 48L22.2 80L33.3 80L44.4 240L55.6 304L66.7 240L77.8 336L88.9 336L100 336"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="48" r="3"/>        <circle class="mark" cx="11.1%" cy="48" r="3"/>        <circle class="mark" cx="22.2%" cy="80" r="3"/>        <circle class="mark" cx="33.3%" cy="80" r="3"/>        <circle class="mark" cx="44.4%" cy="240" r="3"/>        <circle class="mark" cx="55.6%" cy="304" r="3"/>        <circle class="mark" cx="66.7%" cy="240" r="3"/>        <circle class="mark" cx="77.8%" cy="336" r="3"/>        <circle class="mark" cx="88.9%" cy="336" r="3"/>        <circle class="mark" cx="100%" cy="336" r="3"/>      </svg>
+      <span class="name" style="top: 320px; height: 32px">Elsie’s World</span>
+    </div>    <div class="team" aria-label="10. Woo-Tang 4eva: Wk 0: 1, Wk 1: 1, Wk 2: 10, Wk 3: 6, Wk 4: 9, Wk 5: 8, Wk 6: 7, Wk 7: 8, Wk 8: 9, Wk 9: 10">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 16L11.1 16L22.2 304L33.3 176L44.4 272L55.6 240L66.7 208L77.8 240L88.9 272L100 304"/>
+          <path class="trace" d="M0 16L11.1 16L22.2 304L33.3 176L44.4 272L55.6 240L66.7 208L77.8 240L88.9 272L100 304"/>
+          <path class="hit" d="M0 16L11.1 16L22.2 304L33.3 176L44.4 272L55.6 240L66.7 208L77.8 240L88.9 272L100 304"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="16" r="3"/>        <circle class="mark" cx="11.1%" cy="16" r="3"/>        <circle class="mark" cx="22.2%" cy="304" r="3"/>        <circle class="mark" cx="33.3%" cy="176" r="3"/>        <circle class="mark" cx="44.4%" cy="272" r="3"/>        <circle class="mark" cx="55.6%" cy="240" r="3"/>        <circle class="mark" cx="66.7%" cy="208" r="3"/>        <circle class="mark" cx="77.8%" cy="240" r="3"/>        <circle class="mark" cx="88.9%" cy="272" r="3"/>        <circle class="mark" cx="100%" cy="304" r="3"/>      </svg>
+      <span class="name" style="top: 288px; height: 32px">Woo-Tang 4eva</span>
+    </div>    <div class="team" aria-label="9. Triton Aggies: Wk 0: 5, Wk 1: 5, Wk 2: 1, Wk 3: 1, Wk 4: 3, Wk 5: 5, Wk 6: 10, Wk 7: 10, Wk 8: 8, Wk 9: 9">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 144L11.1 144L22.2 16L33.3 16L44.4 80L55.6 144L66.7 304L77.8 304L88.9 240L100 272"/>
+          <path class="trace" d="M0 144L11.1 144L22.2 16L33.3 16L44.4 80L55.6 144L66.7 304L77.8 304L88.9 240L100 272"/>
+          <path class="hit" d="M0 144L11.1 144L22.2 16L33.3 16L44.4 80L55.6 144L66.7 304L77.8 304L88.9 240L100 272"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="144" r="3"/>        <circle class="mark" cx="11.1%" cy="144" r="3"/>        <circle class="mark" cx="22.2%" cy="16" r="3"/>        <circle class="mark" cx="33.3%" cy="16" r="3"/>        <circle class="mark" cx="44.4%" cy="80" r="3"/>        <circle class="mark" cx="55.6%" cy="144" r="3"/>        <circle class="mark" cx="66.7%" cy="304" r="3"/>        <circle class="mark" cx="77.8%" cy="304" r="3"/>        <circle class="mark" cx="88.9%" cy="240" r="3"/>        <circle class="mark" cx="100%" cy="272" r="3"/>      </svg>
+      <span class="name" style="top: 256px; height: 32px">Triton Aggies</span>
+    </div>    <div class="team" aria-label="8. WEE-TOO-TALL: Wk 0: 4, Wk 1: 3, Wk 2: 12, Wk 3: 12, Wk 4: 11, Wk 5: 13, Wk 6: 12, Wk 7: 7, Wk 8: 12, Wk 9: 8">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 112L11.1 80L22.2 368L33.3 368L44.4 336L55.6 400L66.7 368L77.8 208L88.9 368L100 240"/>
+          <path class="trace" d="M0 112L11.1 80L22.2 368L33.3 368L44.4 336L55.6 400L66.7 368L77.8 208L88.9 368L100 240"/>
+          <path class="hit" d="M0 112L11.1 80L22.2 368L33.3 368L44.4 336L55.6 400L66.7 368L77.8 208L88.9 368L100 240"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="112" r="3"/>        <circle class="mark" cx="11.1%" cy="80" r="3"/>        <circle class="mark" cx="22.2%" cy="368" r="3"/>        <circle class="mark" cx="33.3%" cy="368" r="3"/>        <circle class="mark" cx="44.4%" cy="336" r="3"/>        <circle class="mark" cx="55.6%" cy="400" r="3"/>        <circle class="mark" cx="66.7%" cy="368" r="3"/>        <circle class="mark" cx="77.8%" cy="208" r="3"/>        <circle class="mark" cx="88.9%" cy="368" r="3"/>        <circle class="mark" cx="100%" cy="240" r="3"/>      </svg>
+      <span class="name" style="top: 224px; height: 32px">WEE-TOO-TALL</span>
+    </div>    <div class="team" aria-label="7. Willy the baller: Wk 0: 17, Wk 1: 15, Wk 2: 18, Wk 3: 17, Wk 4: 16, Wk 5: 17, Wk 6: 11, Wk 7: 9, Wk 8: 7, Wk 9: 7">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 528L11.1 464L22.2 560L33.3 528L44.4 496L55.6 528L66.7 336L77.8 272L88.9 208L100 208"/>
+          <path class="trace" d="M0 528L11.1 464L22.2 560L33.3 528L44.4 496L55.6 528L66.7 336L77.8 272L88.9 208L100 208"/>
+          <path class="hit" d="M0 528L11.1 464L22.2 560L33.3 528L44.4 496L55.6 528L66.7 336L77.8 272L88.9 208L100 208"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="528" r="3"/>        <circle class="mark" cx="11.1%" cy="464" r="3"/>        <circle class="mark" cx="22.2%" cy="560" r="3"/>        <circle class="mark" cx="33.3%" cy="528" r="3"/>        <circle class="mark" cx="44.4%" cy="496" r="3"/>        <circle class="mark" cx="55.6%" cy="528" r="3"/>        <circle class="mark" cx="66.7%" cy="336" r="3"/>        <circle class="mark" cx="77.8%" cy="272" r="3"/>        <circle class="mark" cx="88.9%" cy="208" r="3"/>        <circle class="mark" cx="100%" cy="208" r="3"/>      </svg>
+      <span class="name" style="top: 192px; height: 32px">Willy the baller</span>
+    </div>    <div class="team top series-6" aria-label="6. 🥭 smoothie’s team: Wk 0: 6, Wk 1: 13, Wk 2: 11, Wk 3: 11, Wk 4: 10, Wk 5: 6, Wk 6: 6, Wk 7: 6, Wk 8: 6, Wk 9: 6">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 176L11.1 400L22.2 336L33.3 336L44.4 304L55.6 176L66.7 176L77.8 176L88.9 176L100 176"/>
+          <path class="trace" d="M0 176L11.1 400L22.2 336L33.3 336L44.4 304L55.6 176L66.7 176L77.8 176L88.9 176L100 176"/>
+          <path class="hit" d="M0 176L11.1 400L22.2 336L33.3 336L44.4 304L55.6 176L66.7 176L77.8 176L88.9 176L100 176"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="176" r="3"/>        <circle class="mark" cx="11.1%" cy="400" r="3"/>        <circle class="mark" cx="22.2%" cy="336" r="3"/>        <circle class="mark" cx="33.3%" cy="336" r="3"/>        <circle class="mark" cx="44.4%" cy="304" r="3"/>        <circle class="mark" cx="55.6%" cy="176" r="3"/>        <circle class="mark" cx="66.7%" cy="176" r="3"/>        <circle class="mark" cx="77.8%" cy="176" r="3"/>        <circle class="mark" cx="88.9%" cy="176" r="3"/>        <circle class="mark" cx="100%" cy="176" r="3"/>      </svg>
+      <span class="name" style="top: 160px; height: 32px">🥭 smoothie’s team</span>
+    </div>    <div class="team top series-5" aria-label="5. God&#39;s Favorite Danny: Wk 0: 18, Wk 1: 12, Wk 2: 6, Wk 3: 2, Wk 4: 1, Wk 5: 1, Wk 6: 1, Wk 7: 3, Wk 8: 4, Wk 9: 5">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 560L11.1 368L22.2 176L33.3 48L44.4 16L55.6 16L66.7 16L77.8 80L88.9 112L100 144"/>
+          <path class="trace" d="M0 560L11.1 368L22.2 176L33.3 48L44.4 16L55.6 16L66.7 16L77.8 80L88.9 112L100 144"/>
+          <path class="hit" d="M0 560L11.1 368L22.2 176L33.3 48L44.4 16L55.6 16L66.7 16L77.8 80L88.9 112L100 144"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="560" r="3"/>        <circle class="mark" cx="11.1%" cy="368" r="3"/>        <circle class="mark" cx="22.2%" cy="176" r="3"/>        <circle class="mark" cx="33.3%" cy="48" r="3"/>        <circle class="mark" cx="44.4%" cy="16" r="3"/>        <circle class="mark" cx="55.6%" cy="16" r="3"/>        <circle class="mark" cx="66.7%" cy="16" r="3"/>        <circle class="mark" cx="77.8%" cy="80" r="3"/>        <circle class="mark" cx="88.9%" cy="112" r="3"/>        <circle class="mark" cx="100%" cy="144" r="3"/>      </svg>
+      <span class="name" style="top: 128px; height: 32px">God&#39;s Favorite Danny</span>
+    </div>    <div class="team top series-4" aria-label="4. The Wongster: Wk 0: 3, Wk 1: 18, Wk 2: 7, Wk 3: 8, Wk 4: 6, Wk 5: 2, Wk 6: 5, Wk 7: 4, Wk 8: 1, Wk 9: 4">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 80L11.1 560L22.2 208L33.3 240L44.4 176L55.6 48L66.7 144L77.8 112L88.9 16L100 112"/>
+          <path class="trace" d="M0 80L11.1 560L22.2 208L33.3 240L44.4 176L55.6 48L66.7 144L77.8 112L88.9 16L100 112"/>
+          <path class="hit" d="M0 80L11.1 560L22.2 208L33.3 240L44.4 176L55.6 48L66.7 144L77.8 112L88.9 16L100 112"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="80" r="3"/>        <circle class="mark" cx="11.1%" cy="560" r="3"/>        <circle class="mark" cx="22.2%" cy="208" r="3"/>        <circle class="mark" cx="33.3%" cy="240" r="3"/>        <circle class="mark" cx="44.4%" cy="176" r="3"/>        <circle class="mark" cx="55.6%" cy="48" r="3"/>        <circle class="mark" cx="66.7%" cy="144" r="3"/>        <circle class="mark" cx="77.8%" cy="112" r="3"/>        <circle class="mark" cx="88.9%" cy="16" r="3"/>        <circle class="mark" cx="100%" cy="112" r="3"/>      </svg>
+      <span class="name" style="top: 96px; height: 32px">The Wongster</span>
+    </div>    <div class="team top series-3" aria-label="3. 3rd Rock from the Suns: Wk 0: 7, Wk 1: 8, Wk 2: 8, Wk 3: 5, Wk 4: 2, Wk 5: 3, Wk 6: 3, Wk 7: 5, Wk 8: 5, Wk 9: 3">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 208L11.1 240L22.2 240L33.3 144L44.4 48L55.6 80L66.7 80L77.8 144L88.9 144L100 80"/>
+          <path class="trace" d="M0 208L11.1 240L22.2 240L33.3 144L44.4 48L55.6 80L66.7 80L77.8 144L88.9 144L100 80"/>
+          <path class="hit" d="M0 208L11.1 240L22.2 240L33.3 144L44.4 48L55.6 80L66.7 80L77.8 144L88.9 144L100 80"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="208" r="3"/>        <circle class="mark" cx="11.1%" cy="240" r="3"/>        <circle class="mark" cx="22.2%" cy="240" r="3"/>        <circle class="mark" cx="33.3%" cy="144" r="3"/>        <circle class="mark" cx="44.4%" cy="48" r="3"/>        <circle class="mark" cx="55.6%" cy="80" r="3"/>        <circle class="mark" cx="66.7%" cy="80" r="3"/>        <circle class="mark" cx="77.8%" cy="144" r="3"/>        <circle class="mark" cx="88.9%" cy="144" r="3"/>        <circle class="mark" cx="100%" cy="80" r="3"/>      </svg>
+      <span class="name" style="top: 64px; height: 32px">3rd Rock from the Suns</span>
+    </div>    <div class="team top series-2" aria-label="2. The Lou Whoppers: Wk 0: 11, Wk 1: 6, Wk 2: 9, Wk 3: 9, Wk 4: 7, Wk 5: 4, Wk 6: 2, Wk 7: 1, Wk 8: 2, Wk 9: 2">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 336L11.1 176L22.2 272L33.3 272L44.4 208L55.6 112L66.7 48L77.8 16L88.9 48L100 48"/>
+          <path class="trace" d="M0 336L11.1 176L22.2 272L33.3 272L44.4 208L55.6 112L66.7 48L77.8 16L88.9 48L100 48"/>
+          <path class="hit" d="M0 336L11.1 176L22.2 272L33.3 272L44.4 208L55.6 112L66.7 48L77.8 16L88.9 48L100 48"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="336" r="3"/>        <circle class="mark" cx="11.1%" cy="176" r="3"/>        <circle class="mark" cx="22.2%" cy="272" r="3"/>        <circle class="mark" cx="33.3%" cy="272" r="3"/>        <circle class="mark" cx="44.4%" cy="208" r="3"/>        <circle class="mark" cx="55.6%" cy="112" r="3"/>        <circle class="mark" cx="66.7%" cy="48" r="3"/>        <circle class="mark" cx="77.8%" cy="16" r="3"/>        <circle class="mark" cx="88.9%" cy="48" r="3"/>        <circle class="mark" cx="100%" cy="48" r="3"/>      </svg>
+      <span class="name" style="top: 32px; height: 32px">The Lou Whoppers</span>
+    </div>    <div class="team top series-1" aria-label="1. Lebron’s Coach: Wk 0: 14, Wk 1: 9, Wk 2: 5, Wk 3: 4, Wk 4: 4, Wk 5: 7, Wk 6: 4, Wk 7: 2, Wk 8: 3, Wk 9: 1">
+      <svg height="594">
+        <svg class="plot" viewBox="0 0 100 594" preserveAspectRatio="none">
+          <path class="halo" d="M0 432L11.1 272L22.2 144L33.3 112L44.4 112L55.6 208L66.7 112L77.8 48L88.9 80L100 16"/>
+          <path class="trace" d="M0 432L11.1 272L22.2 144L33.3 112L44.4 112L55.6 208L66.7 112L77.8 48L88.9 80L100 16"/>
+          <path class="hit" d="M0 432L11.1 272L22.2 144L33.3 112L44.4 112L55.6 208L66.7 112L77.8 48L88.9 80L100 16"/>
+        </svg>        <circle class="mark projected" cx="0%" cy="432" r="3"/>        <circle class="mark" cx="11.1%" cy="272" r="3"/>        <circle class="mark" cx="22.2%" cy="144" r="3"/>        <circle class="mark" cx="33.3%" cy="112" r="3"/>        <circle class="mark" cx="44.4%" cy="112" r="3"/>        <circle class="mark" cx="55.6%" cy="208" r="3"/>        <circle class="mark" cx="66.7%" cy="112" r="3"/>        <circle class="mark" cx="77.8%" cy="48" r="3"/>        <circle class="mark" cx="88.9%" cy="80" r="3"/>        <circle class="mark" cx="100%" cy="16" r="3"/>      </svg>
+      <span class="name" style="top: 0px; height: 32px">Lebron’s Coach</span>
+    </div>  </div>
+  </div>
+  <details class="rank-table">
+    <summary>Rank by week</summary>
+    <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Team</th>          <th scope="col">Wk 0</th>          <th scope="col">Wk 1</th>          <th scope="col">Wk 2</th>          <th scope="col">Wk 3</th>          <th scope="col">Wk 4</th>          <th scope="col">Wk 5</th>          <th scope="col">Wk 6</th>          <th scope="col">Wk 7</th>        </tr>
+      </thead>
+      <tbody>        <tr>
+          <th scope="row">Lebron’s Coach</th>          <td>14</td>          <td>9</td>          <td>5</td>          <td>4</td>          <td>4</td>          <td>7</td>          <td>4</td>          <td>2</td>        </tr>        <tr>
+          <th scope="row">The Lou Whoppers</th>          <td>11</td>          <td>6</td>          <td>9</td>          <td>9</td>          <td>7</td>          <td>4</td>          <td>2</td>          <td>1</td>        </tr>        <tr>
+          <th scope="row">3rd Rock from the Suns</th>          <td>7</td>          <td>8</td>          <td>8</td>          <td>5</td>          <td>2</td>          <td>3</td>          <td>3</td>          <td>5</td>        </tr>        <tr>
+          <th scope="row">The Wongster</th>          <td>3</td>          <td>18</td>          <td>7</td>          <td>8</td>          <td>6</td>          <td>2</td>          <td>5</td>          <td>4</td>        </tr>        <tr>
+          <th scope="row">God&#39;s Favorite Danny</th>          <td>18</td>          <td>12</td>          <td>6</td>          <td>2</td>          <td>1</td>          <td>1</td>          <td>1</td>          <td>3</td>        </tr>        <tr>
+          <th scope="row">🥭 smoothie’s team</th>          <td>6</td>          <td>13</td>          <td>11</td>          <td>11</td>          <td>10</td>          <td>6</td>          <td>6</td>          <td>6</td>        </tr>        <tr>
+          <th scope="row">Willy the baller</th>          <td>17</td>          <td>15</td>          <td>18</td>          <td>17</td>          <td>16</td>          <td>17</td>          <td>11</td>          <td>9</td>        </tr>        <tr>
+          <th scope="row">WEE-TOO-TALL</th>          <td>4</td>          <td>3</td>          <td>12</td>          <td>12</td>          <td>11</td>          <td>13</td>          <td>12</td>          <td>7</td>        </tr>        <tr>
+          <th scope="row">Triton Aggies</th>          <td>5</td>          <td>5</td>          <td>1</td>          <td>1</td>          <td>3</td>          <td>5</td>          <td>10</td>          <td>10</td>        </tr>        <tr>
+          <th scope="row">Woo-Tang 4eva</th>          <td>1</td>          <td>1</td>          <td>10</td>          <td>6</td>          <td>9</td>          <td>8</td>          <td>7</td>          <td>8</td>        </tr>        <tr>
+          <th scope="row">Elsie’s World</th>          <td>2</td>          <td>2</td>          <td>3</td>          <td>3</td>          <td>8</td>          <td>10</td>          <td>8</td>          <td>11</td>        </tr>        <tr>
+          <th scope="row">The best wongster</th>          <td>8</td>          <td>7</td>          <td>14</td>          <td>15</td>          <td>13</td>          <td>12</td>          <td>15</td>          <td>14</td>        </tr>        <tr>
+          <th scope="row">Peter Piper Picked a Pick&amp;Roll</th>          <td>9</td>          <td>14</td>          <td>15</td>          <td>14</td>          <td>14</td>          <td>14</td>          <td>14</td>          <td>15</td>        </tr>        <tr>
+          <th scope="row">California Burritos</th>          <td>12</td>          <td>4</td>          <td>2</td>          <td>7</td>          <td>5</td>          <td>11</td>          <td>9</td>          <td>12</td>        </tr>        <tr>
+          <th scope="row">#14th Scariest Team</th>          <td>13</td>          <td>16</td>          <td>13</td>          <td>13</td>          <td>15</td>          <td>16</td>          <td>18</td>          <td>16</td>        </tr>        <tr>
+          <th scope="row">THE INFIRMARY</th>          <td>15</td>          <td>11</td>          <td>17</td>          <td>18</td>          <td>17</td>          <td>15</td>          <td>13</td>          <td>13</td>        </tr>        <tr>
+          <th scope="row">pau-erful slacker</th>          <td>10</td>          <td>10</td>          <td>4</td>          <td>10</td>          <td>12</td>          <td>9</td>          <td>17</td>          <td>17</td>        </tr>        <tr>
+          <th scope="row">Isaac Destroyer of Worlds</th>          <td>16</td>          <td>17</td>          <td>16</td>          <td>16</td>          <td>18</td>          <td>18</td>          <td>16</td>          <td>18</td>        </tr>      </tbody>
+    </table>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Team</th>          <th scope="col">Wk 8</th>          <th scope="col">Wk 9</th>        </tr>
+      </thead>
+      <tbody>        <tr>
+          <th scope="row">Lebron’s Coach</th>          <td>3</td>          <td>1</td>        </tr>        <tr>
+          <th scope="row">The Lou Whoppers</th>          <td>2</td>          <td>2</td>        </tr>        <tr>
+          <th scope="row">3rd Rock from the Suns</th>          <td>5</td>          <td>3</td>        </tr>        <tr>
+          <th scope="row">The Wongster</th>          <td>1</td>          <td>4</td>        </tr>        <tr>
+          <th scope="row">God&#39;s Favorite Danny</th>          <td>4</td>          <td>5</td>        </tr>        <tr>
+          <th scope="row">🥭 smoothie’s team</th>          <td>6</td>          <td>6</td>        </tr>        <tr>
+          <th scope="row">Willy the baller</th>          <td>7</td>          <td>7</td>        </tr>        <tr>
+          <th scope="row">WEE-TOO-TALL</th>          <td>12</td>          <td>8</td>        </tr>        <tr>
+          <th scope="row">Triton Aggies</th>          <td>8</td>          <td>9</td>        </tr>        <tr>
+          <th scope="row">Woo-Tang 4eva</th>          <td>9</td>          <td>10</td>        </tr>        <tr>
+          <th scope="row">Elsie’s World</th>          <td>11</td>          <td>11</td>        </tr>        <tr>
+          <th scope="row">The best wongster</th>          <td>15</td>          <td>12</td>        </tr>        <tr>
+          <th scope="row">Peter Piper Picked a Pick&amp;Roll</th>          <td>10</td>          <td>13</td>        </tr>        <tr>
+          <th scope="row">California Burritos</th>          <td>13</td>          <td>14</td>        </tr>        <tr>
+          <th scope="row">#14th Scariest Team</th>          <td>16</td>          <td>15</td>        </tr>        <tr>
+          <th scope="row">THE INFIRMARY</th>          <td>14</td>          <td>16</td>        </tr>        <tr>
+          <th scope="row">pau-erful slacker</th>          <td>17</td>          <td>17</td>        </tr>        <tr>
+          <th scope="row">Isaac Destroyer of Worlds</th>          <td>18</td>          <td>18</td>        </tr>      </tbody>
+    </table>
+    </div>
+  </details>
+  <script>// Purely additive (constitution Principle IV): without this script the chart
+// still shows every line, the top six, and hover tracing. It adds keyboard
+// and tap selection, which keeps one team traced until it is tapped again.
+(function () {
+  var chart = document.getElementById("rank-chart");
+  if (!chart) return;
+  var selected = null;
+  var home = null;
+
+  function select(team) {
+    if (selected) {
+      selected.classList.remove("selected");
+      selected.setAttribute("aria-pressed", "false");
+      // Back to its place, so the top six draw over it again.
+      chart.insertBefore(selected, home);
+    }
+    selected = team === selected ? null : team;
+    if (selected) {
+      home = selected.nextSibling;
+      selected.classList.add("selected");
+      selected.setAttribute("aria-pressed", "true");
+      chart.appendChild(selected);
+    }
+  }
+
+  Array.prototype.forEach.call(chart.querySelectorAll(".team"), function (team) {
+    team.setAttribute("tabindex", "0");
+    team.setAttribute("role", "button");
+    team.setAttribute("aria-pressed", "false");
+    team.addEventListener("click", function () { select(team); });
+    team.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        select(team);
+      }
+    });
+  });
+})();</script>
+</section>
+
+</main>
+
+<footer>
+  <p><a class="back" href="index.html" aria-label="All weeks">&larr;</a></p>
+  <p class="meta">Updated 2026-12-27</p>
+</footer>
+</body>
+</html>
