@@ -20,7 +20,7 @@ week ahead (in `all`, always the week ahead). Its window is that week's dates
 off Yahoo's scoreboard, the same dates the matchup capture records, so ESPN's
 game counts cover exactly the days that will be scored.
 
-Every capture reads its week's dates off the scoreboard. --week-start and
+Dates come from Yahoo's scoreboard or the matchup's daily links. --week-start and
 --week-end (YYYY-MM-DD or YYYYMMDD) override that when the scoreboard's dates
 cannot be read, and name the dates of the one week being captured. They must
 come from the league, not a calendar: the ranking run cross-checks matchup
@@ -449,25 +449,34 @@ def projection_week(what: str, week: int | None, today: date | None = None) -> i
     return current_week(today) + 1
 
 
-def _read_week_dates(script: str, week: int) -> tuple[date, date]:
-    """`week`'s dates off the scoreboard page that is open (research R9).
-
-    Never computed from a calendar: the ranking run cross-checks recorded
-    matchup dates against its calendar, which would then check itself.
-    """
+def _scoreboard_dates(script: str) -> tuple[date, date] | None:
     from ccsv_rumble.cli import DEFAULT_SEASON_START
 
-    dates = parse_week_dates(
+    return parse_week_dates(
         json.loads(run_js(script + "\n__matchup.weekDates()")),
         DEFAULT_SEASON_START.year,
     )
-    if dates is None:
-        raise CaptureError(
-            f"could not read week {week}'s dates off the scoreboard. Pass them "
-            "as --week-start YYYY-MM-DD --week-end YYYY-MM-DD, from the "
-            "league's own scoreboard -- not from a calendar."
-        )
-    return dates
+
+
+def _matchup_dates(script: str, week: int) -> tuple[date, date]:
+    """Read Yahoo's daily links without deriving dates from the ranking calendar."""
+    raw = json.loads(run_js(script + f"\n__matchup.scoringDays({week})"))
+    try:
+        days = sorted({date.fromisoformat(day) for day in raw})
+    except ValueError:
+        days = []
+    # Reject truncated navigation, including missing first or last days.
+    if (
+        days
+        and days[0].weekday() == (1 if week == 1 else 0)
+        and days[-1].weekday() == 6
+        and (days[-1] - days[0]).days + 1 == len(days)
+    ):
+        return days[0], days[-1]
+    raise CaptureError(
+        f"could not read week {week}'s dates from the scoreboard or matchup links. "
+        "Pass --week-start YYYY-MM-DD --week-end YYYY-MM-DD from Yahoo's matchup page."
+    )
 
 
 def _open_scoreboard(league: str, week: int) -> str:
@@ -480,9 +489,25 @@ def _open_scoreboard(league: str, week: int) -> str:
     return _script("yahoo_matchup_capture.js")
 
 
+def _week_pairs(script: str, week: int) -> list[dict]:
+    pairs = json.loads(run_js(script + "\n__matchup.pairs()"))
+    return [p for p in pairs if p["week"] == week]
+
+
 def league_week_dates(league: str, week: int) -> tuple[date, date]:
     """First and last scoring day of `week`, as the league's scoreboard shows them."""
-    dates = _read_week_dates(_open_scoreboard(league, week), week)
+    script = _open_scoreboard(league, week)
+    dates = _scoreboard_dates(script)
+    if dates is None:
+        pairs = _week_pairs(script, week)
+        if not pairs:
+            raise CaptureError(f"week {week} scoreboard shows no matchups")
+        navigate(
+            pairs[0]["url"],
+            ready_js=f'document.querySelector(\'a[href*="/matchup?week={week}&date="]\')',
+            label=f"week {week} matchup dates",
+        )
+        dates = _matchup_dates(script, week)
     print(f"[capture] week {week} runs {dates[0]}..{dates[1]}", file=sys.stderr)
     return dates
 
@@ -524,16 +549,15 @@ def capture_matchups(
 
     With no `week`, the week in progress.
 
-    Week dates come from `dates` when given, else from the scoreboard. With
+    Week dates come from `dates` when given, else from the scoreboard or daily links. With
     neither, the capture refuses rather than computing them (research R9).
     """
     if week is None:
         week = current_week()
     script = _open_scoreboard(league, week)
-    pairs = json.loads(run_js(script + "\n__matchup.pairs()"))
-    pairs = [p for p in pairs if p["week"] == week]
+    pairs = _week_pairs(script, week)
     if dates is None:
-        dates = _read_week_dates(script, week)
+        dates = _scoreboard_dates(script)
     if len(pairs) != teams // 2:
         raise CaptureError(
             f"week {week} scoreboard shows {len(pairs)} matchups, expected {teams // 2}"
@@ -554,6 +578,8 @@ def capture_matchups(
             ),
             label=label,
         )
+        if dates is None:
+            dates = _matchup_dates(script, week)
         got = json.loads(run_js(script + "\n__matchup.grab()"))
         if got.get("error"):
             raise CaptureError(f"{label}: {got['error']}")
