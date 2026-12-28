@@ -92,8 +92,7 @@
      * here: the Python driver accepts the result only if all candidates agree,
      * and a capture with no readable dates is refused rather than guessed.
      *
-     * UNVERIFIED against the live page (specs/005 research R9). If this comes
-     * back empty, pass --week-start/--week-end instead.
+     * Some scoreboards show only the week number. See scoringDays below.
      */
     weekDates() {
       const range = /\b[A-Z][a-z]{2}\w*\.? \d{1,2}\s*[-\u2013\u2014]\s*(?:[A-Z][a-z]{2}\w*\.? )?\d{1,2}\b/;
@@ -104,6 +103,18 @@
         if (text.length < 60 && range.test(text)) found.add(text);
       }
       return JSON.stringify([...found]);
+    },
+
+    // The Totals page links every scoring day, including the year at New Year.
+    scoringDays(week) {
+      const days = new Set();
+      for (const a of document.querySelectorAll('a[href*="/matchup?"]')) {
+        const url = new URL(a.href, location.href);
+        const day = url.searchParams.get("date");
+        if (url.pathname === location.pathname && url.searchParams.get("week") === String(week)
+            && /^\d{4}-\d{2}-\d{2}$/.test(day)) days.add(day);
+      }
+      return JSON.stringify([...days].sort());
     },
 
     grab() {

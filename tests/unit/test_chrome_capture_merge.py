@@ -8,6 +8,7 @@ from __future__ import annotations
 import csv
 import importlib.util
 import io
+import json
 import sys
 from datetime import date
 from pathlib import Path
@@ -260,3 +261,31 @@ def test_the_long_week_gets_its_final_capture(tool, tmp_path: Path) -> None:
     assert tool.weeks_to_capture("matchups", None, snaps, date(2026, 12, 7)) == [7]
     assert tool.weeks_to_capture("dailies", None, snaps, date(2026, 12, 14)) == [7, 8]
     assert tool.projection_week("all", None, date(2026, 12, 14)) == 9
+
+
+def test_week_number_only_scoreboard_uses_first_matchup(tool, monkeypatch):
+    pair = {"week": 9, "team_a": "t.01", "team_b": "t.02", "url": "matchup?week=9"}
+    responses = {
+        "__matchup.pairs()": [pair],
+        "__matchup.weekDates()": [],
+        "__matchup.scoringDays(9)": [f"2026-12-{d}" for d in range(21, 28)],
+        "__matchup.grab()": {"rows": _rows(tool, 9, "100")},
+    }
+    visited = []
+    monkeypatch.setattr(tool, "_open_scoreboard", lambda league, week: "script")
+    monkeypatch.setattr(tool, "navigate", lambda url, **kwargs: visited.append(url))
+    monkeypatch.setattr(tool, "run_js", lambda js: json.dumps(responses[js.splitlines()[-1]]))
+
+    rows = list(csv.DictReader(io.StringIO(tool.capture_matchups("league", 9, teams=2))))
+    assert len(rows) == 2
+    assert all((r["week_start"], r["week_end"]) == ("2026-12-21", "2026-12-27") for r in rows)
+    assert visited == [pair["url"]]
+    assert tool.league_week_dates("league", 9) == (date(2026, 12, 21), date(2026, 12, 27))
+
+
+@pytest.mark.parametrize("missing", [21, 24, 27])
+def test_incomplete_daily_links_require_override(tool, monkeypatch, missing):
+    days = [f"2026-12-{d}" for d in range(21, 28) if d != missing]
+    monkeypatch.setattr(tool, "run_js", lambda js: json.dumps(days))
+    with pytest.raises(tool.CaptureError, match="--week-start"):
+        tool._matchup_dates("script", 9)
