@@ -5,7 +5,7 @@ fantasy basketball league.
 
 Once a week it pulls the full league grid from Yahoo, computes power rankings with the
 all-play algorithm in [`docs/rankings-algorithm-v1.md`](docs/rankings-algorithm-v1.md),
-asks Claude to write a short column about the week, renders static HTML, and pushes it
+optionally asks Claude or OpenAI to write a short column about the week, renders static HTML, and pushes it
 to the `pages` branch.
 
 **Live site:** <https://dgkng.io/ccsv-rumble/>
@@ -24,7 +24,7 @@ by hand, and the archive they write has to be committed by hand too.
 
 ```bash
 uv sync                                    # Python 3.14 + dependencies
-uv run pytest                              # 355 tests, all offline
+uv run pytest                              # offline test suite
 uv run ccsv-rumble dry-run --week 1        # fetch and render, publish nothing
 ```
 
@@ -80,9 +80,26 @@ All secrets come from the environment; none may be passed as arguments.
 | `YAHOO_CLIENT_SECRET` | yes | OAuth2 app credential |
 | `YAHOO_REFRESH_TOKEN` | yes | Long-lived; access tokens derived per run |
 | `YAHOO_LEAGUE_KEY` | yes | e.g. `454.l.XXXXXX` |
-| `ANTHROPIC_API_KEY` | no | Absent → rankings-only page, which is a complete page |
+| `ANTHROPIC_API_KEY` | no | Weekly columns and draft recaps with Anthropic (default) |
+| `OPENAI_API_KEY` | no | Weekly columns and draft recaps with `--article-provider openai` |
 | `GITHUB_TOKEN` | in CI | Supplied automatically by Actions |
 | `GITHUB_REPOSITORY` | in CI | Supplied automatically by Actions |
+
+### Article generation
+
+Both `run` and `dry-run` use Anthropic by default. To use OpenAI (`gpt-4.1`),
+set `OPENAI_API_KEY` in your environment and select it explicitly for each run.
+
+```bash
+uv run ccsv-rumble dry-run --week 8 --article-provider openai
+uv run ccsv-rumble run --week 8 --article-provider openai
+```
+
+The selection applies to all weeks in the run, including backfills and the Week 0
+draft recap. Only the selected provider receives the prompt. Without its key, or
+with `--no-article`, the page includes rankings and events without a write-up.
+A failed request leaves that week without an article. Replay and republish use
+archived articles and require no model credentials.
 
 ### One-time setup
 
@@ -114,8 +131,7 @@ All secrets come from the environment; none may be passed as arguments.
 
    Finally, store the four `YAHOO_*` values as Actions secrets. Everything after that
    is unattended.
-2. **`ANTHROPIC_API_KEY`** — optional. Without it the page publishes rankings and events
-   with no write-up.
+2. **Article generation** — optionally configure the selected provider’s API key above.
 3. **GitHub Pages** — already enabled on the `pages` branch at `/`.
 4. **Enforce HTTPS** once GitHub provisions the certificate:
    ```bash
@@ -189,7 +205,7 @@ article entirely. A recap written from half a draft would confidently describe a
 did not happen, and unlike a missing article, a wrong one looks fine to a reader.
 
 **Without the file the page still publishes** — ranking table, no article section, no
-placeholder, and a notification if `ANTHROPIC_API_KEY` is set. On a rankings-only
+placeholder, and a notification if article generation is enabled. On a rankings-only
 deployment there is no notification, because no recap was ever going to be written.
 
 ### The weekly chore: capture, commit, push

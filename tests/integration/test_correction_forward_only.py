@@ -29,7 +29,7 @@ def run(store: ArchiveStore, tmp_path: Path, plan: RunPlan):
         plan,
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )

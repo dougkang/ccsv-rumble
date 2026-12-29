@@ -41,7 +41,7 @@ def test_unparseable_payload_is_quarantined(
             RunPlan(SEASON, (1,), (), 1),
             provider=FakeProvider(),
             store=store,
-            anthropic_client=None,
+            article_provider=None,
             generated_at="2026-10-27",
             projections_path=tmp_path / "missing.csv",
         )
@@ -66,7 +66,7 @@ def test_quarantine_does_not_create_a_half_built_entry(
             RunPlan(SEASON, (1,), (), 1),
             provider=FakeProvider(),
             store=store,
-            anthropic_client=None,
+            article_provider=None,
             generated_at="2026-10-27",
             projections_path=tmp_path / "missing.csv",
         )
@@ -93,7 +93,7 @@ def test_quarantined_payloads_are_still_scrubbed(tmp_path: Path, monkeypatch) ->
             RunPlan(SEASON, (1,), (), 1),
             provider=LeakyProvider(),
             store=store,
-            anthropic_client=None,
+            article_provider=None,
             generated_at="2026-10-27",
             projections_path=tmp_path / "missing.csv",
         )

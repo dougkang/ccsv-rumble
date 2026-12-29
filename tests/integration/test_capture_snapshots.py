@@ -95,7 +95,7 @@ def test_daily_snapshots_rank_end_to_end_and_archive_the_chosen_rows(tmp_path: P
         RunPlan(SEASON, (), (), 1),
         source=capture_source(_provider(tmp_path)),
         store=ArchiveStore(tmp_path / "archive"),
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=tmp_path / "no-projections.csv",
     )

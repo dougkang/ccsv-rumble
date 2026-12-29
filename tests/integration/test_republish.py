@@ -26,7 +26,7 @@ def site(tmp_path: Path, monkeypatch, fake_snapshot_builder):
         RunPlan(SEASON, (1, 2, 3), (), 3),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=FakeAnthropic(),
+        article_provider=FakeAnthropic(),
         generated_at="2026-11-08",
         projections_path=tmp_path / "missing.csv",
     )

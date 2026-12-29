@@ -45,7 +45,7 @@ def _run(tmp_path: Path, store: ArchiveStore, state: dict) -> object:
         RunPlan(SEASON, (), (), 0),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-22",
         projections_path=Path(state.get("projections", "tests/fixtures/projections-valid.csv")),
         rosters_path=rosters,

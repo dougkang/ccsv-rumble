@@ -40,7 +40,7 @@ def _run(tmp_path: Path, projections: Path = VALID, client=None, *, state=None):
         RunPlan(SEASON, (), (), 0),
         provider=FakeProvider(),
         store=ArchiveStore(tmp_path / "archive"),
-        anthropic_client=client,
+        article_provider=client,
         generated_at="2026-10-22",
         projections_path=projections,
         rosters_path=rosters,

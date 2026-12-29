@@ -39,7 +39,7 @@ def _archive_week0_then_week1(tmp_path: Path) -> tuple[ArchiveStore, object]:
         RunPlan(SEASON, (), (), 0),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-22",
         projections_path=VALID,
         rosters_path=rosters,
@@ -52,7 +52,7 @@ def _archive_week0_then_week1(tmp_path: Path) -> tuple[ArchiveStore, object]:
         RunPlan(SEASON, (), (), 1),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=tmp_path / "missing.csv",
     )
@@ -136,7 +136,7 @@ def test_week2_movement_is_against_the_published_week1_ranking(tmp_path: Path) -
     store = ArchiveStore(tmp_path / "archive")
     rosters = write_rosters_csv(tmp_path / "rosters.csv")
     execute(
-        RunPlan(SEASON, (), (), 0), store=store, anthropic_client=None,
+        RunPlan(SEASON, (), (), 0), store=store, article_provider=None,
         generated_at="2026-10-22", projections_path=VALID, rosters_path=rosters,
     )
     week2 = capture_rows_from_snapshot(
@@ -148,7 +148,7 @@ def test_week2_movement_is_against_the_published_week1_ranking(tmp_path: Path) -
 
     results = {
         week: execute(
-            RunPlan(SEASON, (), (), week), source=source, store=store, anthropic_client=None,
+            RunPlan(SEASON, (), (), week), source=source, store=store, article_provider=None,
             generated_at="2026-11-03", projections_path=VALID, rosters_path=rosters,
         )
         for week in (1, 2)
@@ -188,7 +188,7 @@ def test_week1_with_projections_is_provisional_not_a_projection(
         RunPlan(SEASON, (), (), 1),
         provider=FakeProvider(),
         store=store,
-        anthropic_client=None,
+        article_provider=None,
         generated_at="2026-10-27",
         projections_path=VALID,
     )

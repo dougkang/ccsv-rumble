@@ -33,6 +33,7 @@ from .prompt import (
     build_draft_user_message,
     build_user_message,
 )
+from .providers import ArticleProvider, ArticleResponseError, TokenLimitReached
 
 
 class ArticleUnavailable(RuntimeError):
@@ -42,7 +43,7 @@ class ArticleUnavailable(RuntimeError):
 _NOTE_HEADING_RE = re.compile(r"^\d+\.\s+[^—–]*\([^()]*\)\s*[—–]\s*")
 
 
-def _failed(week: int, reason: str, model: str = config.ARTICLE_MODEL) -> Article:
+def _failed(week: int, reason: str, model: str) -> Article:
     now = datetime.now(UTC)
     return Article(
         week=week,
@@ -67,6 +68,13 @@ def _note_prose(raw: Any) -> str:
     return prose[:1].upper() + prose[1:]
 
 
+def _event_ids(values: Any) -> tuple[str, ...]:
+    # Validation compares these IDs as a set. Reject malformed values before that step.
+    if not isinstance(values, list) or not all(isinstance(value, str) for value in values):
+        raise TypeError("attributed_event_ids must be an array of strings")
+    return tuple(values)
+
+
 def parse_content(payload: dict[str, Any]) -> ArticleContent:
     return ArticleContent(
         headline=str(payload["headline"]).strip(),
@@ -76,7 +84,7 @@ def parse_content(payload: dict[str, Any]) -> ArticleContent:
             TeamNote(
                 team_id=str(note["team_id"]).strip(),
                 prose=_note_prose(note["prose"]),
-                attributed_event_ids=tuple(note.get("attributed_event_ids") or ()),
+                attributed_event_ids=_event_ids(note.get("attributed_event_ids", [])),
             )
             for note in payload["team_notes"]
             # The model has trailed off into an empty extra note (`"t.05 "`, no
@@ -87,7 +95,7 @@ def parse_content(payload: dict[str, Any]) -> ArticleContent:
     )
 
 
-def _request(week: int, system: str, user: str, client: Any) -> Article:
+def _request(week: int, system: str, user: str, provider: ArticleProvider) -> Article:
     """One model call, with every failure turned into an unpublishable Article.
 
     Shared by the weekly column and the week-0 draft recap: they differ only in
@@ -97,50 +105,30 @@ def _request(week: int, system: str, user: str, client: Any) -> Article:
     """
     # A finished week-0 article is ~3k tokens, so a response that exhausts the
     # budget is a one-off runaway, not a size problem. Retry once before degrading.
-    for _attempt in range(2):
+    for attempt in range(2):
         try:
-            response = client.beta.messages.create(
-                model=config.ARTICLE_MODEL,
-                max_tokens=config.ARTICLE_MAX_TOKENS,
-                system=system,
-                messages=[{"role": "user", "content": user}],
-                output_config={"format": {"type": "json_schema", "schema": OUTPUT_SCHEMA}},
-                betas=[config.ARTICLE_FALLBACK_BETA],
-                fallbacks="default",
-            )
-        except Exception as exc:  # noqa: BLE001 -- any upstream failure degrades, never crashes
-            return _failed(week, f"{type(exc).__name__}: {exc}")
-        if getattr(response, "stop_reason", None) != "max_tokens":
+            response = provider.generate(system, user, OUTPUT_SCHEMA, config.ARTICLE_MAX_TOKENS)
             break
+        except TokenLimitReached:
+            if attempt:
+                return _failed(week, "response hit max_tokens and is incomplete", provider.model)
+        except ArticleResponseError as exc:
+            return _failed(week, str(exc), provider.model)
+        except Exception as exc:
+            # SDK error bodies can contain credentials or prompt excerpts.
+            return _failed(week, f"article request failed ({type(exc).__name__})", provider.model)
 
-    # Check stop_reason BEFORE touching content. A refusal returns HTTP 200 with
-    # possibly empty content, so indexing content[0] unconditionally would crash
-    # the run rather than degrading it.
-    stop_reason = getattr(response, "stop_reason", None)
-    if stop_reason == "refusal":
-        details = getattr(response, "stop_details", None)
-        category = getattr(details, "category", None) if details else None
-        return _failed(week, f"model declined the request (category={category})")
-    if stop_reason == "max_tokens":
-        return _failed(week, "response hit max_tokens and is incomplete")
-
-    blocks = getattr(response, "content", None) or []
-    text = next(
-        (getattr(b, "text", None) for b in blocks if getattr(b, "type", "") == "text"),
-        None,
-    )
-    if not text:
-        return _failed(week, f"no text content in response (stop={stop_reason})")
-
+    if not response.text:
+        return _failed(week, "no text content in response", response.model)
     try:
-        content = parse_content(json.loads(text))
-    except (json.JSONDecodeError, KeyError, TypeError) as exc:
-        return _failed(week, f"unparseable response: {type(exc).__name__}: {exc}")
+        content = parse_content(json.loads(response.text))
+    except (json.JSONDecodeError, KeyError, TypeError, AttributeError) as exc:
+        return _failed(week, f"unparseable response: {type(exc).__name__}: {exc}", response.model)
 
     now = datetime.now(UTC)
     return Article(
         week=week,
-        model=getattr(response, "model", config.ARTICLE_MODEL),
+        model=response.model,
         generated_at=now,
         content=content,
         # Content validation runs separately and replaces this outcome.
@@ -148,22 +136,20 @@ def _request(week: int, system: str, user: str, client: Any) -> Article:
     )
 
 
-def generate_article(report: PublishableReport, client: Any) -> Article:
-    """Ask Claude for the week's column.
+def generate_article(report: PublishableReport, provider: ArticleProvider) -> Article:
+    """Generate the week's column.
 
     Never raises on an upstream problem: every failure becomes an Article with
     `content=None` and a recorded reason, because FR-029 makes a missing article
     a degraded publish rather than a failed run.
     """
-    return _request(
-        report.week, SYSTEM_PROMPT, build_user_message(report), client
-    )
+    return _request(report.week, SYSTEM_PROMPT, build_user_message(report), provider)
 
 
 def generate_draft_recap(
-    report: PublishableReport, draft: DraftResults, client: Any
+    report: PublishableReport, draft: DraftResults, provider: ArticleProvider
 ) -> Article:
-    """Ask Claude for the one league-wide draft recap (FR-041).
+    """Generate the one league-wide draft recap (FR-041).
 
     Takes the PUBLISHABLE report, not the internal one. FR-043 requires the
     report to be fully determined before any prose is generated -- which is a
@@ -179,5 +165,5 @@ def generate_draft_recap(
         report.week,
         DRAFT_SYSTEM_PROMPT,
         build_draft_user_message(report, draft),
-        client,
+        provider,
     )
